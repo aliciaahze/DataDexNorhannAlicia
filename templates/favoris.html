@@ -31,7 +31,7 @@
             <figure class="photo-race">
 
                 <a href="/chien?id={{$race.ID}}">
-                    <img src="{{.Affichage}}" alt="{{$race.Attributs.Nom}}" loading="lazy">
+                    <img src="{{.Affichage}}" alt="{{$race.NomFrancais}}" loading="lazy">
                 </a>
 
                 <figcaption>
@@ -46,10 +46,10 @@
             <div class="contenu-race">
 
                 <h3>
-                    <a href="/chien?id={{.ID}}">{{.Attributs.Nom}}</a>
+                    <a href="/chien?id={{.ID}}">{{.NomFrancais}}</a>
                 </h3>
 
-                {{with .Attributs.Origine.Pays}}
+                {{with .PaysFrancais}}
                 <p>Origine : {{.}}</p>
                 {{end}}
 

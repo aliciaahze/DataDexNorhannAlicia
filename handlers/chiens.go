@@ -79,7 +79,7 @@ func (p *Pages) Chiens(w http.ResponseWriter, r *http.Request) {
 	})
 
 	sort.Slice(races, func(i, j int) bool {
-		return races[i].Attributs.Nom < races[j].Attributs.Nom
+		return normaliser(races[i].NomFrancais()) < normaliser(races[j].NomFrancais())
 	})
 
 	criteres := lireCriteresChiens(r.URL.Query())
@@ -155,7 +155,7 @@ func (p *Pages) DetailChien(w http.ResponseWriter, r *http.Request) {
 
 	p.afficher(w, p.detailChien, http.StatusOK, DonneesDetailChien{
 		DonneesPage: DonneesPage{
-			Titre:       race.Attributs.Nom,
+			Titre:       race.NomFrancais(),
 			Page:        "chiens",
 			StyleChiens: true,
 		},

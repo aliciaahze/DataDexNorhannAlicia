@@ -1,0 +1,1952 @@
+{
+  "source": "Dog API (https://dogapi.dog), descriptions fournies dans races_originales.json",
+  "note": "Résumés français des descriptions originales, non vérifiés indépendamment. Les valeurs techniques de Dog API sont conservées.",
+  "races": {
+    "036feed0-da8a-42c9-ab9a-57449b530b13": {
+      "nom": "Affenpinscher",
+      "nom_original": "Affenpinscher",
+      "description": "Petit chien joueur et affectueux, l'Affenpinscher était utilisé en Allemagne pour la chasse au petit gibier. Intelligent et énergique, il apprécie la compagnie.",
+      "description_sha256": "2501cadea6fa2dd47454c25092032b669eb52de971791032d9a67cf9154d1bee"
+    },
+    "dd9362cc-52e0-462d-b856-fccdcf24b140": {
+      "nom": "Lévrier afghan",
+      "nom_original": "Afghan Hound",
+      "description": "Le lévrier afghan est un grand chien élégant, originaire d'Afghanistan et historiquement utilisé pour la chasse. Intelligent, indépendant et athlétique, il peut être un chien de compagnie.",
+      "description_sha256": "267f0a9623b44cd2005cf7ce9aaf1cfe5b4235f73c405c992d6d1121e546dbbb"
+    },
+    "1460844f-841c-4de8-b788-271aa4d63224": {
+      "nom": "Airedale Terrier",
+      "nom_original": "Airedale Terrier",
+      "description": "Le terrier Airedale est un grand chien puissant, issu de la chasse au petit gibier en Angleterre. Intelligent, énergique et déterminé, il possède des aptitudes à la chasse.",
+      "description_sha256": "4944ec43ec0b9b07ba0ec3227d37789bc582d686976a08626775021faa35c577"
+    },
+    "e7e99424-d514-4b56-9f0c-05736f6dd22d": {
+      "nom": "Akita",
+      "nom_original": "Akita",
+      "description": "L'Akita est un grand chien musclé originaire du Japon, connu pour sa fidélité et son courage.",
+      "description_sha256": "8313c56c28689352b71a6cdaf6a339b01f26a0f7b2cf87782b7c39bb0a9eb2ee"
+    },
+    "667c7359-a739-4f2b-abb4-98867671e375": {
+      "nom": "Alaskan Klee Kai",
+      "nom_original": "Alaskan Klee Kai",
+      "description": "Le Klee Kai d'Alaska, développé dans les années 1970, est un chien de petite à moyenne taille, actif, intelligent, loyal et amical. Son double pelage présente différentes couleurs et motifs.",
+      "description_sha256": "c99c2cac006ba81109c3b6e5a84aee39a6a3584ca6a287f6e78025a744136538"
+    },
+    "5328d59b-b4e4-48e9-98ec-0545c66c4385": {
+      "nom": "Malamute d'Alaska",
+      "nom_original": "Alaskan Malamute",
+      "description": "Le malamute d'Alaska est un grand chien de traîneau puissant, travailleur, amical et fidèle. Son épais double pelage s'accompagne d'importants besoins d'activité et de stimulation mentale.",
+      "description_sha256": "4bf054bcafcbe0bb2e010e1cb7c9c4ce5071570508814eb154cbbe62ff6cac06"
+    },
+    "f72528b5-a5d7-4a17-b709-aba2db722307": {
+      "nom": "Bouledogue américain",
+      "nom_original": "American Bulldog",
+      "description": "Le bouledogue américain est un grand chien puissant, historiquement utilisé dans les fermes américaines. Intelligent, loyal et protecteur, il possède des aptitudes à la garde.",
+      "description_sha256": "aca208fe1458f8ef156c8ba82e7f7ba675d0ec76ab3f515095b6e551f9d0fa18"
+    },
+    "4524645f-dda7-4031-9272-dee29f5f91ea": {
+      "nom": "American English Coonhound",
+      "nom_original": "American English Coonhound",
+      "description": "Le coonhound anglais américain est un grand chien athlétique, élevé aux États-Unis pour la chasse au raton laveur. Il se distingue par son intelligence, son énergie et sa détermination.",
+      "description_sha256": "a54fa20a43e14d42dcb702768b192a5f531f34f9591985517c426b641c6a022b"
+    },
+    "e1c0664d-aa61-4c85-970d-6c86ba197bee": {
+      "nom": "Chien esquimau américain",
+      "nom_original": "American Eskimo Dog",
+      "description": "Le chien esquimau américain possède un pelage épais et duveteux, blanc, crème ou biscuit. Intelligent, il apprend de nombreux tours.",
+      "description_sha256": "36bd0197377dba2977a677353f917a88dd7f69ddb4db398acafb70fc3e3bc48b"
+    },
+    "8355b9c9-3724-477d-858a-c1c1c0f1743f": {
+      "nom": "American Foxhound",
+      "nom_original": "American Foxhound",
+      "description": "Le foxhound américain est un grand chien athlétique, historiquement utilisé pour la chasse au renard aux États-Unis. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "312e47d02b949a30bfb048bb7d389e10d963eadb5eb6a123214bda811c168bce"
+    },
+    "bba868bb-71ce-4e66-9970-861fb5af642f": {
+      "nom": "Terrier américain sans poil",
+      "nom_original": "American Hairless Terrier",
+      "description": "Le terrier américain sans poil est issu du Rat Terrier, sélectionné pour son absence de poils. Actif, intelligent et désireux de plaire, il est décrit comme plus calme que son homologue à poil.",
+      "description_sha256": "af8ea491ca5a62514db8ef3dd0d6ad369034a1407ed00705ddf9bf7f750f8c32"
+    },
+    "7b1fef86-3fa7-4dd0-92d2-8d7a5524e844": {
+      "nom": "Chien léopard américain",
+      "nom_original": "American Leopard Hound",
+      "description": "Le chien léopard américain est un grand chien de chasse athlétique, connu pour son pelage tacheté et son odorat développé.",
+      "description_sha256": "a9a323e001f71aa7096023200eed189bb101aaeda6a6e936ba1fcaaf95059e49"
+    },
+    "30a056b8-2bbe-4aa9-b874-c511eb2ca775": {
+      "nom": "American Staffordshire Terrier",
+      "nom_original": "American Staffordshire Terrier",
+      "description": "L'American Staffordshire Terrier est un chien de taille moyenne historiquement élevé pour les combats canins. Il est décrit comme intelligent, loyal et protecteur.",
+      "description_sha256": "bc1cba9ddc6d7d8355ccb39addf641d2893bd80552d35e5e5ea46a16ae33bbc0"
+    },
+    "46a95f0b-8b66-400d-8323-07084c36fcae": {
+      "nom": "Épagneul d'eau américain",
+      "nom_original": "American Water Spaniel",
+      "description": "L'épagneul d'eau américain est un chien de taille moyenne développé pour la chasse au gibier d'eau. Intelligent et énergique, il aime faire plaisir.",
+      "description_sha256": "88180ddb5cc28740812db47eaf6ed58507495bd2b80287673a37c239fe4deea0"
+    },
+    "c94e50a5-f733-4b15-8b11-54598c949b6f": {
+      "nom": "Berger d'Anatolie",
+      "nom_original": "Anatolian Shepherd Dog",
+      "description": "Le berger d'Anatolie est un grand gardien de troupeaux originaire de Turquie. Puissant, intelligent et loyal, il a besoin d'activité et de stimulation mentale et apprécie la présence de sa famille.",
+      "description_sha256": "8f2804cf520efaca9e749b635cd7cb61d2b2a83db05e139043c1244404d2b1bc"
+    },
+    "b56e4273-9ec0-4274-831d-b238225f8fb6": {
+      "nom": "Bouvier d'Appenzell",
+      "nom_original": "Appenzeller Sennenhund",
+      "description": "Le bouvier d'Appenzell est un chien de montagne suisse, puissant et athlétique, doté d'un double pelage épais. Intelligent et fidèle, il apprécie l'exercice et la compagnie de sa famille.",
+      "description_sha256": "a1ef6407fd5a1f5e767bb963fc99cde89451d4f42214a272733410aabb71bc66"
+    },
+    "0543cf54-a255-402e-84e5-f440cc2a67cc": {
+      "nom": "Bouvier australien",
+      "nom_original": "Australian Cattle Dog",
+      "description": "Le bouvier australien était destiné à conduire et garder le bétail. Ce chien de taille moyenne est intelligent, énergique et travailleur.",
+      "description_sha256": "96a800202923febf7abf6ec41aa87ccdb3ee2589799d28739a1d4192d7c32845"
+    },
+    "2adf5a19-028d-4993-8044-4571008b6d49": {
+      "nom": "Australian Kelpie",
+      "nom_original": "Australian Kelpie",
+      "description": "Le kelpie australien est un chien de troupeau vif, intelligent et loyal. Réceptif à l'éducation, il a besoin de beaucoup d'exercice et de stimulation mentale.",
+      "description_sha256": "07ca7be01d5e043a74b46580966c5084d2184b2e3e3ec06029d641cc58c2bac2"
+    },
+    "03269b7d-c5d6-4a8f-83d1-7a6180d40127": {
+      "nom": "Berger australien",
+      "nom_original": "Australian Shepherd",
+      "description": "Le berger australien est un chien de travail de taille moyenne à double pelage. Loyal, intelligent et désireux de plaire, il est notamment utilisé en agility, en obéissance et pour le travail sur troupeau.",
+      "description_sha256": "fbe5af7be0baa22a03c1b5b88a09e4a90e3064005a7adb35dfe1fbee8eb66607"
+    },
+    "6e04f700-c307-4dd5-8d2f-fd346d949cd6": {
+      "nom": "Bouvier australien courte queue",
+      "nom_original": "Australian Stumpy Tail Cattle Dog",
+      "description": "Le bouvier australien courte queue présente une queue naturellement courte et un pelage dense. Intelligent, énergique et obéissant, il était destiné à conduire le bétail sur de longues distances.",
+      "description_sha256": "998013ebbe9a885b2fd0ff67f17cbbf12e2f98965dee722a56516bef3164592a"
+    },
+    "4b3278eb-612a-4e87-b2ab-73174d039514": {
+      "nom": "Terrier australien",
+      "nom_original": "Australian Terrier",
+      "description": "Le terrier australien est un petit chien compact, vif et à poil dur. Intelligent et affectueux, il a besoin d'exercice régulier, de stimulation mentale et de compagnie.",
+      "description_sha256": "0c41f552012157828d97ff70d41bb31463d1f76800b6ccfb165a894915891a24"
+    },
+    "1ceaee48-1374-4b11-9c66-173cce6f5da5": {
+      "nom": "Azawakh",
+      "nom_original": "Azawakh",
+      "description": "L'azawakh est un lévrier élancé, élevé en Afrique pour la chasse et la garde. Intelligent, vigilant et athlétique, il peut être un compagnon.",
+      "description_sha256": "a43819e263e7a301d8ea1db8a73ee679f3cddb20029dec80551f0a5906f95f43"
+    },
+    "cb71135b-596c-4943-892a-d0757da0297e": {
+      "nom": "Barbado da Terceira",
+      "nom_original": "Barbado da Terceira",
+      "description": "Le Barbado da Terceira est un chien de travail puissant originaire des Açores. Intelligent, loyal et actif, il a besoin d'exercice, de stimulation et de contacts avec sa famille.",
+      "description_sha256": "1ada8ed0b850c794ed4d7e803b09b698ba458c0eff43dd8ca260a718e74cd24a"
+    },
+    "4a230092-a25e-4efe-8240-a6693b5405f4": {
+      "nom": "Barbet",
+      "nom_original": "Barbet",
+      "description": "Le barbet est un ancien chien d'eau français, actif, amical et intelligent. Son pelage laineux est bouclé ou ondulé et ses pattes palmées favorisent la nage. Il apprécie l'attention et l'exercice.",
+      "description_sha256": "11178dec829a5d04c08149d0c9f08053b162b9fca8e8941797564d6688858271"
+    },
+    "edf3d596-e83b-4ba1-972b-d1144a39cf3c": {
+      "nom": "Basenji",
+      "nom_original": "Basenji",
+      "description": "Le basenji est un chien agile originaire d'Afrique, historiquement utilisé pour la chasse au petit gibier. Intelligent, indépendant et vigilant, il peut être un compagnon.",
+      "description_sha256": "d5afa1aa53d8a3e6cfa09a53d5b9c39accec3a7c5b5a24b208fad1834f2784a9"
+    },
+    "c052b615-9502-407f-b46a-845d246d9f22": {
+      "nom": "Basset Fauve de Bretagne",
+      "nom_original": "Basset Fauve de Bretagne",
+      "description": "Le basset fauve de Bretagne est un petit chien français, joueur et historiquement utilisé pour la chasse au petit gibier. Il est intelligent, affectueux et fidèle.",
+      "description_sha256": "5321fe398f2b4a04c0a310c9afbb802abc8e9ad82ddd18a8e6790673f4c55778"
+    },
+    "3e4912ab-bf3c-40cd-8eb9-be1e5999179b": {
+      "nom": "Basset Hound",
+      "nom_original": "Basset Hound",
+      "description": "Le basset hound est un chien joueur, historiquement utilisé pour la chasse au petit gibier. Il est décrit comme intelligent, affectueux et loyal.",
+      "description_sha256": "a0af174b3c70db9764cdc723aa2b41f2ea9d1f76731f2c070c93819b3d35432d"
+    },
+    "406e8454-d350-4187-9788-6d857ee52e06": {
+      "nom": "Chien de rouge de Bavière",
+      "nom_original": "Bavarian Mountain Scent Hound",
+      "description": "Le chien de recherche au sang de la montagne bavaroise est un chien de chasse allemand de taille moyenne. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "4b5f2c7dd9d9b6baf18e78bbc96dd32a5162116546565ee2837b24056de9c13e"
+    },
+    "d8621d92-6558-451c-8631-a32e767026a0": {
+      "nom": "Beagle",
+      "nom_original": "Beagle",
+      "description": "Le beagle est un chien de chasse de petite à moyenne taille. Il est connu pour son tempérament joyeux et son odorat développé.",
+      "description_sha256": "8976aa7f948ffcab05db83f0ea2131bbc8cfeed68ebc0d002b2e58cbce76a625"
+    },
+    "62c29679-0420-4de6-ab88-2b3e99c22317": {
+      "nom": "Colley barbu",
+      "nom_original": "Bearded Collie",
+      "description": "Le colley barbu est un chien de troupeau de taille moyenne reconnaissable à son double pelage épais et à sa barbe caractéristique.",
+      "description_sha256": "4f9689a9a4c434b8ea3d959aec0526719f47960ff926701ada2dbc236617ba83"
+    },
+    "ecf5ac08-fe9a-49e7-bde1-4d16f5a0dfa4": {
+      "nom": "Beauceron",
+      "nom_original": "Beauceron",
+      "description": "Le beauceron est un grand chien puissant développé en France pour conduire et garder le bétail. Intelligent, loyal et protecteur, il possède de bonnes aptitudes au travail.",
+      "description_sha256": "28b76ebe207924ae2176b16a8f9abeb1b767ff44af94d0545a452372e11c48ea"
+    },
+    "b4233dc2-c233-4122-9f67-4c895a3717d5": {
+      "nom": "Bedlington Terrier",
+      "nom_original": "Bedlington Terrier",
+      "description": "Le Bedlington Terrier est un petit chien athlétique, historiquement utilisé en Angleterre pour la chasse au petit gibier. Intelligent, joueur et affectueux, il peut être un compagnon.",
+      "description_sha256": "3c3373030bb9171a0b8ec695a1a3957956821062b6a7fbd814048e3d3d82b4a5"
+    },
+    "dd5f256c-c3b7-4b97-ae32-55d7eadf3560": {
+      "nom": "Berger belge Laekenois",
+      "nom_original": "Belgian Laekenois",
+      "description": "Le berger belge Laekenois est agile et puissant, avec un poil rêche et dur. Intelligent, vigilant, indépendant et vif, il est apprécié pour sa loyauté, son courage et son instinct protecteur.",
+      "description_sha256": "5972e6005a8319ce2fe3b3e2d4bd67e2c3e3edf23bd488c7fe7bc09403737129"
+    },
+    "ece72a1b-d6e1-4e2c-b3b3-04f9b534336d": {
+      "nom": "Berger belge Malinois",
+      "nom_original": "Belgian Malinois",
+      "description": "Le berger belge malinois est un chien de troupeau de taille moyenne, actif et intelligent. Loyal et dévoué à sa famille, il possède un poil court et dense.",
+      "description_sha256": "9f4ff0899987af13338be2e690517fd4eaa45d6c56febdcf8d8c5f933f32539e"
+    },
+    "7ee19070-1a62-40e4-95d8-3b33ef87c9ef": {
+      "nom": "Berger belge",
+      "nom_original": "Belgian Sheepdog",
+      "description": "Le berger belge est un grand chien de travail historiquement destiné à conduire et protéger les troupeaux. Il est intelligent, fidèle, protecteur et travailleur.",
+      "description_sha256": "ec4b42e607752bfa2d3036a53ef51f0f5dbe59e8337a6326df58b492a6970317"
+    },
+    "947a92b5-0d27-460a-aa18-f15643f39f63": {
+      "nom": "Berger belge Tervueren",
+      "nom_original": "Belgian Tervuren",
+      "description": "Le berger belge tervueren est un chien de troupeau à double pelage épais. Intelligent, énergique et loyal, il apprend facilement et bénéficie d'une éducation cohérente. Il possède aussi un caractère indépendant.",
+      "description_sha256": "f5d41cf14ab1b0297bff71772e55640c8056cd8c9792dae84e9dd7612ebee851"
+    },
+    "d7489e81-94be-4aa4-a87f-229c3cf7c7be": {
+      "nom": "Berger de Bergame",
+      "nom_original": "Bergamasco Sheepdog",
+      "description": "Le berger de Bergame est un chien de troupeau italien au pelage épais et hirsute. Loyal, courageux, vigilant et intelligent, il possède un instinct de protection et une certaine indépendance.",
+      "description_sha256": "254ac8ba052f660e9c1b31e013e6e85d92a845a269097a83dae667d1e9d23303"
+    },
+    "dc99346d-7235-412e-999a-bd07b1902a87": {
+      "nom": "Berger Picard",
+      "nom_original": "Berger Picard",
+      "description": "Le berger picard est un chien français de taille moyenne, historiquement destiné au travail sur troupeau. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "4c6144c9d4439add4a843d0b8d2c44fa41cb143b5f48e24b981b1add3ffd26d2"
+    },
+    "e16a9f90-786f-40f5-9149-97e2a9a4ed8b": {
+      "nom": "Bouvier bernois",
+      "nom_original": "Bernese Mountain Dog",
+      "description": "Le bouvier bernois est un grand chien robuste au pelage épais et soyeux, souvent noir, blanc et feu. Il était utilisé dans les montagnes suisses pour conduire le bétail et tirer des charrettes.",
+      "description_sha256": "32fc2ee213fef304c01e3917e1a3cd1ed01c52b2b64357b5241132252c94da47"
+    },
+    "5ba3c057-7190-42b4-a9dc-209b9b7130ee": {
+      "nom": "Bichon frisé",
+      "nom_original": "Bichon Frise",
+      "description": "Le bichon frisé est un petit chien joueur, élevé comme compagnon. Il est décrit comme intelligent, affectueux et fidèle.",
+      "description_sha256": "1c269f5b6d5c1124ccf0a4de045086144168e7906cbe677c41abe5b15092e36e"
+    },
+    "5ac6a386-451a-44f8-b920-b2c66875d769": {
+      "nom": "Biewer Terrier",
+      "nom_original": "Biewer Terrier",
+      "description": "Le Biewer Terrier est un petit chien joueur originaire d'Allemagne. Intelligent, affectueux et loyal, il peut être un compagnon.",
+      "description_sha256": "e763c9ec0ab7ab5a9710b8c9c0cec071b91156d5769eafb7a1227f7b999d056a"
+    },
+    "488fd6fe-b444-4cd9-868b-7e68b17f6f0a": {
+      "nom": "Black and Tan Coonhound",
+      "nom_original": "Black and Tan Coonhound",
+      "description": "Le coonhound noir et feu est un grand chien musclé initialement utilisé pour la chasse au raton laveur. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "152890c017e649d9658851f6e06e7e2401af4ef38900ee6561039c48e88f14ca"
+    },
+    "361a7e04-f1d7-4152-be63-895bb9e75e44": {
+      "nom": "Terrier noir russe",
+      "nom_original": "Black Russian Terrier",
+      "description": "Le terrier noir russe est un grand chien puissant, développé pour la garde et la protection des biens. Intelligent, loyal et protecteur, il possède des aptitudes à la garde.",
+      "description_sha256": "ce27be6c90f091ad3ee4dc93eeb9ce30b8bfe223c4cd1bb01fd9b6075b7c9b6d"
+    },
+    "d7ddec39-1ca5-4e56-b42f-e24f54884ae8": {
+      "nom": "Chien de Saint-Hubert",
+      "nom_original": "Bloodhound",
+      "description": "Le chien de Saint-Hubert est un grand chien de recherche olfactive, sélectionné pour suivre la piste d'êtres humains ou d'animaux.",
+      "description_sha256": "71484182bd965fa48286d1cf7efe0f191cbaf0ef7222b55aca07812793947b5d"
+    },
+    "4823c4e3-d4bf-4cd3-ac6c-88fb2d8a4cdd": {
+      "nom": "Bluetick Coonhound",
+      "nom_original": "Bluetick Coonhound",
+      "description": "Le Bluetick Coonhound est un grand chien athlétique, développé aux États-Unis pour la chasse au raton laveur. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "24ad19ee6b0f802a87a64ab36e18710c2bf305f9eba46dd3eb0749d05c794f1f"
+    },
+    "790237ad-b9a8-4e89-88f8-5a1e37319de2": {
+      "nom": "Boerboel",
+      "nom_original": "Boerboel",
+      "description": "Le boerboel est un grand molosse sud-africain, puissant et assuré, connu pour sa force, sa fidélité et son instinct protecteur.",
+      "description_sha256": "3d1063e4eeb71779601ff6a69d88d09cead07d8894306d091d26640604e00a83"
+    },
+    "5911839f-8018-483e-9008-c2be65c637a2": {
+      "nom": "Berger de Bohême",
+      "nom_original": "Bohemian Shepherd",
+      "description": "Le berger de Bohême est un chien de troupeau tchèque de taille moyenne, actif, intelligent, fidèle et amical. Son pelage mi-long peut présenter différentes couleurs.",
+      "description_sha256": "573eb2dcd67ab17fa9034fa604f5ac2730f5b5b0dd8e407c2c88bd54ab1adb33"
+    },
+    "f995e320-df67-4ee0-9acb-ace150c5d3da": {
+      "nom": "Bichon bolonais",
+      "nom_original": "Bolognese",
+      "description": "Le bichon bolonais est un petit chien italien, élevé comme compagnon. Joueur, intelligent, affectueux et fidèle, il apprécie la vie de famille.",
+      "description_sha256": "4c57f485728d277153015c14ef4156d9f3b4559802d4d9b445cc3f8b83bef256"
+    },
+    "20b1d8be-ae44-4a70-8526-0612904bc9b2": {
+      "nom": "Border Collie",
+      "nom_original": "Border Collie",
+      "description": "Le border collie est un chien de troupeau originaire de la région frontalière entre l'Angleterre et l'Écosse. Énergique et intelligent, il apprend vite, apprécie le travail et bénéficie d'une éducation cohérente.",
+      "description_sha256": "74ed3cfa3a392d4153c1fcfc2748aaa79a5b8b87edd95f9e6f2e135148a91d61"
+    },
+    "5396c717-b1a6-4295-a3a7-04bb5cad66fd": {
+      "nom": "Border Terrier",
+      "nom_original": "Border Terrier",
+      "description": "Le Border Terrier est un petit chien énergique, historiquement utilisé pour la chasse au petit gibier en Angleterre. Il est intelligent, joueur et affectueux.",
+      "description_sha256": "81564ccd5784c4df463edb9eb8b51e884c6172e837c07216d36dd69ad6620525"
+    },
+    "0d84dcb0-2eb9-41fe-882a-29e140dd0822": {
+      "nom": "Barzoï",
+      "nom_original": "Borzoi",
+      "description": "Le barzoï est un grand lévrier russe, autrefois utilisé pour chasser le loup et le gros gibier. Il est athlétique, intelligent, indépendant et gracieux.",
+      "description_sha256": "7b844390ccc6da6f255e89cd5ab0926866911a7ebd7f3a81e36c082fad212ab8"
+    },
+    "239b9cb3-02bc-47e0-a970-7400a838d352": {
+      "nom": "Boston Terrier",
+      "nom_original": "Boston Terrier",
+      "description": "Le terrier de Boston est un petit chien intelligent originaire des États-Unis, connu pour son tempérament amical et son pelage noir et blanc caractéristique.",
+      "description_sha256": "67fe94ad45d5a45d642ef624893dd9bb4d940024ab72ae05e49bab3debaddf2c"
+    },
+    "4ddbe251-72af-495e-8e9d-869217e1d92a": {
+      "nom": "Bouvier des Flandres",
+      "nom_original": "Bouvier des Flandres",
+      "description": "Le bouvier des Flandres est un grand chien de travail puissant, au double pelage dur et épais. Intelligent, courageux, fidèle et indépendant, il possède un instinct de protection.",
+      "description_sha256": "78ab648cdc3a0ebc97e2f8dc8a3ec83716293a89b1338de8e8972648103f302a"
+    },
+    "08c9fafe-fc77-4da8-9824-05f64910a8e1": {
+      "nom": "Boxer",
+      "nom_original": "Boxer",
+      "description": "Le boxer est un grand chien musclé, historiquement utilisé en Allemagne pour la garde. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "b18318416ef586297e80009f25ca2f690cce2b309388c2e9d842fa470db311ae"
+    },
+    "84655247-4437-4031-b728-f00eaaad9dbf": {
+      "nom": "Boykin Spaniel",
+      "nom_original": "Boykin Spaniel",
+      "description": "L'épagneul Boykin est un chien de taille moyenne développé aux États-Unis pour la chasse au gibier d'eau. Intelligent et amical, il aime faire plaisir.",
+      "description_sha256": "74561222b53447b5224d6d32b88e5d85325d134d4c829a81015b5d3f220e248d"
+    },
+    "bf30a823-eddb-4a1f-a853-2a114760f458": {
+      "nom": "Braque italien",
+      "nom_original": "Bracco Italiano",
+      "description": "Le braque italien est un chien de chasse puissant et athlétique originaire d'Italie. Intelligent, actif, loyal et affectueux, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "da9456d2b81d2412cde4fc519685cd02fee03b582d388cfc32a4f2ce3ede7766"
+    },
+    "112c4528-17e4-4e35-bcc3-706340d26d04": {
+      "nom": "Braque du Bourbonnais",
+      "nom_original": "Braque du Bourbonnais",
+      "description": "Le braque du Bourbonnais est un chien de chasse français de taille moyenne. Intelligent, énergique, amical et fidèle, il peut se montrer indépendant ou obstiné et bénéficie d'une éducation cohérente.",
+      "description_sha256": "434956e3e289d388e12de55a8ba169b3a08e2e11dd71704fff80bcb29d62ab7e"
+    },
+    "3652f545-c185-4095-be91-277b3f1bd672": {
+      "nom": "Braque français type Pyrénées",
+      "nom_original": "Braque Francais Pyrenean",
+      "description": "Le braque français de type Pyrénées est un chien polyvalent de taille moyenne, apprécié pour son intelligence, sa capacité d'apprentissage et son goût du plein air. Il était utilisé pour la chasse et l'arrêt du gibier.",
+      "description_sha256": "b04d24938bd8671f604eaf687d30b027e60069cdb72eff0f04cc744d6f922d6b"
+    },
+    "3bf9ff15-c5ac-41d4-8266-2e0fe48329d3": {
+      "nom": "Berger de Brie (Briard)",
+      "nom_original": "Briard",
+      "description": "Le briard est un grand chien musclé au pelage long et hirsute, souvent noir, fauve ou gris. Il est connu pour sa fidélité et son instinct protecteur.",
+      "description_sha256": "6610ee2e8b5fc67c30ebd6f031dc882399c6ae60f2af217ef5feb93450f7d061"
+    },
+    "da847994-042e-4213-9e5d-c529b22e37b5": {
+      "nom": "Épagneul breton",
+      "nom_original": "Brittany",
+      "description": "L'épagneul breton est un chien de taille moyenne, musclé et athlétique. Très énergique, il peut pratiquer la chasse, l'agility et l'obéissance.",
+      "description_sha256": "bf13d8b0040cfc14fcb75c74b3d9ac9e6972ca9c3f7bbfd62994b3b0fd38dfe3"
+    },
+    "a864f5b7-1b1e-4e9c-9e2f-ef832605d5eb": {
+      "nom": "Broholmer",
+      "nom_original": "Broholmer",
+      "description": "Le broholmer est un grand chien puissant, originaire du Danemark et historiquement utilisé pour la chasse.",
+      "description_sha256": "8a2d18f72bf335bb953b7aa9345f5baa4611bef5a43f6d7145f9dadb90f69be4"
+    },
+    "7193b618-726e-4f55-afc8-7ed1cba665c4": {
+      "nom": "Griffon bruxellois",
+      "nom_original": "Brussels Griffon",
+      "description": "Le griffon bruxellois est un petit chien belge, joueur, intelligent et affectueux. Son expression caractéristique et son rôle historique de chien de compagnie le distinguent.",
+      "description_sha256": "c0b319bdddf48c4fa842850bd7beb08e768a659c710d0778543a3032f6822aa4"
+    },
+    "0a8e3eb0-8a37-4734-ad51-c3002c18fd19": {
+      "nom": "Bulldog",
+      "nom_original": "Bulldog",
+      "description": "Le bulldog est un chien trapu et puissant au poil court et lisse, à la tête large et au museau court. Il est décrit comme courageux, tenace, amical et fidèle.",
+      "description_sha256": "359abe3ab7dbfc9a6b4c5f31abfd0cedb381f37f15d874a78293799a944452eb"
+    },
+    "a5c3be17-6557-4438-9801-badee2d63419": {
+      "nom": "Bullmastiff",
+      "nom_original": "Bullmastiff",
+      "description": "Le bullmastiff est un grand chien puissant, historiquement développé en Angleterre pour la garde et la protection des biens. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "992f0ffa399f6474afdc9fb03d77a9660f050120daeaca4f909a9c650732f17d"
+    },
+    "0c6755a1-3877-4933-bc6d-08b8d197cefb": {
+      "nom": "Bull Terrier",
+      "nom_original": "Bull Terrier",
+      "description": "Le bull terrier est un chien de taille moyenne développé en Angleterre au XIXe siècle. Actif, énergique, loyal et amical, il présente un poil court et dense de différentes couleurs.",
+      "description_sha256": "3668f37dc24fb36da7b73b56a36ed6e1ee0c4f04adfacceb62c533b918ae6b86"
+    },
+    "32e67add-67a8-481b-8179-1bd5ec79e8bb": {
+      "nom": "Cairn Terrier",
+      "nom_original": "Cairn Terrier",
+      "description": "Le Cairn Terrier est un petit chien énergique, historiquement utilisé en Écosse pour la chasse au petit gibier. Intelligent, joueur et affectueux, il peut être un compagnon.",
+      "description_sha256": "c83515227641c4dcc30b3a1257db1f8d1b24030e1585b9d9ce08ade712bb542c"
+    },
+    "11211700-695c-42c0-97ae-52ec05961e34": {
+      "nom": "Chien de Canaan",
+      "nom_original": "Canaan Dog",
+      "description": "Le chien de Canaan est un chien athlétique de taille moyenne, originaire du Moyen-Orient. Intelligent, vigilant et réceptif à l'éducation, il était utilisé pour conduire et garder les troupeaux.",
+      "description_sha256": "a3f960140d425cccaa48f683dd214adb8901e0995887ea1ae2eee0c80d60f0ac"
+    },
+    "8950e2cc-9a30-49b2-8d47-041e9109ea35": {
+      "nom": "Cane Corso",
+      "nom_original": "Cane Corso",
+      "description": "Le cane corso est un grand chien puissant originaire d'Italie, historiquement destiné à la garde et à la protection. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "9c3fff5bd65991918338d752c4dc7914b8184f69479c0f019b410e3b49d2c802"
+    },
+    "84070958-0e6d-46e8-8c20-ee8b4f136b78": {
+      "nom": "Cardigan Welsh Corgi",
+      "nom_original": "Cardigan Welsh Corgi",
+      "description": "Le Welsh Corgi Cardigan est l'une des deux races de corgis gallois. Son corps allongé et ses pattes courtes sont caractéristiques. Amical, joyeux, intelligent et loyal, il apprécie l'activité.",
+      "description_sha256": "c2af147bc307cf01673872ef45fefd08175de75cea278336a3a95df2850b64b1"
+    },
+    "26fa8a54-2555-49f3-8d04-90ff84764295": {
+      "nom": "Carolina Dog",
+      "nom_original": "Carolina Dog",
+      "description": "Le chien de Caroline est un chien américain de taille moyenne, actif et énergique. Intelligent et loyal, il apprécie la présence de sa famille et a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "2e26c1edd941706ae9a803cf164e5a8f89ddd2ed5d360d4ad3d56e3bd13704ad"
+    },
+    "0b8a1e9e-bd7f-4382-be78-be3d4429294a": {
+      "nom": "Catahoula Leopard Dog",
+      "nom_original": "Catahoula Leopard Dog",
+      "description": "Le chien léopard Catahoula est un grand chien puissant, historiquement utilisé aux États-Unis pour conduire et garder le bétail. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "085418750c2a7168b99200f5a64d0aca3499b58611d184bb0f6adc4467784509"
+    },
+    "68f47c5a-5115-47cd-9849-e45d3c378f12": {
+      "nom": "Berger du Caucase",
+      "nom_original": "Caucasian Shepherd Dog",
+      "description": "Le berger du Caucase est un grand chien puissant au double pelage épais. Courageux, vigilant et protecteur, il possède un tempérament assuré et bénéficie d'une éducation cohérente.",
+      "description_sha256": "9f29bd405abf52f514727184b7ec54e06a70f8ce77af4c00602f0b12dc08c4b9"
+    },
+    "9ca8f849-4979-4634-80bc-949692635577": {
+      "nom": "Cavalier King Charles",
+      "nom_original": "Cavalier King Charles Spaniel",
+      "description": "Le cavalier King Charles est un petit chien britannique à poil long et soyeux. Doux, affectueux, loyal et actif, il apprécie la compagnie, l'exercice et la stimulation.",
+      "description_sha256": "6ca9fd0fbb1c0c779ea4ddcbabcdedcccaa35410263c8cdbcf0bfcef0d1752d3"
+    },
+    "bcb5c498-8585-4f4d-b45b-f1931752ee4a": {
+      "nom": "Berger d'Asie centrale",
+      "nom_original": "Central Asian Shepherd Dog",
+      "description": "Le berger d'Asie centrale est un grand chien puissant, historiquement destiné à protéger les troupeaux et les habitations. Il se distingue par son intelligence, sa fidélité et son instinct protecteur.",
+      "description_sha256": "3b6fdcb12fb07958eeeec049ff38ee0cc01b98e0addd643add375b89e0e8ab46"
+    },
+    "2eb1ba4b-1fa2-40ab-827c-a1c1e6d28b17": {
+      "nom": "Terrier tchèque",
+      "nom_original": "Cesky Terrier",
+      "description": "Le terrier tchèque est un petit chien robuste, initialement utilisé pour la chasse au petit gibier et aux nuisibles. Il est intelligent, joueur et fidèle.",
+      "description_sha256": "a21c3ba6e4cf5a98473992fae27a433fba8ee45d8e3ab4973e23261e01b87ac5"
+    },
+    "4fec6538-41d2-449c-9ba1-663a4144e2df": {
+      "nom": "Retriever de la baie de Chesapeake",
+      "nom_original": "Chesapeake Bay Retriever",
+      "description": "Le retriever de la baie de Chesapeake est un grand chien musclé, développé aux États-Unis pour rapporter le gibier d'eau. Intelligent et amical, il aime faire plaisir.",
+      "description_sha256": "8f20a18ef478280972bfb6fcb277e97d57325a12f700292f0fdf9d0444631ca6"
+    },
+    "092dae18-86f4-4b41-a3f8-f57fab2f6f2c": {
+      "nom": "Chihuahua",
+      "nom_original": "Chihuahua",
+      "description": "Le chihuahua est un petit chien énergique originaire du Mexique, élevé comme compagnon. Il est connu pour sa fidélité, son intelligence et son caractère affirmé.",
+      "description_sha256": "586af664f0b6ccafcd95b68e47bde4e830346522d4e7194b8e994a98705ae7ee"
+    },
+    "52124cb6-e1eb-4887-904f-ab06a3ace3f1": {
+      "nom": "Chien chinois à crête",
+      "nom_original": "Chinese Crested",
+      "description": "Le chien chinois à crête est un petit chien au physique délicat, notamment connu pour sa variété sans poil et son tempérament joueur.",
+      "description_sha256": "19f20181e811e5a5801dd2b2c8357e61d9c681359b598298b9002709b23fb4b8"
+    },
+    "22ec7c8e-9339-45b1-b524-54caa7570760": {
+      "nom": "Shar-peï",
+      "nom_original": "Chinese Shar-Pei",
+      "description": "Le shar-peï est un chien chinois musclé, historiquement utilisé pour la garde des biens. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "487034f2a5e5c4477f8db9bc4da1fd9a87556ec68928262d3a9784785e70337e"
+    },
+    "1a952f2e-790d-4e9d-86f5-8e92604677f8": {
+      "nom": "Chinook",
+      "nom_original": "Chinook",
+      "description": "Le chinook est un grand chien de travail puissant, développé aux États-Unis pour le traîneau et la garde. Il est intelligent, fidèle et travailleur.",
+      "description_sha256": "de0efc46eb7702fb835faa73e8e2acd02da7d4f7245d06b263a16ea7c919babb"
+    },
+    "03c728a4-258a-4c31-8a1e-5c5e89455cdb": {
+      "nom": "Chow Chow",
+      "nom_original": "Chow Chow",
+      "description": "Le chow-chow est un chien chinois de taille moyenne, indépendant et loyal, reconnaissable à sa langue bleu-noir et à son pelage dense.",
+      "description_sha256": "b0e0a4fb6530f33cf92be8406178d39a0de3d9118e3556e8ace0c915b62910a9"
+    },
+    "83094720-d816-439f-8a79-d44127b6c47e": {
+      "nom": "Cirneco dell'Etna",
+      "nom_original": "Cirneco dell'Etna",
+      "description": "Le cirneco de l'Etna est un petit chien élancé, historiquement utilisé en Sicile pour la chasse au lapin. Il est intelligent, énergique et indépendant.",
+      "description_sha256": "184ebb3d9e7ae5c8803a8a089bb4bfe6c4c3cd79f40a38bf92a0f7fff0bf48c9"
+    },
+    "3c7ca8f4-175f-4d55-bedb-5c53907340f9": {
+      "nom": "Clumber Spaniel",
+      "nom_original": "Clumber Spaniel",
+      "description": "Le Clumber Spaniel est un chien de chasse anglais, doux, affectueux et sensible. Son épais pelage blanc est caractéristique. Dévoué à sa famille, il ne réagit pas bien aux méthodes éducatives brutales.",
+      "description_sha256": "9370fec6969d2de9a51a02e33f30c376b0e7c64c717ad078ef4c3f4638de1ed5"
+    },
+    "4dba996c-1b89-4fd5-92c1-3df35c05ecac": {
+      "nom": "Cocker Spaniel",
+      "nom_original": "Cocker Spaniel",
+      "description": "Le cocker est un chien de chasse de taille moyenne, historiquement utilisé pour lever et rapporter le gibier. Intelligent et amical, il aime faire plaisir.",
+      "description_sha256": "0f736724a9a3b9ccaeab12ba5e20043acaeec93f939497144210140df714fa96"
+    },
+    "6b57d7c1-553d-4f46-b33b-c9c5a3a67c96": {
+      "nom": "Collie",
+      "nom_original": "Collie",
+      "description": "Le colley est un chien de troupeau écossais de taille moyenne, actif, intelligent et dévoué à sa famille. Son pelage dense peut présenter différentes couleurs.",
+      "description_sha256": "ee732732cd0da81225ab8471da8ef7d35ddaea000723733612403dad5349499b"
+    },
+    "1ed6a742-ac64-4f53-8f52-9eb48bef560a": {
+      "nom": "Coton de Tulear",
+      "nom_original": "Coton de Tulear",
+      "description": "Le coton de Tuléar est un petit chien au pelage doux et cotonneux, connu pour son tempérament amical et joueur.",
+      "description_sha256": "916a4db9de79bb29c43d4b9d76c466b9f48ffe7042b9c11e37706e989c904405"
+    },
+    "5432b628-6039-4dcb-adf5-5ddd774fe986": {
+      "nom": "Berger croate",
+      "nom_original": "Croatian Sheepdog",
+      "description": "Le berger croate est un chien de taille moyenne, historiquement destiné à conduire et protéger le bétail. Intelligent, loyal et protecteur, il possède des aptitudes au travail.",
+      "description_sha256": "902bb0bed9a805a23275eff421c31dae5c23ce54240e20fd13e5a0b9e159cd93"
+    },
+    "6dee41b1-0805-4f4e-a079-c8b1cdfa1768": {
+      "nom": "Retriever à poil bouclé",
+      "nom_original": "Curly-Coated Retriever",
+      "description": "Le retriever à poil bouclé est un grand chien rapporteur anglais. Intelligent, énergique, fidèle et indépendant, il possède un instinct de rapport du gibier.",
+      "description_sha256": "633902ef981f373fa1f432e5f3c8b3e7db5781beab5ffcf63ae86c97b9eebc42"
+    },
+    "c500abe0-0ee1-4209-9767-08cc03e6abdf": {
+      "nom": "Chien-loup tchécoslovaque",
+      "nom_original": "Czechoslovakian Vlcak",
+      "description": "Le chien-loup tchécoslovaque est un chien athlétique au pelage épais et rude. Intelligent et vigilant, il est décrit comme un chien de travail fidèle, pouvant intervenir dans diverses missions.",
+      "description_sha256": "5ce4ac033cc55e91bc0cd7e95f9eead260a0b4d9d16d7f17750f2049f788c251"
+    },
+    "db7a3ede-d877-4e6f-bd98-8c9ba9ff1d8d": {
+      "nom": "Teckel",
+      "nom_original": "Dachshund",
+      "description": "Le teckel est un petit chien joueur, historiquement utilisé en Allemagne pour la chasse au petit gibier. Il est intelligent, indépendant et affectueux.",
+      "description_sha256": "dcc52d56761ea187a0fdba8546007c96a4053289329491ee4d2a5a91705c9d3b"
+    },
+    "9ca1f843-4cad-45b3-847f-bc7975864b1d": {
+      "nom": "Dalmatian",
+      "nom_original": "Dalmatian",
+      "description": "Le dalmatien est un chien originaire de Croatie au pelage court et dense. Actif, énergique et loyal, il a besoin de beaucoup d'exercice et de stimulation mentale.",
+      "description_sha256": "9d109691b763e126c65511fec4ad451881751a5603b83cbbefb4c92cc3c3905e"
+    },
+    "84f73717-1814-42c6-90e6-33a047635dd7": {
+      "nom": "Dandie Dinmont Terrier",
+      "nom_original": "Dandie Dinmont Terrier",
+      "description": "Le Dandie Dinmont Terrier est un petit chien écossais, autrefois utilisé pour la chasse au petit gibier. Intelligent, joueur, indépendant et affectueux, il peut être un compagnon.",
+      "description_sha256": "e45a9c12997f1a17cd7bdd8fa1e70604301a9a2820ef1d849edc39db75653b0c"
+    },
+    "ac379a19-fc5b-48bc-958e-4c3c39590ac8": {
+      "nom": "Chien de ferme dano-suédois",
+      "nom_original": "Danish-Swedish Farmdog",
+      "description": "Le chien de ferme dano-suédois est un petit chien énergique au poil court et lisse, doté d'une vive intelligence.",
+      "description_sha256": "17625c699b5e489cc73c370f7f716fea16a38b968ce165c993e96192bccbf2a5"
+    },
+    "c5b9b358-3237-48f3-ad12-7e1e8c0594ef": {
+      "nom": "Chien d'oysel allemand",
+      "nom_original": "Deutscher Wachtelhund",
+      "description": "Le chien d'oysel allemand est un chien de chasse polyvalent, fort, vif et intelligent. Actif, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "94eb05e6c28bbffea8b0fb3d35c077a6355ab52d50daf5cedbd1b3817b348e33"
+    },
+    "29fac412-58f8-44c4-8a47-77527e55123b": {
+      "nom": "Dobermann",
+      "nom_original": "Doberman Pinscher",
+      "description": "Le dobermann est un grand chien puissant, historiquement développé en Allemagne pour protéger les biens. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "536afc1b1459be5d0a9dcefd42d8affc4531908a0cbdb4cfd83561f24cbcbfb7"
+    },
+    "8f462ef6-7c21-43f8-abb0-b805587c5b0d": {
+      "nom": "Dogue argentin",
+      "nom_original": "Dogo Argentino",
+      "description": "Le dogue argentin est un grand chien puissant et athlétique, au poil court et blanc. Intelligent, fidèle et actif, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "a043ce562f081195274b385f15098ced494d94994b955e626e1421cc4aa20836"
+    },
+    "8a9ada9a-bc6e-40a6-af71-449c6cfc3d46": {
+      "nom": "Dogue de Bordeaux",
+      "nom_original": "Dogue de Bordeaux",
+      "description": "Le dogue de Bordeaux est un grand chien français au physique puissant et au poil court. Intelligent, fidèle et affectueux, il apprécie la compagnie et l'activité.",
+      "description_sha256": "6cbf57e0659d8e21da197e3c41350b04f485cd26533431ceb7dacd497a25f9dc"
+    },
+    "5462fedb-7f80-49c5-98c3-8ce3207e7d03": {
+      "nom": "Chien de perdrix de Drente",
+      "nom_original": "Drentsche Patrijshond",
+      "description": "Le chien de perdrix de Drente est un chien néerlandais de taille moyenne, autrefois utilisé pour chasser le petit gibier. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "7642e9f0562ed703a238ef2b8a6d01e24687cdfa67001aaaa79b39db7bcd309f"
+    },
+    "bc97ff27-930e-4d3a-95a8-5a8f2ad4c0e2": {
+      "nom": "Drever",
+      "nom_original": "Drever",
+      "description": "Le drever est un petit chien de chasse suédois, agile, intelligent, énergique et déterminé.",
+      "description_sha256": "639a60a8382d32fee92e183948d83b08d177acede45085044040978d11050077"
+    },
+    "be5dfe10-f705-49a3-94d0-9e6bdb8cf869": {
+      "nom": "Berger hollandais",
+      "nom_original": "Dutch Shepherd",
+      "description": "Le berger hollandais est un chien athlétique de taille moyenne, historiquement utilisé pour conduire et garder les troupeaux. Il est intelligent, fidèle et réceptif à l'éducation.",
+      "description_sha256": "352271ba605b2b217372b0e5cf1aebb84e27ed8e37621123388568cccad2bd73"
+    },
+    "13aab520-e65d-42ef-8b9d-8e6010b19ae3": {
+      "nom": "Cocker anglais",
+      "nom_original": "English Cocker Spaniel",
+      "description": "Le cocker anglais est un chien de chasse de taille moyenne, originaire d'Angleterre. Intelligent et amical, il aime faire plaisir.",
+      "description_sha256": "e4d3ddf7abf6e7e2796d4eff0ed93ba9b0e6c9c5a39119b144e42ea8253259b4"
+    },
+    "7460a973-58c6-4ac6-8cc9-00ae12f6b8fd": {
+      "nom": "Foxhound anglais",
+      "nom_original": "English Foxhound",
+      "description": "Le foxhound anglais est un chien courant historiquement utilisé pour la chasse au renard. Actif, énergique et amical, il est décrit comme intelligent et obéissant.",
+      "description_sha256": "5ea36bb7806f4ca781d8e1022ad159d25932e470ee36c53096245395e742d3e0"
+    },
+    "699a4ee6-564c-43e2-8932-5159657a29a8": {
+      "nom": "Setter anglais",
+      "nom_original": "English Setter",
+      "description": "Le setter anglais est un grand chien d'arrêt doux et intelligent, reconnaissable à son pelage soyeux et ondulé et à son tempérament calme.",
+      "description_sha256": "8d95ad7927633ee33fe05975aabc9c20f800afa8b66612637b44a9a07f7ff569"
+    },
+    "3b7aa8d3-4e4c-424b-bf4d-11453c26bb00": {
+      "nom": "Springer anglais",
+      "nom_original": "English Springer Spaniel",
+      "description": "Le springer anglais est un chien de chasse de taille moyenne développé pour lever et rapporter le gibier. Intelligent et énergique, il aime faire plaisir.",
+      "description_sha256": "3370e3e84f5c00d49a0ff541522a073590eff376cc7bdc66df2fc7d8f221ba94"
+    },
+    "1df4e248-3012-405c-838f-981c87d6a148": {
+      "nom": "English Toy Spaniel",
+      "nom_original": "English Toy Spaniel",
+      "description": "Le King Charles Spaniel est un petit chien anglais, élevé comme compagnon. Joueur, intelligent, affectueux et fidèle, il apprécie la vie de famille.",
+      "description_sha256": "9c91eff1b3ce88c9ba9259b04c71004d5618edeb1acbad1b491bdfde1989d73d"
+    },
+    "27ab345b-4e04-483f-bfdb-2a0031174a79": {
+      "nom": "Bouvier de l'Entlebuch",
+      "nom_original": "Entlebucher Mountain Dog",
+      "description": "Le bouvier de l'Entlebuch est un chien suisse de taille moyenne, connu pour son intelligence et sa loyauté.",
+      "description_sha256": "94e7affb08413d07432554252eaf47bfe1f519d08d9dbc206514609cbdd9dd42"
+    },
+    "75d3913b-d716-405e-b07b-081e40ba89d0": {
+      "nom": "Chien de la Serra da Estrela",
+      "nom_original": "Estrela Mountain Dog",
+      "description": "Le chien de la Serra da Estrela est un grand chien de montagne portugais, puissant et doté d'un double pelage épais. Intelligent et fidèle, il apprécie la compagnie, l'activité et la stimulation mentale.",
+      "description_sha256": "90452962ef043e2fb7a02a994c31e49660c2f83972ea08e78b2cd103cb417818"
+    },
+    "553ed85b-84e5-481d-919c-bde4250ef1fb": {
+      "nom": "Eurasier",
+      "nom_original": "Eurasier",
+      "description": "L'eurasier est un chien de taille moyenne, développé en Allemagne comme compagnon. Il est intelligent, fidèle et affectueux.",
+      "description_sha256": "95cfc0060993136e0c98dbdfd2b939ee11250b1e770eef3574bb245c5284e86d"
+    },
+    "9114c6b8-1ff4-42c9-8188-b669d20bfa5a": {
+      "nom": "Field Spaniel",
+      "nom_original": "Field Spaniel",
+      "description": "Le Field Spaniel est un chien anglais de taille moyenne, athlétique et intelligent. Appréciant l'eau, il était utilisé pour la chasse et la levée du gibier.",
+      "description_sha256": "1d687e161d6786ca3a39555608a8cd398d96c51114ee95c0b6cc8adbcce5389e"
+    },
+    "36e2aeb0-28a2-4052-bf97-788ceb5243dc": {
+      "nom": "Chien finnois de Laponie",
+      "nom_original": "Finnish Lapphund",
+      "description": "Le chien finnois de Laponie est un chien finlandais de taille moyenne, connu pour son double pelage épais et son tempérament amical.",
+      "description_sha256": "95703f8ddb981f0b7f14dfe21831798dddfb1bac94cf8c82c0c613012faa3fd3"
+    },
+    "6978f4da-e6a9-4f85-b120-d5ac9f416c36": {
+      "nom": "Spitz finlandais",
+      "nom_original": "Finnish Spitz",
+      "description": "Le spitz finlandais est un chien agile, historiquement utilisé pour la chasse au petit gibier. Intelligent et énergique, il se distingue par sa détermination.",
+      "description_sha256": "73b561c43923ed21ac38cedcad50dd160386060cfdab94ea9fc94f8c956c10a3"
+    },
+    "188075d0-5a8a-4829-8c3e-128d75b691ca": {
+      "nom": "Retriever à poil plat",
+      "nom_original": "Flat-Coated Retriever",
+      "description": "Le retriever à poil plat est un grand chien rapporteur anglais au pelage lisse et brillant. Vif, affectueux, intelligent et fidèle, il possède un instinct de rapport et une certaine indépendance.",
+      "description_sha256": "7d879449f21d409807da0e6bc34cf150d86b20cb59167c3d5e417bff97bc9a35"
+    },
+    "1fa29da4-8cc9-4f82-9c4d-cd93ee6dd6be": {
+      "nom": "Bouledogue français",
+      "nom_original": "French Bulldog",
+      "description": "Le bouledogue français est un petit chien joueur, élevé comme compagnon en France. Intelligent, affectueux et loyal, il apprécie la vie de famille.",
+      "description_sha256": "d72d0e360973399461842a655aff3cb3da38224ad2845e187200caae39ed35a7"
+    },
+    "27b8b673-5caa-4563-add8-8527a5c3762e": {
+      "nom": "Épagneul français",
+      "nom_original": "French Spaniel",
+      "description": "L'épagneul français est un chien de chasse puissant de taille moyenne. Intelligent, loyal, affectueux et actif, il apprécie l'exercice et la stimulation mentale.",
+      "description_sha256": "b7ab23a8c0d9889af50571fb132bb7e578a7fed241835710e5a7c4972fb6ea49"
+    },
+    "8a78ce08-b3ae-4db0-9048-1354cddb7450": {
+      "nom": "Chien d'arrêt allemand à poil long",
+      "nom_original": "German Longhaired Pointer",
+      "description": "Le chien d'arrêt allemand à poil long est un chien de taille moyenne au pelage épais et ondulé. Actif et fidèle, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "a359e4e2549e9b09b659d0cb3366315483e0a9d8844f1712eff2c346c6a12799"
+    },
+    "f9f8166b-aee7-4b32-bc01-170bddd89731": {
+      "nom": "Pinscher allemand",
+      "nom_original": "German Pinscher",
+      "description": "Le pinscher allemand est un chien de taille moyenne, énergique et intelligent, au poil court et lisse et à la silhouette athlétique.",
+      "description_sha256": "034f288826165a49dae54bd9e4637e96b577b17ed97243232ab2961ef2fe1d61"
+    },
+    "74a2d74a-48a3-4281-a473-abfcd59a0d60": {
+      "nom": "Berger allemand",
+      "nom_original": "German Shepherd Dog",
+      "description": "Le berger allemand est un grand chien de travail développé à la fin du XIXe siècle. Intelligent et fidèle, il est utilisé notamment pour le travail sur troupeau, la garde et la recherche. Il a besoin d'activité physique et mentale.",
+      "description_sha256": "962e33d952bff75dca7c8efdc13a3bf013cd0b3aefec9a8df2bc62c45f77d8e4"
+    },
+    "43578b4e-bca9-41b4-b493-cd9eb07d28dd": {
+      "nom": "Braque allemand à poil court",
+      "nom_original": "German Shorthaired Pointer",
+      "description": "Le braque allemand à poil court est un chien de chasse de taille moyenne à grande, connu pour son intelligence et son tempérament énergique.",
+      "description_sha256": "98a47724f4627762ad61188ccc9de351eb8fbf3cdbd9bdc04c084847996a7e24"
+    },
+    "937f2454-44f4-4a1d-b938-cdcd5d930b20": {
+      "nom": "Spitz allemand",
+      "nom_original": "German Spitz",
+      "description": "Le spitz allemand est un chien de petite à moyenne taille, connu pour son pelage épais et duveteux et son tempérament joueur.",
+      "description_sha256": "b00cc3c76f2512e82055abfd8ea364b0026c113325fdf21900832e6c5c8e65a9"
+    },
+    "ac5ad4bc-3abc-4a19-ae0c-afbef891f400": {
+      "nom": "Braque allemand à poil dur",
+      "nom_original": "German Wirehaired Pointer",
+      "description": "Le braque allemand à poil dur est un chien de chasse polyvalent, au pelage dense et résistant aux intempéries. Énergique, fidèle et désireux de plaire, il travaille sur des terrains variés.",
+      "description_sha256": "50bc2c8d0985442ca33568f810f25cb229c853211d09178c458728f9579154cc"
+    },
+    "4033b262-984d-458a-9a0d-aa8e9cdda8e4": {
+      "nom": "Schnauzer géant",
+      "nom_original": "Giant Schnauzer",
+      "description": "Le schnauzer géant est un grand chien de travail allemand, puissant et athlétique, au poil dur. Intelligent, loyal et actif, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "769b17f2b32ec7c3103c7f3bd919b3008ff7e45caf61aaabfd40da54881988f2"
+    },
+    "6c12d646-c06e-47ae-b322-998b737f54c1": {
+      "nom": "Glen of Imaal Terrier",
+      "nom_original": "Glen of Imaal Terrier",
+      "description": "Le terrier Glen of Imaal est un chien de petite à moyenne taille, historiquement utilisé pour la chasse au petit gibier. Actif, intelligent, loyal et amical, il possède un poil dur.",
+      "description_sha256": "6502b4ac10551b3ec0e5cce9d7935a2517462d6fdc5c2aa681c06ccfdea5436b"
+    },
+    "fee91641-2a2e-4c4f-b557-cff67c5803bc": {
+      "nom": "Golden Retriever",
+      "nom_original": "Golden Retriever",
+      "description": "Le golden retriever est un grand chien musclé, développé en Écosse pour rapporter le gibier. Il est intelligent, amical et désireux de plaire.",
+      "description_sha256": "54270b742e2b7685f3f2c308c30814a7058e470c0135492956ee5b3a5b29e349"
+    },
+    "1d355e56-02d2-494d-93b5-516ffc189d20": {
+      "nom": "Setter Gordon",
+      "nom_original": "Gordon Setter",
+      "description": "Le setter Gordon est un grand chien athlétique, initialement utilisé pour la chasse. Intelligent et énergique, il aime faire plaisir.",
+      "description_sha256": "34560c5fe4c75d58fcbf9dd7cc35bf068d0d5d182c7cf6d10ddb94db4b36b17f"
+    },
+    "f534c847-bed1-4b58-b194-dc06ecfe20f9": {
+      "nom": "Grand Basset Griffon Vendéen",
+      "nom_original": "Grand Basset Griffon Vendéen",
+      "description": "Le grand basset griffon vendéen est un chien courant français, énergique et joyeux, doté d'un instinct de chasse et de pistage. Intelligent et loyal, il peut se montrer indépendant.",
+      "description_sha256": "64a7fb5642a0c467b4294660226b520596d73a200219a20f5aaf752c1d94888e"
+    },
+    "eb5988dd-6ffe-453f-9ded-206c9a9026ed": {
+      "nom": "Dogue allemand",
+      "nom_original": "Great Dane",
+      "description": "Le dogue allemand est un grand chien puissant, historiquement utilisé pour la chasse au gros gibier en Allemagne. Il est décrit comme intelligent, loyal et doux.",
+      "description_sha256": "d392ec07fff793f22ce9b51dca3524bf03c8b5d420422671d0b48bb0e60798b2"
+    },
+    "ca34c3f8-40dc-4dec-aadf-2633016c7cc0": {
+      "nom": "Grand bouvier suisse",
+      "nom_original": "Greater Swiss Mountain Dog",
+      "description": "Le grand bouvier suisse est un chien de travail puissant, autrefois destiné à conduire et protéger le bétail. Il est intelligent, loyal et travailleur.",
+      "description_sha256": "b08c6288e612861dee1201b2b42246e4e0169292c800746e79b1c0a8004edbf4"
+    },
+    "9aafa721-a86d-4df6-880f-75fa117ee468": {
+      "nom": "Chien de montagne des Pyrénées",
+      "nom_original": "Great Pyrenees",
+      "description": "Le chien de montagne des Pyrénées est un grand chien puissant, historiquement destiné à conduire et garder les troupeaux. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "00712ded43d193ba99825818d2c974be3dccd872bf51908e198195156d99461f"
+    },
+    "305408b2-c3a8-4ec8-99f0-33b865dfaeb6": {
+      "nom": "Greyhound",
+      "nom_original": "Greyhound",
+      "description": "Le greyhound est un lévrier athlétique des îles Britanniques, connu pour sa vitesse, sa grâce et son endurance. Il était utilisé pour la poursuite du gibier et les courses.",
+      "description_sha256": "cc031fd3148894cf914a7c40e4d76a31d4a3453cb349076910234140964a74da"
+    },
+    "fc47d849-11a9-4a93-af90-c5ff054a20f3": {
+      "nom": "Chien courant de Hamilton",
+      "nom_original": "Hamiltonstovare",
+      "description": "Le chien courant de Hamilton est un chien de chasse suédois de taille moyenne. Amical, loyal et intelligent, il a besoin de beaucoup d'exercice et de stimulation mentale.",
+      "description_sha256": "f721be723835d52caa6151b01be4f5f30e2442f927858a05ba3f5654e384a32f"
+    },
+    "dbff689b-8370-4b6a-9306-215aba549102": {
+      "nom": "Chien de rouge du Hanovre",
+      "nom_original": "Hanoverian Scenthound",
+      "description": "Le chien de rouge du Hanovre est un chien courant allemand doté d'un instinct de chasse et de pistage. Énergique, intelligent et fidèle, il peut se montrer indépendant ou obstiné.",
+      "description_sha256": "901c4ae374ae0a1b67d127cc5fe6bcc56f1fcce0820008f728acb8442cbfd9d7"
+    },
+    "37b93400-0cfe-4fb1-8045-2bcbcfc98b9d": {
+      "nom": "Harrier",
+      "nom_original": "Harrier",
+      "description": "Le harrier est un chien courant de taille moyenne, historiquement utilisé pour chasser le lièvre. Actif, énergique et amical, il présente un tempérament équilibré et un pelage dense souvent tricolore.",
+      "description_sha256": "38f64766504a1a6258f3b4cbdf07c53d0f29c6265c9e94f459dd8e61cdb239f3"
+    },
+    "feaa80fe-68bc-42b9-b2b5-2220ec4ff615": {
+      "nom": "Bichon havanais",
+      "nom_original": "Havanese",
+      "description": "Le bichon havanais est un petit chien cubain, élevé comme compagnon. Joueur, intelligent, affectueux et fidèle, il apprécie la vie de famille.",
+      "description_sha256": "baded1c900924f264b53bafb0ee27646c4ff8e58d76defa6ec735e7952c4e66c"
+    },
+    "30f62219-e225-42cd-bd07-02425f944c07": {
+      "nom": "Hokkaido",
+      "nom_original": "Hokkaido",
+      "description": "Le Hokkaido est un chien japonais de taille moyenne au double pelage épais. Courageux, vigilant, loyal et protecteur, il bénéficie d'une éducation cohérente.",
+      "description_sha256": "ebf40c81db16a6949a78787e3554b59104a967bbc053683428b49529212b3e54"
+    },
+    "13d39af7-290b-4e8f-923b-4af0c93be1d3": {
+      "nom": "Hovawart",
+      "nom_original": "Hovawart",
+      "description": "Le hovawart est un grand chien puissant, développé en Allemagne pour la garde et la protection des biens. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "bc54b05125ce0a7356a1b504df8b30062642ce02b1b5104c0e7df113c286ec7c"
+    },
+    "4cebf59e-ddb1-40ab-8a48-ceacb2a54270": {
+      "nom": "Podenco d'Ibiza",
+      "nom_original": "Ibizan Hound",
+      "description": "Le podenco d'Ibiza est un chien de chasse originaire des îles Baléares, actif, amical et intelligent. Il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "568861c5b420a7ba1482a37ef3136b9dc5df3f759c352ff73c4307260ed18793"
+    },
+    "3c8a0a83-b3fc-48a6-a063-8fba06c4b894": {
+      "nom": "Berger islandais",
+      "nom_original": "Icelandic Sheepdog",
+      "description": "Le berger islandais est un chien énergique, historiquement utilisé pour conduire et garder les troupeaux en Islande. Il est intelligent, loyal et travailleur.",
+      "description_sha256": "5c4f107adce7f39e8b157d57246c316575283b30cf2e05b97e0802cbf0679913"
+    },
+    "caa684f6-7844-4400-a2f8-60f17f800295": {
+      "nom": "Setter irlandais rouge et blanc",
+      "nom_original": "Irish Red and White Setter",
+      "description": "Le setter irlandais rouge et blanc est un chien de chasse de taille moyenne, développé en Irlande. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "208ba384a2d257ee5dc385568136091270a0677ea81d4e801f60fbd2c06e8d61"
+    },
+    "89e06189-4e3c-43a3-9494-16073e888fc0": {
+      "nom": "Setter irlandais",
+      "nom_original": "Irish Setter",
+      "description": "Le setter irlandais est un chien de chasse de taille moyenne, décrit comme amical, énergique et intelligent.",
+      "description_sha256": "7558efd72ac58e75277bb490004231f1eeaa9db598fcefedc3fa53cefd3481e6"
+    },
+    "84b24bac-9b97-4bb0-a585-e8bb18de1a58": {
+      "nom": "Terrier irlandais",
+      "nom_original": "Irish Terrier",
+      "description": "Le terrier irlandais est un chien énergique de taille moyenne, autrefois utilisé pour chasser le petit gibier et les nuisibles. Il est intelligent, courageux et fidèle.",
+      "description_sha256": "6dea6a438a7d0ed9f22cf5dbffccb063c34e1b83829052e9e2aee2ebb2888118"
+    },
+    "f2e17571-e03c-42fe-bf13-ba20b9f96e93": {
+      "nom": "Épagneul d'eau irlandais",
+      "nom_original": "Irish Water Spaniel",
+      "description": "L'épagneul d'eau irlandais est un grand chien rapporteur, vif, énergique et intelligent. Fidèle à sa famille et indépendant, il possède un instinct de rapport du gibier.",
+      "description_sha256": "5bc915523cd71f1d689b0011603b81944e5bc729f3c014bb956e43d83c51ed66"
+    },
+    "0cef8682-d0c9-48f0-890b-f567eb2e7c2d": {
+      "nom": "Lévrier irlandais",
+      "nom_original": "Irish Wolfhound",
+      "description": "Le lévrier irlandais est un grand chien musclé, autrefois utilisé pour la chasse au loup. Il est décrit comme doux, intelligent et loyal.",
+      "description_sha256": "0972d0971b0b133884fcaa90af35dba0fa0201414e4955415326d341e8ac173e"
+    },
+    "6eab391a-9497-4283-b994-81a17b5810b1": {
+      "nom": "Petit lévrier italien",
+      "nom_original": "Italian Greyhound",
+      "description": "Le petit lévrier italien est un petit chien élancé, historiquement utilisé pour la chasse au petit gibier. Il est doux, intelligent et affectueux.",
+      "description_sha256": "827b18605775d880bbb155ee8f743bbb37b9350e985203c7e00c9bb75aab1cf7"
+    },
+    "e2d26edb-5af4-432e-a731-d72b90cbc55e": {
+      "nom": "Jagdterrier",
+      "nom_original": "Jagdterrier",
+      "description": "Le jagdterrier est un petit chien agile, développé en Allemagne pour la chasse au petit gibier. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "560c70ed7fa2bfac5e306dd81c39971617deea0072183fbbef856c80766a5d74"
+    },
+    "c24ba2fd-3fb2-49e9-b95e-748dc4d1196c": {
+      "nom": "Japanese Akitainu",
+      "nom_original": "Japanese Akitainu",
+      "description": "L'Akita Inu est un grand chien puissant originaire du Japon, historiquement associé aux combats canins. Il est décrit comme intelligent, loyal et protecteur.",
+      "description_sha256": "723144d499d32d372544200d73f71b35605e903593ec44b601794e1a0c4a0a51"
+    },
+    "9a128e96-c007-443b-a352-781de84660c4": {
+      "nom": "Épagneul japonais",
+      "nom_original": "Japanese Chin",
+      "description": "L'épagneul japonais est un petit chien élégant au pelage long et soyeux. Amical, joueur et agile, il était élevé comme compagnon de l'aristocratie japonaise.",
+      "description_sha256": "b937c725925512a8bf5174e7e033ec47d6ecb74437c23e667d4ea6649c40029c"
+    },
+    "1d18a7b3-ce08-41bb-a573-a99f89fb14f1": {
+      "nom": "Spitz japonais",
+      "nom_original": "Japanese Spitz",
+      "description": "Le spitz japonais est un petit chien actif au long pelage duveteux. Intelligent, fidèle et affectueux, il apprécie la compagnie de sa famille.",
+      "description_sha256": "bdb5a31a8c229c23b192602f478f35292de83674c89edbcc3639d523b7d848b3"
+    },
+    "087979f3-1c45-4d8a-a153-462bf5ea379e": {
+      "nom": "Terrier japonais",
+      "nom_original": "Japanese Terrier",
+      "description": "Le terrier japonais est un petit chien vif et énergique, doté d'un instinct de chasse. Intelligent et loyal, il peut se montrer indépendant et bénéficie d'une éducation cohérente.",
+      "description_sha256": "099249ce23ef8ea129d0bb2c34d2e72f9e5b0d03f99a306465c949124ea96dec"
+    },
+    "7fb7638f-861f-40d8-8277-69a87a48de5e": {
+      "nom": "Jindo",
+      "nom_original": "Jindo",
+      "description": "Le jindo est un chien coréen de taille moyenne, historiquement utilisé pour la chasse et la garde. Il est intelligent, indépendant et vigilant.",
+      "description_sha256": "d9e34441d73eec1497b19aa17b3e6ebe10478a147ad66fd280916412295fac45"
+    },
+    "cc82182f-5a9e-4bf3-a46a-a2074837bc4e": {
+      "nom": "Kai Ken",
+      "nom_original": "Kai Ken",
+      "description": "Le Kai Ken est un chien japonais de taille moyenne au pelage bringé et au corps musclé. Intelligent, loyal et vigilant, il était utilisé pour chasser dans les montagnes.",
+      "description_sha256": "886734517d846e4212b93356ae45081280915da7bd1d4da138c7e14cca6a7085"
+    },
+    "caf69af9-6fcb-4fb2-a543-d930513ac22a": {
+      "nom": "Chien d'ours de Carélie",
+      "nom_original": "Karelian Bear Dog",
+      "description": "Le chien d'ours de Carélie est un chien finlandais à double pelage épais. Actif, énergique, fidèle et courageux, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "cf8df360328442761e0390193cd9099158b62fd8d23cf99f94ef8110fb2318b6"
+    },
+    "df58876a-a3b9-4737-8b0e-90b422e9aa6b": {
+      "nom": "Keeshond",
+      "nom_original": "Keeshond",
+      "description": "Le keeshond est un chien de taille moyenne, historiquement utilisé aux Pays-Bas pour la garde. Intelligent, amical et joueur, il peut être un compagnon.",
+      "description_sha256": "fa0974251d6c2ad5e9a55b466bb21dee91d2ffaa6f7a61ddd71fdd5316328931"
+    },
+    "11d190ba-4f98-4671-8952-518e7fbcbd7b": {
+      "nom": "Kerry Blue Terrier",
+      "nom_original": "Kerry Blue Terrier",
+      "description": "Le Kerry Blue Terrier est un terrier irlandais de taille moyenne. Actif, intelligent et fidèle à sa famille, il possède un pelage ondulé.",
+      "description_sha256": "634dafabf925adc3b4921587db928181b3b5e00f31c77a8c44ad31e729d09241"
+    },
+    "3fb566ec-ed2b-4ede-8d9e-0155e3eeccb3": {
+      "nom": "Kishu Ken",
+      "nom_original": "Kishu Ken",
+      "description": "Le Kishu Ken est un chien japonais de taille moyenne, historiquement utilisé pour la chasse. Il est intelligent, indépendant et vigilant.",
+      "description_sha256": "721d353032e5e8f2e52d01ff58a31891f48c0772c5cd9581cd72f14a4f89f1d3"
+    },
+    "63ada456-e0c7-4b52-9759-25efec4dc540": {
+      "nom": "Komondor",
+      "nom_original": "Komondor",
+      "description": "Le komondor est un grand chien hongrois au pelage blanc caractéristique formant des cordons. Indépendant et protecteur, il était utilisé pour garder les troupeaux.",
+      "description_sha256": "13442bfdecc0d019ec0d56e41f8bc77e0a46ae234851f0b16d2ce313b66cad89"
+    },
+    "c69ce556-3d9b-4546-98b1-76c27121115e": {
+      "nom": "Kromfohrlander",
+      "nom_original": "Kromfohrlander",
+      "description": "Le kromfohrländer est un chien allemand de petite à moyenne taille, actif, énergique, intelligent et amical. Son pelage peut présenter différents motifs et couleurs.",
+      "description_sha256": "ac0d2a09df7a5b9ab7c7fe1a501ec2f214657e85539dafb2f1c51fb545978bc9"
+    },
+    "9cb2e6d5-bacb-4b14-a534-7b1b243045b0": {
+      "nom": "Kuvasz",
+      "nom_original": "Kuvasz",
+      "description": "Le kuvasz est un grand chien musclé, initialement destiné à protéger le bétail. Intelligent et fidèle, il peut être réservé avec les inconnus.",
+      "description_sha256": "4be08dcda735507ab26599e395542ac85a8e569b5ac590fc90ed4996eda1658f"
+    },
+    "9d7c4db8-b9cf-4ed3-af8e-86fc56fbf251": {
+      "nom": "Labrador Retriever",
+      "nom_original": "Labrador Retriever",
+      "description": "Le labrador retriever est un grand chien musclé, historiquement élevé au Canada pour rapporter le gibier. Intelligent et amical, il aime faire plaisir.",
+      "description_sha256": "6d67ba06fee58cdba35d7a1b79f0eb3e293d896cb64b018772d72e2946a728a8"
+    },
+    "29a93640-0e51-4a03-8675-d16ddcdde345": {
+      "nom": "Lagotto Romagnolo",
+      "nom_original": "Lagotto Romagnolo",
+      "description": "Le Lagotto Romagnolo est un chien italien agile, intelligent, énergique et déterminé, historiquement associé à la chasse.",
+      "description_sha256": "020885a1b5666927fb167bc5607a797e1a6e2242ddcca362922dbb6c9c4a24c0"
+    },
+    "21ee6f2c-4250-45f5-badd-51ed6c6c450b": {
+      "nom": "Lakeland Terrier",
+      "nom_original": "Lakeland Terrier",
+      "description": "Le Lakeland Terrier est un petit terrier agile, au poil dur et résistant aux intempéries.",
+      "description_sha256": "0e7855baca8d648c7b5a98e09a864db704bb494f8aee47276f6160e1da3f4d1f"
+    },
+    "07c54488-8697-4785-b68f-93296bb24f06": {
+      "nom": "Lancashire Heeler",
+      "nom_original": "Lancashire Heeler",
+      "description": "Le Lancashire Heeler est un chien anglais de petite taille, actif, intelligent, loyal et amical. Il présente un pelage court et dense.",
+      "description_sha256": "5cca5c5f6b295b59f3807fdb352d3b56d01dbcc056f41ac58f32f16c22051d8f"
+    },
+    "dcd92616-487b-4776-8a0d-060d4ba9c021": {
+      "nom": "Berger finnois de Laponie",
+      "nom_original": "Lapponian Herder",
+      "description": "Le berger finnois de Laponie est un chien de troupeau finlandais de type spitz, de petite à moyenne taille.",
+      "description_sha256": "5fdacc4ea7856bfe1d81215e54b32cdc796c92570d2b00218db5e7fd23afc4c7"
+    },
+    "0780919e-5b5d-4883-9c09-c6d150e224ce": {
+      "nom": "Leonberg",
+      "nom_original": "Leonberger",
+      "description": "Le leonberg est un grand chien puissant, historiquement associé au travail agricole en Allemagne. Il est décrit comme intelligent, doux et loyal.",
+      "description_sha256": "c42e865b8dff1827d9e2017079fefd92ccaafcb65ddab13e46967114e36b0489"
+    },
+    "bf1a3791-0df3-4338-9b99-53ac4641bdda": {
+      "nom": "Lhasa Apso",
+      "nom_original": "Lhasa Apso",
+      "description": "Le Lhassa Apso est un petit chien tibétain élevé comme compagnon. Joueur, intelligent, indépendant et affectueux, il apprécie la vie de famille.",
+      "description_sha256": "b5a64aed7aa59de86f65f608d99ce8a252a2a719905775e6f6f3ff8ad7f5403b"
+    },
+    "9228d16a-8a13-447c-90a4-0bafdf31aef4": {
+      "nom": "Petit chien lion",
+      "nom_original": "Löwchen",
+      "description": "Le petit chien lion est un petit chien actif et joueur. Fidèle, amical et désireux de plaire, il aime être auprès de sa famille.",
+      "description_sha256": "f9a3fc90fd9f44d8b6a953fb0a1d941a369213448c5cffb641322e2d94b2f420"
+    },
+    "521d8c02-32b9-4b50-8f0d-f791b4bfe697": {
+      "nom": "Bichon maltais",
+      "nom_original": "Maltese",
+      "description": "Le bichon maltais est un petit chien élégant au long pelage soyeux. Affectueux, joyeux, doux et joueur, il apprécie la compagnie de sa famille.",
+      "description_sha256": "d79bcd8ec3bc87ea03ee1af3f01969a7ee9cdde8c70f8f55db40e410328308d6"
+    },
+    "983e5341-b39b-43d0-bc92-ec57e99ffbfe": {
+      "nom": "Manchester Terrier (standard)",
+      "nom_original": "Manchester Terrier (Standard)",
+      "description": "Le Manchester Terrier standard est un petit terrier anglais vif et énergique, au pelage court généralement noir et feu. Intelligent, fidèle et affectueux, il apprend facilement.",
+      "description_sha256": "4db79bba00e6dfc39f679bf9abb9589f58e363a16d18ebf380c18634ae73fe66"
+    },
+    "9b61bf4c-7024-4fb3-af78-e10ac05bab42": {
+      "nom": "Manchester Terrier (toy)",
+      "nom_original": "Manchester Terrier (Toy)",
+      "description": "Le Manchester Terrier miniature est un petit chien énergique, initialement élevé pour chasser les rats.",
+      "description_sha256": "f4501c93a452073d44f9c1246a5192f913fcda103e37f57736334ca021674d7e"
+    },
+    "da3946bb-9281-4ee3-b39a-f4434a433628": {
+      "nom": "Mastiff",
+      "nom_original": "Mastiff",
+      "description": "Le mastiff est un grand chien puissant, historiquement destiné à la garde et à la protection des biens. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "23c5b3350846c8377da1c9294094bdddfdc9e58847dce20d11fc4965d4546938"
+    },
+    "740a0fe5-c377-432f-a0dd-33142a23876f": {
+      "nom": "Berger américain miniature",
+      "nom_original": "Miniature American Shepherd",
+      "description": "Le berger américain miniature est un petit chien énergique, développé aux États-Unis pour le travail sur troupeau. Il est intelligent, loyal et travailleur.",
+      "description_sha256": "bd2126afd782c93164365417a50551225c35eda06266558e61d14dc78bb852f0"
+    },
+    "a2480fdc-1200-48f6-974b-e0cd642e5fff": {
+      "nom": "Bull terrier miniature",
+      "nom_original": "Miniature Bull Terrier",
+      "description": "Le bull terrier miniature est un petit chien énergique originaire d'Angleterre, dont l'histoire est liée aux combats contre des taureaux. Il est intelligent, joueur et affectueux.",
+      "description_sha256": "aad1fb9525065fcbdabe9ef72dce0f3a20de3b2291f1138ab2c83a29462ff170"
+    },
+    "ec7eae56-137b-4f7e-86e9-1e008c2e3294": {
+      "nom": "Pinscher nain",
+      "nom_original": "Miniature Pinscher",
+      "description": "Le pinscher nain est un petit chien allemand compact et vif, au poil court et lisse. Intelligent, fidèle et affectueux, il a besoin d'exercice régulier et de stimulation mentale.",
+      "description_sha256": "41c51f6d29b3571a94d61b2a942f916519af7115df96edd4feee1bf3bdfcf3ec"
+    },
+    "e9579b15-81f7-40ea-98e7-21af2631dceb": {
+      "nom": "Schnauzer nain",
+      "nom_original": "Miniature Schnauzer",
+      "description": "Le schnauzer nain est un petit chien allemand développé à la fin du XIXe siècle, au double pelage dur. Intelligent, actif, vigilant et loyal, il apprécie la compagnie de sa famille.",
+      "description_sha256": "31ed078acb0493640f202684c3ddac8374f5d41b4ad5126d31fcdd919ae990ce"
+    },
+    "ed4e6095-eaf9-4e93-9736-705fbcf2ce68": {
+      "nom": "Mountain Cur",
+      "nom_original": "Mountain Cur",
+      "description": "Le Mountain Cur est un chien américain puissant, historiquement destiné à la chasse et à la garde. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "99733653f81df982c1f68c919f20a4cb74b99dff5dc4b101ff79d842e9952122"
+    },
+    "0eb894c2-d394-41b6-b8b4-c93328fbb08a": {
+      "nom": "Mudi",
+      "nom_original": "Mudi",
+      "description": "Le mudi est un chien hongrois de petite à moyenne taille, connu pour son intelligence et sa polyvalence.",
+      "description_sha256": "cb5f10646903198be3dae90a6731036218601b4dfb3f04fd7642b577d822e10b"
+    },
+    "1fa5afe6-4105-447c-9e18-a69ac4a7c8b3": {
+      "nom": "Mâtin de Naples",
+      "nom_original": "Neapolitan Mastiff",
+      "description": "Le mâtin de Naples est un grand molosse puissant au pelage court et épais. Sa tête massive et son corps musclé sont caractéristiques. Loyal et calme, il possède un fort instinct protecteur.",
+      "description_sha256": "c60f80d20a9dddf2c2073e333c93d7dab6676b091375708a5c1e043ec6d6e7da"
+    },
+    "848c0ddc-268b-4ba3-931e-1a6e7853c01d": {
+      "nom": "Nederlandse Kooikerhondje",
+      "nom_original": "Nederlandse Kooikerhondje",
+      "description": "Le kooikerhondje est un petit chien néerlandais énergique, historiquement utilisé pour la chasse au canard. Intelligent, joueur et affectueux, il peut être un compagnon.",
+      "description_sha256": "c3bacb209221884a79c781f5220515981a845a488cea96ddb8070596a543cf34"
+    },
+    "3f5ec130-8f1e-41fb-b614-26dda736375f": {
+      "nom": "Terre-neuve",
+      "nom_original": "Newfoundland",
+      "description": "Le terre-neuve est un grand chien musclé, autrefois utilisé pour travailler sur les bateaux et dans l'eau. Il est décrit comme doux et intelligent.",
+      "description_sha256": "1f9e9aefe5015efd6eb9e3b854dd137b2dcfbe6866494b499bde6bed2b4f75bb"
+    },
+    "5a9bd4e9-6346-4c40-ac39-f42b12da555b": {
+      "nom": "Norfolk Terrier",
+      "nom_original": "Norfolk Terrier",
+      "description": "Le Norfolk Terrier est un petit chien énergique, historiquement utilisé en Angleterre pour la chasse au petit gibier. Il est intelligent, joueur et affectueux.",
+      "description_sha256": "aba825b143b59431b218b503e8ebe75215ef1e6e43d186050db6c0ac1ad9134a"
+    },
+    "6ed6cebe-6b66-4839-a7d4-4b1c930be0d7": {
+      "nom": "Spitz de Norrbotten",
+      "nom_original": "Norrbottenspets",
+      "description": "Le spitz de Norrbotten est un petit chien suédois, autrefois utilisé pour la chasse au petit gibier. Intelligent, joueur, énergique et affectueux, il peut être un compagnon.",
+      "description_sha256": "8ebf00aa47181521376792aae4c775d57b1db8bca522e29595132c083f153289"
+    },
+    "bf7bd04b-b5fb-4195-b793-81c8e08c5839": {
+      "nom": "Buhund norvégien",
+      "nom_original": "Norwegian Buhund",
+      "description": "Le buhund norvégien est un chien de travail de taille moyenne, historiquement destiné à conduire et garder les troupeaux. Il est intelligent, amical et énergique.",
+      "description_sha256": "2c7118beb3822b08ea6a61af59099a8c85ef3cbc4bc759ba91ef69a784d620b0"
+    },
+    "5b89a1a3-549f-4166-b6c7-188926b89caa": {
+      "nom": "Chien d'élan norvégien",
+      "nom_original": "Norwegian Elkhound",
+      "description": "Le chien d'élan norvégien est un ancien chien de chasse et de garde de type spitz. Puissant, intelligent, indépendant et loyal, il possède un double pelage épais.",
+      "description_sha256": "84ae8e651342496078bf8de4c7869c874f3d47567056a6cc8a62b5485cf41061"
+    },
+    "518ae773-39ae-4139-963d-d2c1594ff971": {
+      "nom": "Lundehund norvégien",
+      "nom_original": "Norwegian Lundehund",
+      "description": "Le lundehund norvégien est un petit chien agile, historiquement utilisé pour la chasse aux macareux. Intelligent, joueur et énergique, il peut être un compagnon.",
+      "description_sha256": "7d48dbfec3948fb4f5c0c508486434ec3df738bb0c870b51b06d889312baacd9"
+    },
+    "1042a426-55b1-4129-8331-1c54b4f5c506": {
+      "nom": "Norwich Terrier",
+      "nom_original": "Norwich Terrier",
+      "description": "Le Norwich Terrier est un petit chien anglais compact et vif, au poil dur. Intelligent, amical et affectueux, il apprécie la compagnie, l'exercice et la stimulation mentale.",
+      "description_sha256": "61cfd8cc99850b0eeb9366580ed086414ffc9f5006ac464c31d5b678fc54701d"
+    },
+    "f26e0db8-36ce-42de-bf31-b3c78729ff54": {
+      "nom": "Retriever de Nouvelle-Écosse",
+      "nom_original": "Nova Scotia Duck Tolling Retriever",
+      "description": "Le retriever de Nouvelle-Écosse est un chien de chasse de taille moyenne, actif et énergique. Intelligent, loyal et affectueux, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "76fada9f46dec60dd5b1ff57454264aa78718cd3e00267fe39053eebf5941ab5"
+    },
+    "169f3d91-4430-452e-8dac-8399286444d8": {
+      "nom": "Bobtail",
+      "nom_original": "Old English Sheepdog",
+      "description": "Le bobtail est un grand chien de troupeau anglais au double pelage épais. Doux, affectueux, intelligent et fidèle, il possède un instinct de conduite et de protection des troupeaux.",
+      "description_sha256": "6f0458fdaf1161f03f8520b6f895cc43d8ee57c4ae5ad5585ee4455b99f1f42c"
+    },
+    "8acfbb7f-f4b8-4e56-b64a-283a007a77eb": {
+      "nom": "Chien à loutre",
+      "nom_original": "Otterhound",
+      "description": "Le chien à loutre est un grand chien athlétique, autrefois utilisé en Angleterre pour chasser la loutre. Intelligent, joueur et affectueux, il peut être un compagnon.",
+      "description_sha256": "13d40427d6152b2d9ef32cf63d5d803777cc5f867ac2497eb7090672d5f9ea6e"
+    },
+    "88591552-b3bd-45fd-931c-5c8b88aad4f2": {
+      "nom": "Papillon",
+      "nom_original": "Papillon",
+      "description": "Le papillon est un petit chien de compagnie actif, intelligent, amical et sociable. Son pelage long et soyeux peut présenter différentes couleurs.",
+      "description_sha256": "1e4e39f09c37960c245061ee8de59240c63e5854b98ec6bff239187151189524"
+    },
+    "5d5a842e-7eea-4355-93d2-d0b9ff23fa3d": {
+      "nom": "Parson Russell Terrier",
+      "nom_original": "Parson Russell Terrier",
+      "description": "Le Parson Russell Terrier est un petit chien énergique, historiquement utilisé pour la chasse au petit gibier. Il est intelligent et joueur.",
+      "description_sha256": "bc2ad84d56e524728f344ed7bdc74c67f8ed765ac7160a27f20781e79a3655bf"
+    },
+    "dd9017cb-368d-4013-8e9c-01ec3f305365": {
+      "nom": "Pékinois",
+      "nom_original": "Pekingese",
+      "description": "Le pékinois est un petit chien chinois au long pelage soyeux. Intelligent, fidèle et affectueux, il apprécie la compagnie de sa famille et bénéficie d'une activité régulière.",
+      "description_sha256": "46f9de4455529b7879822492dc3eae5fafd20b9400e22c84482d0969603cb20d"
+    },
+    "2a4b364b-ec99-467c-b86c-516415601771": {
+      "nom": "Pembroke Welsh Corgi",
+      "nom_original": "Pembroke Welsh Corgi",
+      "description": "Le Welsh Corgi Pembroke est un petit chien gallois au pelage épais. Intelligent, actif et loyal, il apprécie l'exercice et la stimulation mentale.",
+      "description_sha256": "d9eac159c58c0fb9f470909e7c28e674b50ecfc39f4af20544c12465ffc5df43"
+    },
+    "399c6552-7b4f-418c-a3cc-951cf6752a2e": {
+      "nom": "Dogue des Canaries",
+      "nom_original": "Perro de Presa Canario",
+      "description": "Le dogue des Canaries est un grand chien à poil court, intelligent, loyal, courageux et vigilant. Indépendant, il possède un instinct de garde et de protection.",
+      "description_sha256": "2c19a3670dcbc645c7a4ea39458873f00a0d2d6d5366f545328172c8663ac332"
+    },
+    "4205d787-90f6-4f53-8dc9-87d9b61d90be": {
+      "nom": "Chien nu du Pérou",
+      "nom_original": "Peruvian Inca Orchid",
+      "description": "Le chien nu du Pérou est un chien agile, historiquement associé à la chasse au petit gibier au Pérou. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "d67c0f9fe62a0de482e5c3d297f5f0b363ff93fe0b3027f7dcdc31cee9a9f554"
+    },
+    "22d12a56-28eb-491b-bbae-550966e95d51": {
+      "nom": "Petit Basset Griffon Vendéen",
+      "nom_original": "Petit Basset Griffon Vendéen",
+      "description": "Le petit basset griffon vendéen est un petit chien français, énergique et historiquement utilisé pour la chasse au petit gibier. Il est intelligent, joueur et affectueux.",
+      "description_sha256": "f9dd0378390a06cb6ca7b25b2deebc70e71062106e398173c08a9de45dcd1fea"
+    },
+    "3170fc88-fde0-4604-ab69-cf238a829a6a": {
+      "nom": "Chien du pharaon",
+      "nom_original": "Pharaoh Hound",
+      "description": "Le chien du pharaon est un chien maltais de taille moyenne, au pelage court et lisse et aux grandes oreilles dressées. Loyal, affectueux et actif, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "b39ac5fde966e12cda802410599b851d5589e731e3c8d08744591d5e6b97afac"
+    },
+    "b4391694-dcb7-4a30-91f3-d63e2bca25ac": {
+      "nom": "Plott",
+      "nom_original": "Plott",
+      "description": "Le Plott est un chien américain de taille moyenne, actif et fidèle, au poil court et épais. Il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "1399825112f0a7bac69decb9242ff59242e99f177161385a2b89b8fac2602297"
+    },
+    "33f28453-ae29-41be-8f02-e9cd16c7efbd": {
+      "nom": "Pointer",
+      "nom_original": "Pointer",
+      "description": "Le pointer est un chien athlétique de taille moyenne, au poil court et lisse. Il se distingue par son odorat développé et son aptitude à marquer l'arrêt devant le gibier.",
+      "description_sha256": "e7b8cb5a0bc4a27ea30684e5f5fcb36120f7d8097b93b01751399cdc0acbb1a9"
+    },
+    "99df1640-53ec-4d7d-a70e-05f81af9dbd4": {
+      "nom": "Berger polonais de plaine",
+      "nom_original": "Polish Lowland Sheepdog",
+      "description": "Le berger polonais de plaine est un chien de taille moyenne, historiquement destiné à conduire et protéger le bétail. Il est intelligent, loyal et travailleur.",
+      "description_sha256": "9e10950fdc9eb69429ff4efe9bed3254fa086f08c74312ddb2b02c5dde30d262"
+    },
+    "b7211a59-787d-4b34-b390-77b9b0dc5b9d": {
+      "nom": "Spitz nain",
+      "nom_original": "Pomeranian",
+      "description": "Le spitz nain est un petit chien joueur, élevé comme compagnon. Il est intelligent, affectueux et fidèle.",
+      "description_sha256": "33b2cefbdc9ef97625b672754fb5af1b157df93aa82e9eae5be7aa8257ab75de"
+    },
+    "3f17b92b-bd0c-499a-bc84-da8f2a206bab": {
+      "nom": "Caniche nain",
+      "nom_original": "Poodle (Miniature)",
+      "description": "Le caniche nain est un petit chien agile, issu d'une lignée historiquement associée à la chasse au gibier d'eau. Intelligent et amical, il aime faire plaisir.",
+      "description_sha256": "d6cde69ada2e392d7169b92a95bcd8a7f8c7dde230354094ff765644f3ce917c"
+    },
+    "710ba3fe-c4ee-4d7c-b5cc-1cb19a4815fc": {
+      "nom": "Grand caniche",
+      "nom_original": "Poodle (Standard)",
+      "description": "Le grand caniche est un chien élégant au pelage épais et bouclé. Intelligent, actif et loyal, il apprend facilement et a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "0f7552645c352925aa91be64785bc97637ffa3878aa8fa915b2b7f05dad519a0"
+    },
+    "780895fe-5194-4ace-a365-f95dfdcde4c2": {
+      "nom": "Caniche toy",
+      "nom_original": "Poodle (Toy)",
+      "description": "Le caniche toy est un petit chien intelligent, joueur, énergique et affectueux, issu de lignées historiquement utilisées pour le rapport du gibier d'eau.",
+      "description_sha256": "56429e25201a704bfd6d24d37f14feaeb4d83ec0e490eb7113478131e2695f1a"
+    },
+    "9b1bc137-68fe-4e7a-8b7f-3ae5481de7c2": {
+      "nom": "Porcelaine",
+      "nom_original": "Porcelaine",
+      "description": "Le porcelaine est un chien de chasse français agile, historiquement utilisé pour le petit gibier. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "d06121e0175681187bd369ebcd4f44ed6e5fb2a9136a470d3e2be10dc31178c0"
+    },
+    "24e38e8b-4c92-4cd9-a6bb-87acc9e53f95": {
+      "nom": "Podengo portugais",
+      "nom_original": "Portuguese Podengo",
+      "description": "Le podengo portugais est un chien agile, historiquement utilisé pour la chasse au petit gibier. Il est intelligent, énergique et indépendant.",
+      "description_sha256": "7f4e47bdadd0a55660d1e2ee61efefcd05af038dc38beda4b421d73407824c79"
+    },
+    "50c576c9-336f-4269-ad1f-5bd55a490d68": {
+      "nom": "Petit podengo portugais",
+      "nom_original": "Portuguese Podengo Pequeno",
+      "description": "Le petit podengo portugais est un petit chien agile, aux sens développés, rapide et polyvalent. Il était utilisé pour chasser les lapins, les rats et le petit gibier.",
+      "description_sha256": "5ed9449eb203ad0a187822dd49149884509959e65c3600848534bcfa02550e44"
+    },
+    "4348208f-eb27-480f-bf3a-3f7c6b5de312": {
+      "nom": "Braque portugais",
+      "nom_original": "Portuguese Pointer",
+      "description": "Le braque portugais est un chien de taille moyenne, au pelage court et épais. Actif, énergique et fidèle, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "1e0cb132eb087a6035a5bff0ffab50c48b41d754f286a1211b375145f375d1cb"
+    },
+    "112035a1-3ec1-4fd2-80c7-2fb96936ddec": {
+      "nom": "Chien de berger portugais",
+      "nom_original": "Portuguese Sheepdog",
+      "description": "Le chien de berger portugais est un chien de troupeau de taille moyenne, intelligent et loyal, décrit comme amical avec les humains et les autres animaux.",
+      "description_sha256": "aaac523f297ce3044fa775dbac764e7c4ecbd31c0bebb8e7b2c9e9b895dbc4b1"
+    },
+    "b8c442e2-3359-47b3-962e-516835519252": {
+      "nom": "Chien d'eau portugais",
+      "nom_original": "Portuguese Water Dog",
+      "description": "Le chien d'eau portugais est un chien de travail de taille moyenne, actif, intelligent et fidèle, au pelage souvent ondulé. Il apprend facilement et a besoin d'activité physique et mentale.",
+      "description_sha256": "c8d157e2edaf845583ecd1af30ebc309b47cd7c5d94afa9f6a3f2d9dd63e47b8"
+    },
+    "a220a1fa-ce93-423f-b426-59c681024ef8": {
+      "nom": "Pudelpointer",
+      "nom_original": "Pudelpointer",
+      "description": "Le pudelpointer est un grand chien de chasse allemand, athlétique, intelligent, énergique et déterminé.",
+      "description_sha256": "60cd457ee15c40ef9e48843573ed056666a006af98efac253b71ca625b72a9a1"
+    },
+    "a6ea38ed-f692-478e-af29-378d0e2cc270": {
+      "nom": "Carlin",
+      "nom_original": "Pug",
+      "description": "Le carlin est un petit chien chinois, joueur et fidèle, connu pour son expression caractéristique et son tempérament attachant. Il était élevé comme compagnon de la cour impériale.",
+      "description_sha256": "e5cfdde605b2ce4f0aaee46ac0b5760bb9040f424b00f9d9256bf295066db6e5"
+    },
+    "a0749db5-9ce2-4483-b724-c0df79070618": {
+      "nom": "Puli",
+      "nom_original": "Puli",
+      "description": "Le puli est un chien hongrois agile, historiquement destiné à conduire et garder le bétail. Il est intelligent, loyal et travailleur.",
+      "description_sha256": "dba32669bdf40d9be37b5e122bb9f91c85a0c3d9e9936b24b5350adc662e0c72"
+    },
+    "eb2b5c02-e2ec-43d0-a41f-fbd757f394a8": {
+      "nom": "Pumi",
+      "nom_original": "Pumi",
+      "description": "Le pumi est un chien hongrois agile et énergique, historiquement destiné au travail sur troupeau. Il est intelligent et travailleur.",
+      "description_sha256": "e8985696cbfd3ccb11e6902f79c192734f5b380cdfb0ae8162c3956be9aee361"
+    },
+    "aecc4be6-63e1-401c-acf9-55f3dd5202e0": {
+      "nom": "Mâtin des Pyrénées",
+      "nom_original": "Pyrenean Mastiff",
+      "description": "Le mâtin des Pyrénées est un grand chien puissant originaire des Pyrénées espagnoles, doté d'un double pelage épais. Intelligent et loyal, il bénéficie d'activité et de stimulation mentale.",
+      "description_sha256": "1c5ab01d8aebed35b8953d0ab55f83af44786f1e5802dadb2c603e04ed8ef2c7"
+    },
+    "4ea632d4-0ebb-42b2-ac86-ba0aaf07c9a0": {
+      "nom": "Berger des Pyrénées",
+      "nom_original": "Pyrenean Shepherd",
+      "description": "Le berger des Pyrénées est un petit chien agile, historiquement utilisé pour conduire et garder le bétail dans les montagnes. Il est intelligent, énergique et travailleur.",
+      "description_sha256": "ba59b409992673096a0dadf2cd996cfd714f402a0c180400cf81e80fb71327ae"
+    },
+    "9926cd59-5614-4a14-91bd-d09959916bc4": {
+      "nom": "Rafeiro do Alentejo",
+      "nom_original": "Rafeiro do Alentejo",
+      "description": "Le Rafeiro de l'Alentejo est un grand chien portugais puissant, initialement destiné à la garde des biens. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "a6b01ed7ad546c86059a05f90efe47cdccf7577f1b581e4a4909b8b449151fe7"
+    },
+    "381bd789-3be9-4bb5-aab6-16381134b1d2": {
+      "nom": "Rat Terrier",
+      "nom_original": "Rat Terrier",
+      "description": "Le Rat Terrier est un petit chien historiquement élevé pour chasser les rats et autres petits rongeurs. Il est énergique et joueur.",
+      "description_sha256": "900a3e8daf5b254b52b5d015196f9552367c17f48180d53acf17dbbb8d71a440"
+    },
+    "0af27828-f1f6-41d4-8580-48025d5e182c": {
+      "nom": "Redbone Coonhound",
+      "nom_original": "Redbone Coonhound",
+      "description": "Le Redbone Coonhound est un grand chien américain athlétique, historiquement utilisé pour la chasse au raton laveur. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "7fc54cc64450b86857fdf3a637456a75d57cdcdffb822e5bf0388dd2d2e103f5"
+    },
+    "09d3fe1d-03d7-46d8-ad86-d66288563673": {
+      "nom": "Chien de Rhodésie à crête dorsale",
+      "nom_original": "Rhodesian Ridgeback",
+      "description": "Le chien de Rhodésie à crête dorsale est un grand chien athlétique, autrefois utilisé pour la chasse au gros gibier au Zimbabwe. Il est intelligent, indépendant et fidèle.",
+      "description_sha256": "207a6bc3d72460910a4b5a4914cdbf801d773acde1e24ef1dc3669d368abf9f2"
+    },
+    "c5926f0a-c5f5-47b0-888a-2e949694e810": {
+      "nom": "Berger roumain des Carpates",
+      "nom_original": "Romanian Carpathian Shepherd",
+      "description": "Le berger roumain des Carpates est un grand chien puissant, initialement destiné à protéger le bétail. Il est connu pour son instinct protecteur et ses aptitudes au travail.",
+      "description_sha256": "008d94fc60feb2eab2d4dc3308d910f40177f7ebe7e58c9c8f18b4b643441b49"
+    },
+    "e276b208-3b97-4b3f-ab99-5d083e8a50d6": {
+      "nom": "Berger roumain de Mioritza",
+      "nom_original": "Romanian Mioritic Shepherd Dog",
+      "description": "Le berger roumain de Mioritza est un grand chien au pelage abondant, originaire des Carpates roumaines. Intelligent, loyal et protecteur, il était utilisé pour garder les troupeaux de moutons.",
+      "description_sha256": "adda9c7beeee3ad31c245d666dceab67a6b58db5937b869083fd89734d7f0f07"
+    },
+    "11f90c78-8f4c-43f7-bc47-fab733a33c6b": {
+      "nom": "Rottweiler",
+      "nom_original": "Rottweiler",
+      "description": "Le rottweiler est un grand chien puissant, historiquement développé en Allemagne pour conduire et garder le bétail. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "fd10b31ee3c54f174357d00e880d44d8c68d074195be9ddc8c2a036fc5f1a9f8"
+    },
+    "ff7758e7-c33d-472d-ab8d-04d3a6354b39": {
+      "nom": "Russell Terrier",
+      "nom_original": "Russell Terrier",
+      "description": "Le Russell Terrier est un petit chien anglais vif et énergique. Intelligent, fidèle et affectueux, il a besoin de beaucoup d'exercice et de stimulation mentale.",
+      "description_sha256": "ec4c7937c57b17ba84bdbea4da4c1aa41301fccc4bf84918a05277654f61ace0"
+    },
+    "8541e4d7-5f08-40db-bda3-1fc0cfeec869": {
+      "nom": "Petit chien russe",
+      "nom_original": "Russian Toy",
+      "description": "Le petit chien russe est un petit chien compact et robuste, au tempérament vif et actif. Intelligent, fidèle et affectueux, il apprend facilement et aime faire plaisir.",
+      "description_sha256": "165e6867d5258375d39965e9fd85dc7c4885690059ffe15c7558425c198518fb"
+    },
+    "8d8acfdf-54a9-46fa-a5e6-e5d1ed3c7528": {
+      "nom": "Russian Tsvetnaya Bolonka",
+      "nom_original": "Russian Tsvetnaya Bolonka",
+      "description": "Le Bolonka russe est un petit chien joueur, élevé en Russie comme compagnon. Il est intelligent, affectueux et fidèle.",
+      "description_sha256": "40c24d2257bf1af411e75ee48cfe200a7d9882d763dee049cdc7c75c5f554599"
+    },
+    "e0c3dc07-73d6-4209-ae0b-8ddd99817287": {
+      "nom": "Saint-bernard",
+      "nom_original": "Saint Bernard",
+      "description": "Le saint-bernard est un grand chien puissant au pelage épais, souvent rouge et blanc ou brun et blanc. Connu pour sa force, son endurance et sa douceur, il était associé aux moines de l'hospice du Grand-Saint-Bernard.",
+      "description_sha256": "6f931b1b21b72f402fee221a6aa9800513d2302bc194a0df22cc2bd83164062a"
+    },
+    "58f9eb88-7288-42a5-b34a-5b5192eaac17": {
+      "nom": "Saluki",
+      "nom_original": "Saluki",
+      "description": "Le saluki est un lévrier élégant originaire du Moyen-Orient. Rapide, intelligent et indépendant, il possède une grande foulée et peut pratiquer la course ou la poursuite. Il est loyal et dévoué à sa famille.",
+      "description_sha256": "5e2d2d71c713edfcdd20ce5fcc92b02aac588531c3464783e297acccf4e23231"
+    },
+    "e3046d15-8fae-4cbb-a6df-4afe80490bbd": {
+      "nom": "Samoyed",
+      "nom_original": "Samoyed",
+      "description": "Le samoyède est un chien au pelage abondant, historiquement utilisé en Sibérie pour conduire et garder le bétail. Il est intelligent, amical et joueur.",
+      "description_sha256": "5ccfd7ccba3196cec555606696ffe515d5c2ab424c42ecbe9199a289d8b71628"
+    },
+    "caaa1a51-e60b-4192-ad2f-d7237b71ff40": {
+      "nom": "Schapendoes",
+      "nom_original": "Schapendoes",
+      "description": "Le schapendoes est un chien de troupeau néerlandais agile, historiquement destiné à conduire et garder le bétail. Il est intelligent, amical et énergique.",
+      "description_sha256": "8a51d86ac69f7b6b0dc6b0696ffde039ac95ef7a5ac9005907971506da399bd0"
+    },
+    "88025f0c-987f-42e9-98e0-ccb8b53516e9": {
+      "nom": "Schipperke",
+      "nom_original": "Schipperke",
+      "description": "Le schipperke est un petit chien belge au double pelage épais. Vif, énergique, intelligent et fidèle, il possède un instinct de chasse et peut se montrer indépendant.",
+      "description_sha256": "b3e89e473851110797ccd4e598c50d18507bbfb263cb9c66e77c2b27dea63f63"
+    },
+    "861977df-b35a-49c4-b155-e9d29bbd2f0d": {
+      "nom": "Lévrier écossais",
+      "nom_original": "Scottish Deerhound",
+      "description": "Le lévrier écossais est un grand chien athlétique au pelage dur. Intelligent, loyal, affectueux et actif, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "97b38b010e7bff0f3488950cca29755a4efd36460c522cb35c74ca5e679ff4c8"
+    },
+    "09be818d-ef06-4f25-a616-9ab5d7456c9c": {
+      "nom": "Terrier écossais",
+      "nom_original": "Scottish Terrier",
+      "description": "Le terrier écossais est un petit chien robuste au poil dur, reconnaissable à sa barbe caractéristique. Il est intelligent et indépendant.",
+      "description_sha256": "24347a2f28727fe8f6fe2f539d312b27231462aac9916bdd596c9cbf2369579f"
+    },
+    "f6eeac88-d62d-4ae7-9357-d3ca9bbc916a": {
+      "nom": "Sealyham Terrier",
+      "nom_original": "Sealyham Terrier",
+      "description": "Le Sealyham Terrier est un petit chien gallois énergique, autrefois utilisé pour chasser le petit gibier. Il est intelligent, joueur et affectueux.",
+      "description_sha256": "f2934a6786741849015874328001bfb654f35723768aabe948090e8f4b7d0083"
+    },
+    "15e35786-3ff3-4f59-87eb-d9dd84a29d07": {
+      "nom": "Chien courant italien",
+      "nom_original": "Segugio Italiano",
+      "description": "Le chien courant italien est un chien de chasse de taille moyenne, historiquement utilisé pour le petit gibier. Il est intelligent, athlétique et déterminé.",
+      "description_sha256": "c865900f52d477395ef5a131c8c7d0be4ecb0c3a27cc617504a50a18961a88a7"
+    },
+    "9fbbf2a2-02b2-4e66-982b-5784648a18e5": {
+      "nom": "Berger des Shetland",
+      "nom_original": "Shetland Sheepdog",
+      "description": "Le berger des Shetland est un petit chien agile au pelage long et épais. Intelligent, loyal et désireux de plaire, il peut pratiquer l'agility, l'obéissance et le travail sur troupeau.",
+      "description_sha256": "3acb52758ab32469f92d2dc8e610acdc2ce106aad0ce4d4a800cb62c4760aba5"
+    },
+    "80d23247-6f46-4962-90cc-c3692b4cb4a5": {
+      "nom": "Shiba Inu",
+      "nom_original": "Shiba Inu",
+      "description": "Le shiba inu est un petit chien japonais agile, historiquement utilisé pour la chasse au petit gibier. Il est intelligent, indépendant et vigilant.",
+      "description_sha256": "b745202bb48c9479717330346c485426c326cda3484227082b9a8b32d46ac60f"
+    },
+    "e4aa816d-fb22-4841-80c4-b9967c310447": {
+      "nom": "Shih Tzu",
+      "nom_original": "Shih Tzu",
+      "description": "Le shih tzu est un petit chien joueur, élevé en Chine comme compagnon. Il est intelligent, affectueux et fidèle.",
+      "description_sha256": "2fbdd06f2f9e2e7fa1f30f1e24374ec6b598ebede08057c99bc55d97154cc1a9"
+    },
+    "8a2994b0-4868-4e2c-824e-56fcd8200e84": {
+      "nom": "Shikoku",
+      "nom_original": "Shikoku",
+      "description": "Le shikoku est un chien japonais de taille moyenne, historiquement utilisé pour chasser le petit gibier. Il est intelligent, vigilant et énergique.",
+      "description_sha256": "2e19daadc94de5351a7ea4630c26c027c0a8f34c61ab4460627185370f24b58c"
+    },
+    "e0561c26-6d8b-42ae-88df-3047873e929a": {
+      "nom": "Husky de Sibérie",
+      "nom_original": "Siberian Husky",
+      "description": "Le husky de Sibérie est un chien de travail de taille moyenne, au double pelage épais. Amical, sociable et loyal, il a besoin de beaucoup d'exercice et de stimulation mentale.",
+      "description_sha256": "37797c565cd1cb7bfd92f54ba5036e102f45b22dfeba353d473091d07764f9f6"
+    },
+    "96342549-046f-4f69-9870-8cd95f138b94": {
+      "nom": "Terrier australien à poil soyeux",
+      "nom_original": "Silky Terrier",
+      "description": "Le terrier australien à poil soyeux est un petit chien robuste, vif et vigilant. Loyal, affectueux et intelligent, il aime faire plaisir et a besoin d'activité physique et mentale.",
+      "description_sha256": "3092d34ee1c90e07f218422960f867c7d5cdf357e38aeb216462f9d2c742be71"
+    },
+    "beff84c3-66c4-4335-beba-f346c2565881": {
+      "nom": "Skye Terrier",
+      "nom_original": "Skye Terrier",
+      "description": "Le Skye Terrier est un petit terrier originaire de l'île de Skye, en Écosse. Intelligent, loyal et indépendant, il possède un instinct de chasse et bénéficie d'une éducation cohérente.",
+      "description_sha256": "8ec73044492b35a4351fefb74e510549bda8a3d20d0f0aa9c4db5d7ee93464a6"
+    },
+    "c06b530a-5ef7-4283-b6a4-cac81120abb9": {
+      "nom": "Sloughi",
+      "nom_original": "Sloughi",
+      "description": "Le sloughi est un lévrier athlétique, historiquement utilisé en Afrique du Nord pour la chasse. Il est intelligent, indépendant et agile.",
+      "description_sha256": "4b1e37ace096cce6fa08e2887c6dd1a2ecfe8ee684dcb025e8e02c0bdd1d7024"
+    },
+    "066e3871-bb5e-493f-9cd6-ccbf2a79c69f": {
+      "nom": "Braque slovaque à poil dur",
+      "nom_original": "Slovakian Wirehaired Pointer",
+      "description": "Le braque slovaque à poil dur est un chien de chasse de taille moyenne, historiquement utilisé pour le petit gibier. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "643c9226d207b0f1c833a6af5c4065f9b162492b947d494d29435e661937bc3b"
+    },
+    "a9d55c39-c2e0-4d55-884c-e2cf7c122e21": {
+      "nom": "Tchouvatch slovaque",
+      "nom_original": "Slovensky Cuvac",
+      "description": "Le tchouvatch slovaque est un grand chien puissant, autrefois destiné à conduire et protéger le bétail. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "d209896daace79afbce1be696e7920cea600135cfc5f8d36b23d6c6983705dfb"
+    },
+    "661e6c1f-2185-4e04-aa55-b2326172e233": {
+      "nom": "Chien courant slovaque",
+      "nom_original": "Slovensky Kopov",
+      "description": "Le chien courant slovaque est un chien athlétique de taille moyenne, historiquement utilisé pour la chasse et la garde. Il est connu pour ses sens développés, son endurance et sa polyvalence.",
+      "description_sha256": "83dfda5486bd1fde83c5857d3210c4712e41fd19e90a0c3b60a01cb920571e5b"
+    },
+    "7ecc1e3f-f940-4d58-b884-da8c3c8d5f61": {
+      "nom": "Petit münsterländer",
+      "nom_original": "Small Munsterlander",
+      "description": "Le petit münsterländer est un chien de taille moyenne au pelage dense et résistant à l'eau, apprécié pour son intelligence et sa polyvalence à la chasse et au travail.",
+      "description_sha256": "e523e1bebf77d715db9087a77deea7366f386521d3596c66e95d4943dbe906c5"
+    },
+    "ce0d81ac-55b1-4771-bd0b-7666a1f94f13": {
+      "nom": "Fox-terrier à poil lisse",
+      "nom_original": "Smooth Fox Terrier",
+      "description": "Le fox-terrier à poil lisse est un petit chien anglais vif et énergique, doté d'un instinct de chasse. Intelligent et loyal, il peut se montrer indépendant et bénéficie d'une éducation cohérente.",
+      "description_sha256": "75a19fd248a4ff81b282850227ab5f249c81a72b244ae0f0af6e67accef98451"
+    },
+    "faa43ad0-3e19-4506-9a31-0bd1d821f5aa": {
+      "nom": "Terrier irlandais à poil doux",
+      "nom_original": "Soft Coated Wheaten Terrier",
+      "description": "Le terrier irlandais à poil doux est un chien de taille moyenne, historiquement associé à la conduite et à la garde du bétail. Il est intelligent, joueur et énergique.",
+      "description_sha256": "8303a418976b683161c1667372f7d283340d9cebf0933efdae5e4d63a6464d18"
+    },
+    "872b77e4-f955-43cd-a22a-880274e37844": {
+      "nom": "Mâtin espagnol",
+      "nom_original": "Spanish Mastiff",
+      "description": "Le mâtin espagnol est un grand chien puissant, autrefois destiné à conduire et garder les troupeaux. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "8284e3d74525eee3cf2b258cfc95ddd4313f9c56cb0d8b7330d462241e21d4d5"
+    },
+    "4750a978-d281-4cdb-a0c8-8f24c06365b5": {
+      "nom": "Chien d'eau espagnol",
+      "nom_original": "Spanish Water Dog",
+      "description": "Le chien d'eau espagnol est un chien de taille moyenne, historiquement destiné au travail sur troupeau. Il est intelligent, énergique et travailleur.",
+      "description_sha256": "a2192aed29ff36bd14817b9ccfefb8a13c28834353a297b6584d0ea996aae887"
+    },
+    "d0a44aee-d13d-44f4-b336-4b7bcd83c77f": {
+      "nom": "Spinone italien",
+      "nom_original": "Spinone Italiano",
+      "description": "Le spinone italien est un grand chien de chasse puissant et athlétique au poil dur et épais. Intelligent, fidèle et affectueux, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "580762148f117cb0f506e3d456dd287435975fa782ae1b33dab85399d9c7ade8"
+    },
+    "e855abe2-1a95-43e2-9323-13675cfcb041": {
+      "nom": "Stabyhoun",
+      "nom_original": "Stabyhoun",
+      "description": "Le Stabyhoun est un chien de chasse néerlandais, intelligent, loyal, amical et désireux de plaire. Son pelage mi-long peut présenter différentes couleurs.",
+      "description_sha256": "54ab3ac334f24c6e903f72bf2da2e390f58d2cae106fa1871c054c84b3bd1302"
+    },
+    "791fa86c-ff6c-49d9-92ee-b33c755ca50e": {
+      "nom": "Staffordshire Bull Terrier",
+      "nom_original": "Staffordshire Bull Terrier",
+      "description": "Le Staffordshire Bull Terrier est un petit chien puissant, originaire d'Angleterre et historiquement associé aux combats contre des taureaux. Il est décrit comme intelligent, loyal et protecteur.",
+      "description_sha256": "a491bbef340864f2384c71c728043dda785ec0f83b51801fbf877de201eda9a9"
+    },
+    "5e415b34-d15f-46da-ab83-25ec1e48bced": {
+      "nom": "Schnauzer moyen",
+      "nom_original": "Standard Schnauzer",
+      "description": "Le schnauzer moyen est un chien de travail allemand au poil dur, notamment noir ou poivre et sel. Intelligent, actif et fidèle, il apprend facilement et nécessite de l'activité physique et mentale.",
+      "description_sha256": "506e35422564952356b05200e644e578aae820fb429c7b96b739b16e8fab4467"
+    },
+    "3d6b889f-9c5e-4b31-bb46-60280beeb663": {
+      "nom": "Épagneul du Sussex",
+      "nom_original": "Sussex Spaniel",
+      "description": "L'épagneul du Sussex est un chien anglais de taille moyenne au pelage ondulé. Doux, affectueux, intelligent et loyal, il possède un instinct de rapport du gibier et une certaine indépendance.",
+      "description_sha256": "ff76c3a2ec725a2bd6d773f080823e4d7e75c2dd94e3d3a269919d692eff0a99"
+    },
+    "914840ee-b091-4a9f-b827-099da31b4024": {
+      "nom": "Chien suédois de Laponie",
+      "nom_original": "Swedish Lapphund",
+      "description": "Le chien suédois de Laponie est un chien de troupeau de taille moyenne, autrefois destiné à conduire et garder le bétail. Il est intelligent, amical et énergique.",
+      "description_sha256": "102c5dd8d5813e45c6c8a7e1e5c77911bdc413d6834b33dfc219101d1a7e42d1"
+    },
+    "4ac219d7-9190-4c21-8c77-eb553c2ad2e0": {
+      "nom": "Vallhund suédois",
+      "nom_original": "Swedish Vallhund",
+      "description": "Le vallhund suédois est un petit chien de travail énergique, historiquement destiné à conduire et garder le bétail. Il est intelligent, amical et joueur.",
+      "description_sha256": "59e455a373d97a77b227eab9f816702eb61670a990534af32e157eb12c237ade"
+    },
+    "c6f77a4c-f515-4e67-9a26-3ed5ba4a8274": {
+      "nom": "Chien de Taïwan",
+      "nom_original": "Taiwan Dog",
+      "description": "Le chien de Taïwan est un chien agile, historiquement utilisé pour chasser le petit gibier. Il est intelligent, vigilant et énergique.",
+      "description_sha256": "f47b0ba935a7704b35a5354b966cd395ff6965c25e27b467f43de7f7a95c4045"
+    },
+    "b5eb977b-8944-4c04-923f-4ab745be8239": {
+      "nom": "Teddy Roosevelt Terrier",
+      "nom_original": "Teddy Roosevelt Terrier",
+      "description": "Le Teddy Roosevelt Terrier est un petit terrier américain compact et vif. Intelligent, loyal et affectueux, il apprécie la compagnie de sa famille et a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "7b0bcb972a6cb0d0bd31ceb66f5f174f34988028417346d50bc48f0263c9b0df"
+    },
+    "0092363c-abcf-436e-8012-40b66cb8d2c8": {
+      "nom": "Chien thaïlandais à crête dorsale",
+      "nom_original": "Thai Ridgeback",
+      "description": "Le chien thaïlandais à crête dorsale est un chien de taille moyenne, originaire de Thaïlande. Actif, intelligent, loyal et dévoué à sa famille, il possède un pelage relativement court.",
+      "description_sha256": "80fff9f684b6a98821f7c4e3ad02a42f777c6f57ba730a5330b37f7ca75fc920"
+    },
+    "1ce29779-f1c3-47f4-894c-c45173f35336": {
+      "nom": "Dogue du Tibet",
+      "nom_original": "Tibetan Mastiff",
+      "description": "Le dogue du Tibet est un chien puissant et musclé, connu pour son courage, son indépendance et sa fidélité. Il était utilisé sur le plateau tibétain pour protéger les monastères et les troupeaux.",
+      "description_sha256": "0b916587eb38afc70d2176a766d3f3995227afc58e0cf98d8a671336e11dfbe4"
+    },
+    "6f540c30-27a8-48cc-8d88-0b1d9fa99167": {
+      "nom": "Épagneul tibétain",
+      "nom_original": "Tibetan Spaniel",
+      "description": "L'épagneul tibétain est un petit chien joyeux et affectueux. Intelligent, loyal et protecteur, il peut se montrer indépendant ou obstiné.",
+      "description_sha256": "6ed01ad66565680b0a68e2aaceef552d1e827b65ff6be56a98f6307656cc36e1"
+    },
+    "84cb99f1-4735-4dc9-a3b3-25a5f0fb0eb5": {
+      "nom": "Terrier tibétain",
+      "nom_original": "Tibetan Terrier",
+      "description": "Le terrier tibétain est un chien joueur, historiquement élevé au Tibet comme compagnon. Il est intelligent, affectueux et loyal.",
+      "description_sha256": "a0cc728b7f795e7ed1242006e0c7160f9f1008873b50ca9c2d73feaccc0f8945"
+    },
+    "05cfc7f3-c2e6-426c-a245-818a89a7d3f6": {
+      "nom": "Tornjak",
+      "nom_original": "Tornjak",
+      "description": "Le tornjak est un grand chien puissant, originaire de Croatie selon la fiche, et historiquement destiné à la garde des troupeaux et du foyer. Il est intelligent, loyal et protecteur.",
+      "description_sha256": "7601481f2651f6acbd8f687a8b953fe1922b883d2adb205c4d2958679e67469d"
+    },
+    "c30c7a54-dd12-4b75-bdd5-5489ab68f0cf": {
+      "nom": "Tosa",
+      "nom_original": "Tosa",
+      "description": "Le tosa est un grand chien puissant, historiquement développé au Japon pour les combats canins. Il est décrit comme loyal et protecteur.",
+      "description_sha256": "0d0874a7292dc43aab0d8be481ca76a5fdd8c4a747ec8a5eb14b2839c384f763"
+    },
+    "c9b33324-0581-42a7-b2c1-5da3bba5f350": {
+      "nom": "Toy Fox Terrier",
+      "nom_original": "Toy Fox Terrier",
+      "description": "Le Toy Fox Terrier est un petit chien américain énergique, autrefois utilisé pour chasser le petit gibier. Il est intelligent, joueur et affectueux.",
+      "description_sha256": "0a12e2639df61a79622fad9fa29699a55a7e7ce247406c8604a3689953601989"
+    },
+    "d122ef48-4840-4e30-beee-24ccb6bf3a46": {
+      "nom": "Chien courant de Transylvanie",
+      "nom_original": "Transylvanian Hound",
+      "description": "Le chien courant de Transylvanie est un chien roumain puissant, historiquement utilisé pour la chasse au gros gibier. Il est intelligent, athlétique et déterminé.",
+      "description_sha256": "2b6c99721d9fcbe91b6d6a1c2588a893af48fe70e7ea4bd29ab7d115c5408bb8"
+    },
+    "577b0776-4c05-4ce3-9014-886641c31141": {
+      "nom": "Treeing Tennessee Brindle",
+      "nom_original": "Treeing Tennessee Brindle",
+      "description": "Le Treeing Tennessee Brindle est un chien de chasse américain de taille moyenne, historiquement utilisé pour le petit gibier. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "b2743e30970aaa743c43e2a57b76bd10ad0371b94b1b18c1010317dfb13fdc99"
+    },
+    "330b5cec-9fcf-46bd-8770-fada2fbacc77": {
+      "nom": "Treeing Walker Coonhound",
+      "nom_original": "Treeing Walker Coonhound",
+      "description": "Le Treeing Walker Coonhound est un chien courant issu de croisements de foxhounds anglais et américains. Actif, énergique, amical et loyal, il possède un pelage relativement court.",
+      "description_sha256": "98e564bcf89f5d6d7441e22c9659df6f96e24ef471481396cdf97ad08b867997"
+    },
+    "2d7be3ac-c72b-4d2f-af62-93a1f1d944f9": {
+      "nom": "Braque hongrois à poil court",
+      "nom_original": "Vizsla",
+      "description": "Le braque hongrois à poil court est un chien de chasse de taille moyenne. Historiquement utilisé pour le petit gibier, il est intelligent, énergique et déterminé.",
+      "description_sha256": "7ca9181ef4cfa4d4caa0ef89c77c268de12392035cd7a83c16597e5bc9473cbf"
+    },
+    "44d9d8b1-184c-4ba8-84f1-c2cf582f9a95": {
+      "nom": "Volpino Italiano",
+      "nom_original": "Volpino Italiano",
+      "description": "Le volpino italien est un petit spitz vif et vigilant. Fidèle et affectueux, il a besoin d'exercice et de promenades. Son double pelage épais nécessite un entretien régulier pour éviter les nœuds.",
+      "description_sha256": "1b1a38403c935ed5e9ef8b2518047188a64996af8a585c3f35fd851ea30526e3"
+    },
+    "851399dd-ebd6-49d6-b4c1-ec26ee583799": {
+      "nom": "Braque de Weimar",
+      "nom_original": "Weimaraner",
+      "description": "Le braque de Weimar est un grand chien puissant, élégant, intelligent et actif. Amical et loyal, il peut pratiquer l'agility, l'obéissance et la chasse.",
+      "description_sha256": "d62ae6e0a3f98b9c38013388375e37fdb9c50d7f5536e11c3913064860db8f8a"
+    },
+    "90dac44c-f0d9-43bb-9560-cd47010a72ec": {
+      "nom": "Springer gallois",
+      "nom_original": "Welsh Springer Spaniel",
+      "description": "Le springer gallois est un chien de taille moyenne, originaire du pays de Galles. Actif, fidèle et dévoué, il a besoin d'exercice et de stimulation mentale.",
+      "description_sha256": "dd8fbaed426cc10e7ed3430bbf4df0006ba914a81591dce24fd73c9fa714b0dd"
+    },
+    "0a044dcd-1f9a-4b83-b52c-ea898241fb25": {
+      "nom": "Welsh Terrier",
+      "nom_original": "Welsh Terrier",
+      "description": "Le Welsh Terrier est un petit chien gallois énergique, autrefois utilisé pour chasser le petit gibier. Il est intelligent, joueur et affectueux.",
+      "description_sha256": "c070e1a19e895f3882b160de4bf38a7103470fdd67c2f816c5497f445a9237f6"
+    },
+    "5e4d2176-648d-4333-b263-cef04563dee4": {
+      "nom": "West Highland White Terrier",
+      "nom_original": "West Highland White Terrier",
+      "description": "Le West Highland White Terrier est un petit chien énergique, originaire des Highlands écossaises. Historiquement utilisé pour chasser les petits animaux et les rongeurs, il est intelligent, indépendant et tenace.",
+      "description_sha256": "338e7ca0a4fff2bff9a54b377f9a2d46f06034e04da7fcfe49a8ffbb7ca111a2"
+    },
+    "a07fe528-55e8-417a-8bc0-4803e426e82a": {
+      "nom": "Wetterhoun",
+      "nom_original": "Wetterhoun",
+      "description": "Le wetterhoun est un chien néerlandais musclé au pelage épais et ondulé. Intelligent, fidèle et fort, il était utilisé pour la chasse au gibier d'eau.",
+      "description_sha256": "3828a87678f11d1acaa4c30d43176155909632f3ffae5744c33fb804090d035e"
+    },
+    "32534831-9241-4be3-a594-70c45e1a9bbe": {
+      "nom": "Whippet",
+      "nom_original": "Whippet",
+      "description": "Le whippet est un lévrier de taille moyenne à la silhouette fine et athlétique et au poil court. Rapide, gracieux et agile, il était utilisé pour chasser à vue le petit gibier, notamment les lapins.",
+      "description_sha256": "776ec8920c45c5f5bff159725eb2dc707ff525a3b2c7c7c126bc607b2bedb890"
+    },
+    "5b631664-c346-4e2c-89c5-ee0b82cafa6f": {
+      "nom": "Fox-terrier à poil dur",
+      "nom_original": "Wire Fox Terrier",
+      "description": "Le fox-terrier à poil dur est un petit chien anglais énergique, historiquement utilisé pour la chasse au petit gibier. Il est intelligent, joueur et affectueux.",
+      "description_sha256": "9fb14f0f7c2f7834cef09761ce5ec2646e3090727feb437fdcb6d8e10553e56f"
+    },
+    "aa6b097f-cf9a-4728-a701-99e38275bc6d": {
+      "nom": "Griffon d'arrêt à poil dur",
+      "nom_original": "Wirehaired Pointing Griffon",
+      "description": "Le griffon d'arrêt à poil dur est un chien de chasse de taille moyenne, historiquement utilisé pour le petit gibier. Il est intelligent, énergique et déterminé.",
+      "description_sha256": "2856c08c1f7f0616065b9d0e7ce3b2f9f020b3d25329219582712049268ce99d"
+    },
+    "095a1856-6506-478d-a7a8-206847d5e702": {
+      "nom": "Braque hongrois à poil dur",
+      "nom_original": "Wirehaired Vizsla",
+      "description": "Le braque hongrois à poil dur est un chien rapporteur de taille moyenne, amical et énergique. Intelligent et fidèle, il possède un instinct de rapport et une certaine indépendance.",
+      "description_sha256": "b2e4414dc3d73046738085c1d2f405210c672b8bfc42c135bd28ee9348f3054f"
+    },
+    "c6b12b96-9f53-445b-8f3e-bf867c761dca": {
+      "nom": "Kelpie de travail",
+      "nom_original": "Working Kelpie",
+      "description": "Le kelpie de travail est un chien de troupeau australien de taille moyenne, actif et énergique. Intelligent, loyal et affectueux, il a besoin de beaucoup d'exercice et de stimulation mentale.",
+      "description_sha256": "5891ff5945309a938526beb8ea503422527b4c1dcaad77e7c833c1fb840572df"
+    },
+    "43cdadb4-851b-4a3a-99c1-5f63d08d97f8": {
+      "nom": "Chien nu du Mexique",
+      "nom_original": "Xoloitzcuintli",
+      "description": "Le xoloitzcuintle, également appelé chien nu du Mexique, était historiquement utilisé pour la chasse et la garde. Intelligent, loyal, vigilant et affectueux, il peut être un compagnon.",
+      "description_sha256": "cb6038a81c15ad0c10ae3c1b02075163da99ca9bfd6022078728d7f6e45f4d72"
+    },
+    "052684bc-a484-4f29-b953-d5ccf6a3d5e6": {
+      "nom": "Laïka de Iakoutie",
+      "nom_original": "Yakutian Laika",
+      "description": "Le laïka de Iakoutie est un chien sibérien de taille moyenne, historiquement utilisé pour la chasse et la garde. Il est intelligent, indépendant et vigilant.",
+      "description_sha256": "fd9f7dd3903fc4c645c9cde49ffbf2bfd835ba87dfe698d770eebb0f3bc8d7d3"
+    },
+    "ce40589c-295a-4259-9e83-711854db8129": {
+      "nom": "Yorkshire Terrier",
+      "nom_original": "Yorkshire Terrier",
+      "description": "Le yorkshire terrier est un petit chien intelligent au long pelage soyeux, généralement bleu et feu. Vif, indépendant et affectueux, il était autrefois utilisé pour chasser les rongeurs dans les usines textiles du Yorkshire.",
+      "description_sha256": "27cc7ed427dbbe687383972a1c1520d7af6e1eb3525077939b5c8f4aff1c460a"
+    }
+  },
+  "pays": {
+    "Afghanistan": "Afghanistan",
+    "Argentina": "Argentine",
+    "Australia": "Australie",
+    "Belgium": "Belgique",
+    "Bosnia and Herzegovina and Croatia": "Bosnie-Herzégovine et Croatie",
+    "Canada": "Canada",
+    "Central Asia": "Asie centrale",
+    "China": "Chine",
+    "China (Tibet)": "Chine (Tibet)",
+    "Croatia": "Croatie",
+    "Cuba": "Cuba",
+    "Czech Republic": "République tchèque",
+    "Democratic Republic of the Congo": "République démocratique du Congo",
+    "Denmark": "Danemark",
+    "England": "Angleterre",
+    "Finland": "Finlande",
+    "France": "France",
+    "Germany": "Allemagne",
+    "Hungary": "Hongrie",
+    "Iceland": "Islande",
+    "Ireland": "Irlande",
+    "Israel": "Israël",
+    "Italy": "Italie",
+    "Japan": "Japon",
+    "Madagascar": "Madagascar",
+    "Mali, Niger, Burkina Faso": "Mali, Niger, Burkina Faso",
+    "Malta": "Malte",
+    "Mexico": "Mexique",
+    "Middle East": "Moyen-Orient",
+    "Morocco": "Maroc",
+    "Netherlands": "Pays-Bas",
+    "Norway": "Norvège",
+    "Peru": "Pérou",
+    "Poland": "Pologne",
+    "Portugal": "Portugal",
+    "Romania": "Roumanie",
+    "Russia": "Russie",
+    "Scotland": "Écosse",
+    "Slovakia": "Slovaquie",
+    "South Africa": "Afrique du Sud",
+    "South Korea": "Corée du Sud",
+    "Spain": "Espagne",
+    "Sweden": "Suède",
+    "Switzerland": "Suisse",
+    "Taiwan": "Taïwan",
+    "Thailand": "Thaïlande",
+    "Tibet": "Tibet",
+    "Turkey": "Turquie",
+    "United Kingdom": "Royaume-Uni",
+    "United States": "États-Unis",
+    "Wales": "Pays de Galles",
+    "Zimbabwe": "Zimbabwe"
+  },
+  "temperaments": {
+    "active": "actif",
+    "adaptable": "adaptable",
+    "affectionate": "affectueux",
+    "affectionate at home": "affectueux à la maison",
+    "affectionate with family": "affectueux avec sa famille",
+    "aggressive hunter": "chasseur combatif",
+    "agile": "agile",
+    "alert": "vigilant",
+    "aloof": "distant",
+    "aloof with strangers": "distant avec les inconnus",
+    "amiable": "aimable",
+    "aristocratic": "aristocratique",
+    "assertive": "affirmé",
+    "athletic": "athlétique",
+    "attached to owner": "attaché à son propriétaire",
+    "attentive": "attentif",
+    "avid": "enthousiaste",
+    "biddable": "réceptif aux consignes",
+    "boisterous": "turbulent",
+    "bold": "audacieux",
+    "brave": "courageux",
+    "calm": "calme",
+    "calm indoors": "calme à l'intérieur",
+    "cautious": "prudent",
+    "charming": "charmant",
+    "cheerful": "joyeux",
+    "clever": "vif d'esprit",
+    "clownish": "facétieux",
+    "cold-nosed tracker": "capable de suivre des pistes anciennes",
+    "comical": "amusant",
+    "companionable": "de bonne compagnie",
+    "composed": "posé",
+    "confident": "confiant",
+    "courageous": "courageux",
+    "courteous": "courtois",
+    "curious": "curieux",
+    "dependable": "fiable",
+    "desire to please": "désireux de plaire",
+    "determined": "déterminé",
+    "devoted": "dévoué",
+    "dignified": "digne",
+    "discerning": "perspicace",
+    "docile": "docile",
+    "docile with family": "docile avec sa famille",
+    "docile with handler": "docile avec son conducteur",
+    "dominant": "dominant",
+    "eager": "enthousiaste",
+    "eager to learn": "désireux d'apprendre",
+    "eager to please": "désireux de plaire",
+    "eager to work": "motivé pour le travail",
+    "easy to train": "réceptif à l'éducation",
+    "easy-going": "facile à vivre",
+    "easygoing": "facile à vivre",
+    "elegant": "élégant",
+    "energetic": "énergique",
+    "energetic afield": "énergique sur le terrain",
+    "entertaining": "amusant",
+    "enthusiastic hunter": "chasseur enthousiaste",
+    "even-tempered": "tempérament équilibré",
+    "excitable": "facilement excitable",
+    "extroverted": "extraverti",
+    "exuberant": "exubérant",
+    "faithful": "fidèle",
+    "family-oriented": "attaché à sa famille",
+    "fast": "rapide",
+    "fearless": "intrépide",
+    "feisty": "plein de tempérament",
+    "focused": "concentré",
+    "friendly": "amical",
+    "friendly but conservative": "amical mais réservé",
+    "friendly with family": "amical avec sa famille",
+    "friendly with other dogs": "amical avec les autres chiens",
+    "fun-loving": "joueur",
+    "gamely": "vaillant",
+    "gay": "joyeux",
+    "gentle": "doux",
+    "gentle-mannered": "de tempérament doux",
+    "good-natured": "de bonne nature",
+    "goofy": "farceur",
+    "graceful": "gracieux",
+    "gregarious": "sociable",
+    "happy": "joyeux",
+    "hardworking": "travailleur",
+    "hardy": "robuste",
+    "high-energy": "très énergique",
+    "high-spirited": "très vif",
+    "highly intelligent": "très intelligent",
+    "home-loving": "attaché à son foyer",
+    "independent": "indépendant",
+    "inquisitive": "curieux",
+    "instinctive retriever": "instinct de rapport",
+    "intelligent": "intelligent",
+    "intense in sport": "très engagé dans le sport",
+    "joyful": "joyeux",
+    "keen": "enthousiaste",
+    "keen hunter": "chasseur passionné",
+    "lively": "vif",
+    "loud": "bruyant",
+    "loving": "affectueux",
+    "low-key": "discret",
+    "loyal": "fidèle",
+    "loyal to owner": "fidèle à son propriétaire",
+    "majestic": "majestueux",
+    "mellow": "placide",
+    "merry": "enjoué",
+    "mild-mannered": "de tempérament doux",
+    "mischievous": "espiègle",
+    "never aggressive": "décrit comme non agressif",
+    "never fearful": "décrit comme intrépide",
+    "noble": "noble",
+    "not aggressive nor shy": "décrit comme ni agressif ni timide",
+    "not shy or aggressive": "décrit comme ni timide ni agressif",
+    "obedient": "obéissant",
+    "obsessive scent follower": "très absorbé par le pistage",
+    "outgoing": "sociable",
+    "pack-oriented": "orienté vers la vie en groupe",
+    "passionate hunter": "chasseur passionné",
+    "patient": "patient",
+    "people-friendly": "amical avec les humains",
+    "people-oriented": "attentif aux humains",
+    "persevering": "persévérant",
+    "persistent": "persévérant",
+    "playful": "joueur",
+    "pleasant": "agréable",
+    "powerful": "puissant",
+    "protective": "protecteur",
+    "protective watchdog": "gardien protecteur",
+    "proud": "fier",
+    "quiet": "calme",
+    "reliable": "fiable",
+    "reserved": "réservé",
+    "reserved with strangers": "réservé avec les inconnus",
+    "resolute": "résolu",
+    "responsive": "réceptif",
+    "rollicking": "enjoué",
+    "saucy": "effronté",
+    "self-assured": "sûr de lui",
+    "self-confident": "confiant",
+    "self-controlled": "maître de lui",
+    "self-important": "fier",
+    "self-possessed": "posé",
+    "self-reliant": "autonome",
+    "self-willed": "volontaire",
+    "sensitive": "sensible",
+    "shy with strangers": "timide avec les inconnus",
+    "silent worker": "travailleur silencieux",
+    "single-minded tracker": "très concentré sur la piste",
+    "smart": "intelligent",
+    "sociable": "sociable",
+    "social": "sociable",
+    "soft": "doux",
+    "somber": "sérieux",
+    "spirited": "vif",
+    "sporting": "sportif",
+    "sprightly": "alerte et vif",
+    "stable": "stable",
+    "stamina": "endurant",
+    "steady": "équilibré",
+    "strong hunting instinct": "fort instinct de chasse",
+    "strong tracker": "bon pisteur",
+    "strong-minded": "caractère affirmé",
+    "strong-willed": "volontaire",
+    "stubborn": "obstiné",
+    "submissive toward people": "soumis envers les humains",
+    "suspicious of strangers": "méfiant envers les inconnus",
+    "sweet": "doux",
+    "sweet-tempered": "de tempérament doux",
+    "swift-moving": "rapide",
+    "tenacious": "tenace",
+    "tenacious hunter": "chasseur tenace",
+    "terrier-like": "tempérament de terrier",
+    "territorial": "territorial",
+    "tireless": "infatigable",
+    "tolerant": "tolérant",
+    "tomboyish": "turbulent et joueur",
+    "tractable": "réceptif aux consignes",
+    "trainable": "réceptif à l'éducation",
+    "trusting": "confiant",
+    "trustworthy": "fiable",
+    "upbeat": "enjoué",
+    "versatile": "polyvalent",
+    "versatile hunter": "chasseur polyvalent",
+    "vigilant": "vigilant",
+    "vivacious": "vif",
+    "vocal": "vocal",
+    "vocal when working": "vocal pendant le travail",
+    "wary of strangers": "méfiant envers les inconnus",
+    "watchful": "vigilant",
+    "willful": "volontaire",
+    "willing to please": "désireux de plaire",
+    "willing to work": "motivé pour le travail",
+    "willing worker": "travailleur volontaire"
+  }
+}
