@@ -4,13 +4,13 @@
     <section class="resume-race">
         {{with .Race.Photo}}
         <figure class="photo-fiche">
-            <img src="{{.Affichage}}" alt="{{$.Race.Attributs.Nom}}" width="500" height="450">
+            <img src="{{.Affichage}}" alt="{{$.Race.NomFrancais}}" width="500" height="450">
             <figcaption><a href="{{.Attribution.URLSource}}">{{.Attribution.Auteur}}</a> · <a href="{{.Attribution.URLLicence}}">{{.Attribution.Licence}}</a></figcaption>
         </figure>
         {{end}}
         <div class="titre-race">
             {{if .Race.NomGroupe}}<p class="groupe-race">{{.Race.NomGroupe}}</p>{{end}}
-            <h2>{{.Race.Attributs.Nom}}</h2>
+            <h2>{{.Race.NomFrancais}}</h2>
             <form class="form-favori-detail" method="post" action="/favori">
     <input type="hidden" name="id" value="{{.Race.ID}}">
     <input type="hidden" name="retour" value="/chien?id={{.Race.ID}}">
@@ -27,9 +27,9 @@
     </button>
     {{end}}
 </form>
-            {{with .Race.Attributs.Origine.Pays}}<p>Origine : {{.}}</p>{{end}}
+            {{with .Race.PaysFrancais}}<p>Origine : {{.}}</p>{{end}}
             {{with .Race.Attributs.AutresNoms}}<p>Autres noms : {{range $i, $nom := .}}{{if $i}}, {{end}}{{$nom}}{{end}}</p>{{end}}
-            {{with .Race.Attributs.Description}}<h3>Description de la source (en anglais)</h3><p lang="en">{{.}}</p>{{end}}
+            {{with .Race.DescriptionFrancaise}}<h3>Description</h3><p>{{.}}</p>{{else}}<p>Description française indisponible.</p>{{end}}
         </div>
     </section>
     {{with .Race.Attributs}}
@@ -57,9 +57,9 @@
         {{with .Caracteristiques.ActiviteMinutes}}
         <p class="activite-race">Activité quotidienne indicative de la source : <strong>{{.}} minutes.</strong> Ce n'est pas une prescription individuelle.</p>
         {{end}}
-        {{with .Caracteristiques.Temperament}}
-        <h4>Tempérament (source en anglais)</h4>
-        <ul class="tags-race" lang="en">{{range .}}<li>{{.}}</li>{{end}}</ul>
+        {{with $.Race.TemperamentsFrancais}}
+        <h4>Tempérament</h4>
+        <ul class="tags-race">{{range .}}<li>{{.}}</li>{{end}}</ul>
         {{end}}
     </section>
     <section class="rubrique-race">

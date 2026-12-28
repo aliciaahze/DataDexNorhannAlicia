@@ -65,14 +65,14 @@
 </form>  
             {{with .Photo}}
             <figure class="photo-race">
-                <a href="/chien?id={{$race.ID}}"><img src="{{.Affichage}}" alt="{{$race.Attributs.Nom}}" loading="lazy" decoding="async" width="300" height="210"></a>
+                <a href="/chien?id={{$race.ID}}"><img src="{{.Affichage}}" alt="{{$race.NomFrancais}}" loading="lazy" decoding="async" width="300" height="210"></a>
                 <figcaption><a href="{{.Attribution.URLSource}}">{{.Attribution.Auteur}}</a> · <a href="{{.Attribution.URLLicence}}">{{.Attribution.Licence}}</a></figcaption>
             </figure>
             {{end}}
             <div class="contenu-race">
                 {{if .NomGroupe}}<p class="groupe-race">{{.NomGroupe}}</p>{{end}}
-                <h3><a href="/chien?id={{.ID}}">{{.Attributs.Nom}}</a></h3>
-                {{with .Attributs.Origine.Pays}}<p>Origine : {{.}}</p>{{end}}
+                <h3><a href="/chien?id={{.ID}}">{{.NomFrancais}}</a></h3>
+                {{with .PaysFrancais}}<p>Origine : {{.}}</p>{{end}}
                 {{with .Attributs.Caracteristiques.Energie}}<p>Énergie : {{.}} / 5</p>{{end}}
                 <a class="lien-race" href="/chien?id={{.ID}}">Découvrir la race →</a>
             </div>
