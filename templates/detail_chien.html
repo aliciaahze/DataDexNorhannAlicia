@@ -11,6 +11,22 @@
         <div class="titre-race">
             {{if .Race.NomGroupe}}<p class="groupe-race">{{.Race.NomGroupe}}</p>{{end}}
             <h2>{{.Race.Attributs.Nom}}</h2>
+            <form class="form-favori-detail" method="post" action="/favori">
+    <input type="hidden" name="id" value="{{.Race.ID}}">
+    <input type="hidden" name="retour" value="/chien?id={{.Race.ID}}">
+
+    {{if .EstFavori}}
+    <input type="hidden" name="action" value="supprimer">
+    <button class="bouton-favori-detail actif" type="submit">
+        ♥ Retirer de mes favoris
+    </button>
+    {{else}}
+    <input type="hidden" name="action" value="ajouter">
+    <button class="bouton-favori-detail" type="submit">
+        ♡ Ajouter à mes favoris
+    </button>
+    {{end}}
+</form>
             {{with .Race.Attributs.Origine.Pays}}<p>Origine : {{.}}</p>{{end}}
             {{with .Race.Attributs.AutresNoms}}<p>Autres noms : {{range $i, $nom := .}}{{if $i}}, {{end}}{{$nom}}{{end}}</p>{{end}}
             {{with .Race.Attributs.Description}}<h3>Description de la source (en anglais)</h3><p lang="en">{{.}}</p>{{end}}

@@ -1,0 +1,106 @@
+{{define "contenu"}}
+
+<main class="page-chiens page-favoris">
+
+    <section class="intro-chiens">
+        <h2>Mes favoris</h2>
+        <p>Retrouvez les races que vous avez enregistrées.</p>
+    </section>
+
+    {{if gt .Total 0}}
+
+    <p class="nombre-resultats">{{.Total}} favori(s) enregistré(s)</p>
+
+    <section class="grille-races">
+
+        {{range .Races}}
+        {{$race := .}}
+
+        <article class="carte-race">
+
+            <form class="form-favori" method="post" action="/favori">
+                <input type="hidden" name="id" value="{{.ID}}">
+                <input type="hidden" name="action" value="supprimer">
+                <input type="hidden" name="retour" value="/favoris">
+
+                <button class="bouton-favori actif" type="submit"
+                    title="Retirer des favoris" aria-label="Retirer des favoris">♥</button>
+            </form>
+
+            {{with .Photo}}
+            <figure class="photo-race">
+
+                <a href="/chien?id={{$race.ID}}">
+                    <img src="{{.Affichage}}" alt="{{$race.Attributs.Nom}}" loading="lazy">
+                </a>
+
+                <figcaption>
+                    <a href="{{.Attribution.URLSource}}">{{.Attribution.Auteur}}</a>
+                    ·
+                    <a href="{{.Attribution.URLLicence}}">{{.Attribution.Licence}}</a>
+                </figcaption>
+
+            </figure>
+            {{end}}
+
+            <div class="contenu-race">
+
+                <h3>
+                    <a href="/chien?id={{.ID}}">{{.Attributs.Nom}}</a>
+                </h3>
+
+                {{with .Attributs.Origine.Pays}}
+                <p>Origine : {{.}}</p>
+                {{end}}
+
+                <a class="lien-race" href="/chien?id={{.ID}}">
+                    Découvrir la race →
+                </a>
+
+            </div>
+
+        </article>
+
+        {{end}}
+
+        {{range .Introuvables}}
+        <article class="carte-race">
+            <div class="contenu-race">
+                <h3>Race indisponible</h3>
+
+                <form method="post" action="/favori">
+                    <input type="hidden" name="id" value="{{.}}">
+                    <input type="hidden" name="action" value="supprimer">
+                    <input type="hidden" name="retour" value="/favoris">
+
+                    <button class="bouton-favori-detail" type="submit">
+                        Retirer ce favori
+                    </button>
+                </form>
+            </div>
+        </article>
+        {{end}}
+
+    </section>
+
+    {{else}}
+
+    <section class="favoris-vides">
+
+        <span class="grand-coeur" aria-hidden="true">♡</span>
+
+        <h3>Votre liste est encore vide</h3>
+
+        <p>Explorez les races de chiens et enregistrez celles qui vous intéressent.</p>
+
+        <a class="bouton-favoris-decouvrir" href="/chiens">
+            Découvrir les races
+        </a>
+
+    </section>
+
+    {{end}}
+
+</main>
+
+{{end}}

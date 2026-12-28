@@ -20,11 +20,12 @@ type DonneesPage struct {
 }
 
 type Pages struct {
-	accueil *template.Template
-	erreur  *template.Template
-	chiens  *template.Template
+	accueil     *template.Template
+	erreur      *template.Template
+	chiens      *template.Template
 	detailChien *template.Template
-	api SourceChiens
+	favoris     *template.Template
+	api         SourceChiens
 }
 
 func NouvellesPages(dossier string) (*Pages, error) {
@@ -50,12 +51,18 @@ func NouvellesPages(dossier string) (*Pages, error) {
 		return nil, err
 	}
 
+	favoris, err := template.ParseFiles(layout, filepath.Join(dossier, "favoris.html"))
+	if err != nil {
+		return nil, err
+	}
+
 	return &Pages{
-		accueil: accueil,
-		erreur: erreur,
-		chiens: chiens,
+		accueil:     accueil,
+		erreur:      erreur,
+		chiens:      chiens,
 		detailChien: detail,
-		api: services.NouvelleDogAPI("https://dogapi.dog/api/v2"),
+		favoris:     favoris,
+		api:         services.NouvelleDogAPI("https://dogapi.dog/api/v2"),
 	}, nil
 }
 
@@ -88,6 +95,7 @@ func (p *Pages) afficherErreur(w http.ResponseWriter, code int, message string) 
 
 func (p *Pages) afficher(w http.ResponseWriter, tmpl *template.Template, code int, donnees any) {
 	var contenu bytes.Buffer
+
 	if err := tmpl.ExecuteTemplate(&contenu, "layout", donnees); err != nil {
 		log.Printf("Erreur de template : %v", err)
 		http.Error(w, "Erreur d'affichage de la page.", http.StatusInternalServerError)
@@ -96,6 +104,7 @@ func (p *Pages) afficher(w http.ResponseWriter, tmpl *template.Template, code in
 
 	w.Header().Set("Content-Type", "text/html; charset=utf-8")
 	w.WriteHeader(code)
+
 	if _, err := w.Write(contenu.Bytes()); err != nil {
 		log.Printf("Erreur de réponse : %v", err)
 	}
