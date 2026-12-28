@@ -10,14 +10,19 @@ import (
 
 func main() {
 	pages, err := handlers.NouvellesPages("templates")
+
 	if err != nil {
 		log.Fatal(err)
 	}
 
 	mux := http.NewServeMux()
+
 	mux.HandleFunc("/", pages.Accueil)
 	mux.HandleFunc("/chiens", pages.Chiens)
 	mux.HandleFunc("/chien", pages.DetailChien)
+	mux.HandleFunc("/favori", pages.GererFavori)
+	mux.HandleFunc("/favoris", pages.FavorisPage)
+
 	mux.Handle("/static/", http.StripPrefix("/static/", http.FileServer(http.Dir("static"))))
 
 	serveur := &http.Server{

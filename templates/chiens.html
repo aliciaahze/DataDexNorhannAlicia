@@ -49,6 +49,20 @@
         {{range .Races}}
         {{$race := .}}
         <article class="carte-race">
+          <form class="form-favori" method="post" action="/favori">
+    <input type="hidden" name="id" value="{{.ID}}">
+    <input type="hidden" name="retour" value="{{$.Retour}}">
+
+    {{if index $.Favoris .ID}}
+    <input type="hidden" name="action" value="supprimer">
+    <button class="bouton-favori actif" type="submit"
+        title="Retirer des favoris" aria-label="Retirer des favoris">♥</button>
+    {{else}}
+    <input type="hidden" name="action" value="ajouter">
+    <button class="bouton-favori" type="submit"
+        title="Ajouter aux favoris" aria-label="Ajouter aux favoris">♡</button>
+    {{end}}
+</form>  
             {{with .Photo}}
             <figure class="photo-race">
                 <a href="/chien?id={{$race.ID}}"><img src="{{.Affichage}}" alt="{{$race.Attributs.Nom}}" loading="lazy" decoding="async" width="300" height="210"></a>

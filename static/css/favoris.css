@@ -1,0 +1,97 @@
+.carte-race {
+    position: relative;
+}
+
+.form-favori {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 5;
+}
+
+.bouton-favori {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    padding: 0;
+    background: var(--blanc);
+    color: var(--vert);
+    border: 1px solid var(--bordure);
+    border-radius: 50%;
+    box-shadow: var(--ombre);
+    font-size: 26px;
+    cursor: pointer;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.bouton-favori:hover {
+    transform: scale(1.1);
+    color: #b65b62;
+}
+
+.bouton-favori.actif {
+    color: #b65b62;
+}
+
+.form-favori-detail {
+    margin: 20px 0;
+}
+
+.bouton-favori-detail {
+    padding: 13px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--vert);
+    background: var(--blanc);
+    border: 1px solid var(--or);
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.bouton-favori-detail:hover {
+    background: var(--creme);
+}
+
+.bouton-favori-detail.actif {
+    color: #b65b62;
+    border-color: #b65b62;
+}
+
+.favoris-vides {
+    max-width: 700px;
+    margin: 45px auto;
+    padding: 55px 25px;
+    text-align: center;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    box-shadow: var(--ombre);
+}
+
+.grand-coeur {
+    display: block;
+    margin-bottom: 20px;
+    color: var(--or);
+    font-size: 75px;
+}
+
+.favoris-vides h3 {
+    margin-bottom: 18px;
+    color: var(--vert);
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: normal;
+}
+
+.bouton-favoris-decouvrir {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: var(--creme);
+    background: var(--vert);
+    border: 1px solid var(--or);
+    font-size: 14px;
+    font-weight: bold;
+}

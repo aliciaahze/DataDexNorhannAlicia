@@ -20,23 +20,27 @@ type SourceChiens interface {
 
 type DonneesChiens struct {
 	DonneesPage
-	Races []models.Race
-	Groupes []models.Groupe
-	Criteres CriteresChiens
-	Niveaux []int
+	Races       []models.Race
+	Groupes     []models.Groupe
+	Criteres    CriteresChiens
+	Niveaux     []int
 	TaillesPage []int
-	Pagination PaginationChiens
+	Pagination  PaginationChiens
+	Favoris     map[string]bool
+	Retour      string
 }
 
 type DonneesDetailChien struct {
 	DonneesPage
-	Race models.Race
+	Race      models.Race
+	EstFavori bool
 }
 
 func (p *Pages) autoriserLecture(w http.ResponseWriter, r *http.Request) bool {
 	if r.Method == http.MethodGet || r.Method == http.MethodHead {
 		return true
 	}
+
 	w.Header().Set("Allow", "GET, HEAD")
 	p.afficherErreur(w, http.StatusMethodNotAllowed, "Cette action n'est pas autorisée.")
 	return false
@@ -46,16 +50,20 @@ func (p *Pages) Chiens(w http.ResponseWriter, r *http.Request) {
 	if !p.autoriserLecture(w, r) {
 		return
 	}
+
 	ctx, annuler := context.WithTimeout(r.Context(), 15*time.Second)
 	defer annuler()
 
 	races, err := p.api.Races(ctx)
+
 	if err != nil {
 		log.Printf("Dog API - collection : %v", err)
 		p.afficherErreur(w, http.StatusServiceUnavailable, "Le catalogue est momentanément indisponible. Réessayez plus tard.")
 		return
 	}
+
 	groupes, err := p.api.Groupes(ctx)
+
 	if err != nil {
 		log.Printf("Dog API - groupes : %v", err)
 		p.afficherErreur(w, http.StatusServiceUnavailable, "Les groupes de races sont momentanément indisponibles.")
@@ -65,9 +73,11 @@ func (p *Pages) Chiens(w http.ResponseWriter, r *http.Request) {
 	for i := range races {
 		associerGroupe(&races[i], groupes)
 	}
+
 	sort.Slice(groupes, func(i, j int) bool {
 		return groupes[i].NomFrancais() < groupes[j].NomFrancais()
 	})
+
 	sort.Slice(races, func(i, j int) bool {
 		return races[i].Attributs.Nom < races[j].Attributs.Nom
 	})
@@ -76,14 +86,27 @@ func (p *Pages) Chiens(w http.ResponseWriter, r *http.Request) {
 	resultats := filtrerChiens(races, criteres)
 	page, pagination := paginerChiens(resultats, criteres)
 
+	favoris, err := chargerFavoris()
+
+	if err != nil {
+		p.afficherErreur(w, http.StatusInternalServerError, "Impossible de charger les favoris.")
+		return
+	}
+
 	p.afficher(w, p.chiens, http.StatusOK, DonneesChiens{
-		DonneesPage: DonneesPage{Titre: "Comprendre son chien", Page: "chiens", StyleChiens: true},
-		Races: page,
-		Groupes: groupes,
-		Criteres: criteres,
-		Niveaux: []int{1, 2, 3, 4, 5},
+		DonneesPage: DonneesPage{
+			Titre:       "Comprendre son chien",
+			Page:        "chiens",
+			StyleChiens: true,
+		},
+		Races:       page,
+		Groupes:     groupes,
+		Criteres:    criteres,
+		Niveaux:     []int{1, 2, 3, 4, 5},
 		TaillesPage: []int{10, 20, 30},
-		Pagination: pagination,
+		Pagination:  pagination,
+		Favoris:     favoris,
+		Retour:      r.URL.RequestURI(),
 	})
 }
 
@@ -91,19 +114,24 @@ func (p *Pages) DetailChien(w http.ResponseWriter, r *http.Request) {
 	if !p.autoriserLecture(w, r) {
 		return
 	}
+
 	id := r.URL.Query().Get("id")
+
 	if id == "" {
 		p.afficherErreur(w, http.StatusBadRequest, "Aucune race n'a été sélectionnée.")
 		return
 	}
+
 	ctx, annuler := context.WithTimeout(r.Context(), 15*time.Second)
 	defer annuler()
 
 	race, err := p.api.Race(ctx, id)
+
 	if errors.Is(err, services.ErrRaceIntrouvable) {
 		p.afficherErreur(w, http.StatusNotFound, "Cette race n'existe pas.")
 		return
 	}
+
 	if err != nil {
 		log.Printf("Dog API - fiche : %v", err)
 		p.afficherErreur(w, http.StatusServiceUnavailable, "La fiche est momentanément indisponible.")
@@ -111,15 +139,28 @@ func (p *Pages) DetailChien(w http.ResponseWriter, r *http.Request) {
 	}
 
 	groupes, err := p.api.Groupes(ctx)
+
 	if err != nil {
 		log.Printf("Dog API - groupe de la fiche : %v", err)
 	} else {
 		associerGroupe(&race, groupes)
 	}
 
+	favoris, err := chargerFavoris()
+
+	if err != nil {
+		p.afficherErreur(w, http.StatusInternalServerError, "Impossible de charger les favoris.")
+		return
+	}
+
 	p.afficher(w, p.detailChien, http.StatusOK, DonneesDetailChien{
-		DonneesPage: DonneesPage{Titre: race.Attributs.Nom, Page: "chiens", StyleChiens: true},
-		Race: race,
+		DonneesPage: DonneesPage{
+			Titre:       race.Attributs.Nom,
+			Page:        "chiens",
+			StyleChiens: true,
+		},
+		Race:      race,
+		EstFavori: favoris[race.ID],
 	})
 }
 
@@ -129,6 +170,7 @@ func associerGroupe(race *models.Race, groupes []models.Groupe) {
 			race.NomGroupe = groupe.NomFrancais()
 			return
 		}
+
 		for _, reference := range groupe.Relations.Races.Data {
 			if reference.ID == race.ID {
 				race.Relations.Groupe.Data.ID = groupe.ID
