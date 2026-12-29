@@ -29,6 +29,7 @@ type Pages struct {
 	prevention    *template.Template
 	api           SourceChiens
 	preventionAPI SourcePrevention
+	santeAPI      SourceSante
 }
 
 func NouvellesPages(dossier string) (*Pages, error) {
@@ -97,6 +98,7 @@ func NouvellesPages(dossier string) (*Pages, error) {
 		prevention:    prevention,
 		api:           services.NouvelleDogAPI("https://dogapi.dog/api/v2"),
 		preventionAPI: services.NouvellePreventionAPI(services.URLBioVet),
+		santeAPI:      services.NouvelleSanteAPI(services.URLSante),
 	}, nil
 }
 

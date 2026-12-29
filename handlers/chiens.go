@@ -34,6 +34,7 @@ type DonneesDetailChien struct {
 	DonneesPage
 	Race      models.Race
 	EstFavori bool
+	Sante     DonneesSante
 }
 
 func (p *Pages) autoriserLecture(w http.ResponseWriter, r *http.Request) bool {
@@ -161,6 +162,7 @@ func (p *Pages) DetailChien(w http.ResponseWriter, r *http.Request) {
 		},
 		Race:      race,
 		EstFavori: favoris[race.ID],
+		Sante:     p.chargerSante(r.Context(), race.Attributs.Nom),
 	})
 }
 
