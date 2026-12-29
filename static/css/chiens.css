@@ -58,3 +58,46 @@
     .resume-race { padding: 16px; gap: 20px; }
     .grille-races { grid-template-columns: 1fr; }
 }
+.liste-maladies {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 24px 0;
+}
+
+.liste-maladies li {
+    padding: 16px 20px;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-left: 3px solid var(--or);
+    color: var(--vert);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.avertissement-sante {
+    background: var(--blanc);
+    border-left: 3px solid var(--or);
+    padding: 20px;
+    margin-top: 24px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.source-sante {
+    color: var(--gris);
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+.source-sante a {
+    color: var(--vert-doux);
+}
+
+@media (max-width: 600px) {
+    .liste-maladies {
+        grid-template-columns: 1fr;
+    }
+}

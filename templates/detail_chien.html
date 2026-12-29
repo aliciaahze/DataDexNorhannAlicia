@@ -63,9 +63,63 @@
         {{end}}
     </section>
     <section class="rubrique-race">
-        <h3>Santé et prévention</h3>
-        <p>Les prédispositions et dépistages spécifiques à cette race restent à documenter. Une information manquante ne signifie pas une absence de risque. Pour un bilan adapté, consultez un vétérinaire.</p>
-    </section>
+    <h3>Santé et prédispositions</h3>
+
+    {{with $.Sante}}
+
+        {{if .Indisponible}}
+
+        <p>Les informations de santé sont momentanément indisponibles.</p>
+
+        {{else if .Trouvee}}
+
+            {{if .Maladies}}
+
+            <p>
+                Voici les affections signalées pour cette race
+                par Breed Health Score, à titre indicatif.
+            </p>
+
+            <ul class="liste-maladies">
+                {{range .Maladies}}
+                <li>{{.}}</li>
+                {{end}}
+            </ul>
+
+            {{else}}
+
+            <p>Aucune affection traduite n'est disponible pour cette race.</p>
+
+            {{end}}
+
+            {{if .Incomplete}}
+            <p>Certaines informations de la source ne sont pas encore traduites.</p>
+            {{end}}
+
+            <p class="source-sante">
+                Source :
+                <a href="{{.URLSource}}">Breed Health Score</a>
+                · <a href="https://creativecommons.org/licenses/by/4.0/">
+                    CC BY 4.0
+                </a>
+                · Traduction française assistée par IA.
+            </p>
+
+        {{else}}
+
+        <p>Nous ne disposons pas encore de données spécifiques à cette race.</p>
+
+        {{end}}
+
+    {{end}}
+
+    <p class="avertissement-sante">
+        Une prédisposition ne signifie pas que votre chien développera
+        cette maladie. L'absence d'une affection dans cette liste
+        ne garantit pas l'absence de risque.
+        Consultez un vétérinaire pour un bilan personnalisé.
+    </p>
+</section>
     {{with .Sources}}
     <section class="rubrique-race">
         <h3>Sources de la fiche</h3>
