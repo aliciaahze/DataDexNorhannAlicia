@@ -23,9 +23,11 @@ func main() {
 	mux.HandleFunc("/favori", pages.GererFavori)
 	mux.HandleFunc("/favoris", pages.FavorisPage)
 	mux.HandleFunc("/prevention", pages.Prevention)
+
 	mux.HandleFunc("/mon-chien", pages.MonChien)
 	mux.HandleFunc("/mon-chien/profil", pages.ProfilChien)
 	mux.HandleFunc("/mon-chien/supprimer", pages.SupprimerProfilChien)
+	mux.HandleFunc("/mon-chien/poids", pages.PoidsChien)
 
 	mux.Handle("/static/", http.StripPrefix("/static/", http.FileServer(http.Dir("static"))))
 

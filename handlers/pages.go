@@ -34,6 +34,7 @@ type Pages struct {
 	santeAPI      SourceSante
 	tracker       *services.Tracker
 	jetonTracker  string
+	poidsPage     *template.Template
 }
 
 func NouvellesPages(dossier string) (*Pages, error) {
@@ -107,6 +108,14 @@ func NouvellesPages(dossier string) (*Pages, error) {
 	if err != nil {
 		return nil, err
 	}
+	poidsPage, err := template.ParseFiles(
+		layout,
+		filepath.Join(dossier, "poids.html"),
+	)
+
+	if err != nil {
+		return nil, err
+	}
 
 	return &Pages{
 		accueil:       accueil,
@@ -121,6 +130,7 @@ func NouvellesPages(dossier string) (*Pages, error) {
 		santeAPI:      services.NouvelleSanteAPI(services.URLSante),
 		tracker:       services.NouveauTracker("data/tracker.json"),
 		jetonTracker:  jetonTracker,
+		poidsPage:     poidsPage,
 	}, nil
 }
 

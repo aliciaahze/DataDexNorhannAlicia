@@ -6,44 +6,70 @@
     <a class="tracker-retour" href="/mon-chien">← Mes chiens</a>
 
     <section class="profil-chien">
+
         <p class="profil-race">{{.Profil.Race}}</p>
+
         <h2>{{.Profil.Nom}}</h2>
 
         {{with .Profil.DateNaissance}}
         <p>Date de naissance : {{.}}</p>
         {{end}}
+
     </section>
 
     <section class="resume-suivi">
+
         <h3>Carnet de suivi</h3>
 
         <div class="grille-suivi">
 
             <article class="carte-suivi">
+
                 <h4>Poids</h4>
+
                 <strong>{{len .Profil.Poids}}</strong>
+
                 <p>Mesures enregistrées</p>
+
+                <a class="tracker-bouton lien-suivi"
+                   href="/mon-chien/poids?id={{.Profil.ID}}">
+                    Suivre son poids →
+                </a>
+
             </article>
 
             <article class="carte-suivi">
+
                 <h4>Vaccinations</h4>
+
                 <strong>{{len .Profil.Vaccinations}}</strong>
+
                 <p>Vaccins enregistrés</p>
+
             </article>
 
             <article class="carte-suivi">
+
                 <h4>Traitements</h4>
+
                 <strong>{{len .Profil.Traitements}}</strong>
+
                 <p>Traitements enregistrés</p>
+
             </article>
 
             <article class="carte-suivi">
+
                 <h4>Rendez-vous</h4>
+
                 <strong>{{len .Profil.RendezVous}}</strong>
+
                 <p>Rendez-vous enregistrés</p>
+
             </article>
 
         </div>
+
     </section>
 
     <section class="gestion-profil">
@@ -54,8 +80,13 @@
 
             <form method="post" action="/mon-chien/supprimer">
 
-                <input type="hidden" name="id" value="{{.Profil.ID}}">
-                <input type="hidden" name="jeton" value="{{.Jeton}}">
+                <input type="hidden"
+                       name="id"
+                       value="{{.Profil.ID}}">
+
+                <input type="hidden"
+                       name="jeton"
+                       value="{{.Jeton}}">
 
                 <p>
                     Cette action supprimera définitivement le profil de
@@ -63,11 +94,14 @@
                 </p>
 
                 <label class="confirmation-suppression">
+
                     <input type="checkbox"
                            name="confirmation"
                            value="oui"
                            required>
+
                     Je confirme la suppression définitive.
+
                 </label>
 
                 <button type="submit" class="bouton-suppression">
@@ -129,8 +163,13 @@
         {{else}}
 
         <div class="tracker-vide">
+
             <h4>Aucun compagnon enregistré</h4>
-            <p>Ajoutez votre premier chien pour créer son carnet de suivi.</p>
+
+            <p>
+                Ajoutez votre premier chien pour créer son carnet de suivi.
+            </p>
+
         </div>
 
         {{end}}
@@ -147,7 +186,9 @@
 
         <form method="post" action="/mon-chien" class="form-tracker">
 
-            <input type="hidden" name="jeton" value="{{.Jeton}}">
+            <input type="hidden"
+                   name="jeton"
+                   value="{{.Jeton}}">
 
             <div class="champ-tracker">
 
