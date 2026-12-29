@@ -182,3 +182,24 @@ func (t *Tracker) AjouterChien(nom, race, dateNaissance string) (models.ChienPer
 
 	return chien, nil
 }
+
+func (t *Tracker) SupprimerChien(id string) error {
+	t.mutex.Lock()
+	defer t.mutex.Unlock()
+
+	chiens, err := t.lire()
+
+	if err != nil {
+		return err
+	}
+
+	for i, chien := range chiens {
+		if chien.ID == id {
+			chiens = append(chiens[:i], chiens[i+1:]...)
+
+			return t.enregistrer(chiens)
+		}
+	}
+
+	return ErrChienIntrouvable
+}

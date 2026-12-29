@@ -18,6 +18,7 @@
         <h3>Carnet de suivi</h3>
 
         <div class="grille-suivi">
+
             <article class="carte-suivi">
                 <h4>Poids</h4>
                 <strong>{{len .Profil.Poids}}</strong>
@@ -41,28 +42,69 @@
                 <strong>{{len .Profil.RendezVous}}</strong>
                 <p>Rendez-vous enregistrés</p>
             </article>
+
         </div>
+    </section>
+
+    <section class="gestion-profil">
+
+        <details class="suppression-profil">
+
+            <summary>Supprimer le profil</summary>
+
+            <form method="post" action="/mon-chien/supprimer">
+
+                <input type="hidden" name="id" value="{{.Profil.ID}}">
+                <input type="hidden" name="jeton" value="{{.Jeton}}">
+
+                <p>
+                    Cette action supprimera définitivement le profil de
+                    {{.Profil.Nom}} et toutes ses données de suivi.
+                </p>
+
+                <label class="confirmation-suppression">
+                    <input type="checkbox"
+                           name="confirmation"
+                           value="oui"
+                           required>
+                    Je confirme la suppression définitive.
+                </label>
+
+                <button type="submit" class="bouton-suppression">
+                    Supprimer {{.Profil.Nom}}
+                </button>
+
+            </form>
+
+        </details>
+
     </section>
 
     {{else}}
 
     <section class="intro-tracker">
+
         <h2>Mon chien</h2>
+
         <p>
             Retrouvez les profils de vos compagnons et rassemblez
             leurs informations de santé au même endroit.
         </p>
+
     </section>
 
     <section class="mes-chiens">
+
         <h3>Mes compagnons</h3>
 
         {{if .Chiens}}
 
         <div class="grille-chiens-personnels">
+
             {{range .Chiens}}
 
             <article class="carte-chien-personnel">
+
                 <h3>{{.Nom}}</h3>
 
                 {{with .Race}}
@@ -77,9 +119,11 @@
                    href="/mon-chien/profil?id={{.ID}}">
                     Consulter le profil →
                 </a>
+
             </article>
 
             {{end}}
+
         </div>
 
         {{else}}
@@ -90,9 +134,11 @@
         </div>
 
         {{end}}
+
     </section>
 
     <section class="ajout-chien">
+
         <h3>Ajouter un compagnon</h3>
 
         {{with .Erreur}}
@@ -104,37 +150,79 @@
             <input type="hidden" name="jeton" value="{{.Jeton}}">
 
             <div class="champ-tracker">
+
                 <label for="nom">Nom du chien</label>
+
                 <input type="text"
                        id="nom"
                        name="nom"
                        maxlength="80"
                        value="{{.NomSaisi}}"
                        required>
+
             </div>
 
             <div class="champ-tracker">
+
                 <label for="race">Race (facultatif)</label>
+
                 <input type="text"
                        id="race"
                        name="race"
+                       list="races-disponibles"
                        maxlength="100"
-                       placeholder="Ex. : Bichon frisé"
-                       value="{{.RaceSaisie}}">
+                       placeholder="Rechercher une race..."
+                       value="{{.RaceSaisie}}"
+                       autocomplete="off">
+
+                <datalist id="races-disponibles">
+
+                    <option value="Autre">
+                    <option value="Croisé">
+
+                    {{range .Races}}
+                    <option value="{{.}}">
+                    {{end}}
+
+                </datalist>
+
+                {{if .SuggestionsIndisponibles}}
+
+                <p class="aide-champ">
+                    Le catalogue est momentanément indisponible.
+                    Vous pouvez saisir la race manuellement.
+                </p>
+
+                {{else}}
+
+                <p class="aide-champ">
+                    Sélectionnez une suggestion ou saisissez librement
+                    une race si celle de votre chien ne figure pas dans la liste.
+                </p>
+
+                {{end}}
+
             </div>
 
             <div class="champ-tracker">
-                <label for="date_naissance">Date de naissance (facultatif)</label>
+
+                <label for="date_naissance">
+                    Date de naissance (facultatif)
+                </label>
+
                 <input type="date"
                        id="date_naissance"
                        name="date_naissance"
                        value="{{.NaissanceSaisie}}">
+
             </div>
 
             <button type="submit" class="tracker-bouton">
                 Ajouter mon chien
             </button>
+
         </form>
+
     </section>
 
     {{end}}

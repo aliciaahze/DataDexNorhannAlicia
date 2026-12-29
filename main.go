@@ -25,6 +25,7 @@ func main() {
 	mux.HandleFunc("/prevention", pages.Prevention)
 	mux.HandleFunc("/mon-chien", pages.MonChien)
 	mux.HandleFunc("/mon-chien/profil", pages.ProfilChien)
+	mux.HandleFunc("/mon-chien/supprimer", pages.SupprimerProfilChien)
 
 	mux.Handle("/static/", http.StripPrefix("/static/", http.FileServer(http.Dir("static"))))
 

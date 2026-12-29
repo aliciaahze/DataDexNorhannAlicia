@@ -182,3 +182,60 @@
         padding: 20px;
     }
 }
+.aide-champ {
+    font-size: 12px;
+    color: var(--gris);
+    line-height: 1.5;
+}
+
+.gestion-profil {
+    margin-top: 40px;
+}
+
+.suppression-profil {
+    padding: 20px;
+    border: 1px solid var(--bordure);
+    background: var(--blanc);
+}
+
+.suppression-profil summary {
+    color: #963c31;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.suppression-profil form {
+    margin-top: 20px;
+}
+
+.suppression-profil p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.confirmation-suppression {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+.confirmation-suppression input {
+    accent-color: #963c31;
+}
+
+.bouton-suppression {
+    background: #963c31;
+    border: 1px solid #963c31;
+    color: white;
+    padding: 12px 20px;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.bouton-suppression:hover {
+    background: #743028;
+}

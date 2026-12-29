@@ -1,6 +1,7 @@
 package handlers
 
 import (
+	"context"
 	"crypto/rand"
 	"crypto/subtle"
 	"encoding/hex"
@@ -8,6 +9,9 @@ import (
 	"log"
 	"net/http"
 	"net/url"
+	"sort"
+	"strings"
+	"time"
 
 	"petcarev2/models"
 	"petcarev2/services"
@@ -15,13 +19,15 @@ import (
 
 type DonneesTracker struct {
 	DonneesPage
-	Chiens          []models.ChienPersonnel
-	Profil          *models.ChienPersonnel
-	Jeton           string
-	Erreur          string
-	NomSaisi        string
-	RaceSaisie      string
-	NaissanceSaisie string
+	Chiens                   []models.ChienPersonnel
+	Profil                   *models.ChienPersonnel
+	Races                    []string
+	SuggestionsIndisponibles bool
+	Jeton                    string
+	Erreur                   string
+	NomSaisi                 string
+	RaceSaisie               string
+	NaissanceSaisie          string
 }
 
 func nouveauJetonTracker() (string, error) {
@@ -39,7 +45,7 @@ func (p *Pages) MonChien(w http.ResponseWriter, r *http.Request) {
 
 	switch r.Method {
 	case http.MethodGet, http.MethodHead:
-		p.afficherListeTracker(w, http.StatusOK, DonneesTracker{})
+		p.afficherListeTracker(w, r, http.StatusOK, DonneesTracker{})
 
 	case http.MethodPost:
 		r.Body = http.MaxBytesReader(w, r.Body, 8192)
@@ -63,7 +69,7 @@ func (p *Pages) MonChien(w http.ResponseWriter, r *http.Request) {
 		chien, err := p.tracker.AjouterChien(nom, race, naissance)
 
 		if errors.Is(err, services.ErrProfilInvalide) {
-			p.afficherListeTracker(w, http.StatusBadRequest, DonneesTracker{
+			p.afficherListeTracker(w, r, http.StatusBadRequest, DonneesTracker{
 				Erreur:          err.Error(),
 				NomSaisi:        nom,
 				RaceSaisie:      race,
@@ -91,7 +97,7 @@ func (p *Pages) MonChien(w http.ResponseWriter, r *http.Request) {
 	}
 }
 
-func (p *Pages) afficherListeTracker(w http.ResponseWriter, code int, donnees DonneesTracker) {
+func (p *Pages) afficherListeTracker(w http.ResponseWriter, r *http.Request, code int, donnees DonneesTracker) {
 	chiens, err := p.tracker.Chiens()
 
 	if err != nil {
@@ -109,7 +115,44 @@ func (p *Pages) afficherListeTracker(w http.ResponseWriter, code int, donnees Do
 	donnees.Chiens = chiens
 	donnees.Jeton = p.jetonTracker
 
+	donnees.Races, donnees.SuggestionsIndisponibles = p.recupererRacesTracker(r.Context())
+
 	p.afficher(w, p.trackerPage, code, donnees)
+}
+
+func (p *Pages) recupererRacesTracker(ctx context.Context) ([]string, bool) {
+	ctx, annuler := context.WithTimeout(ctx, 5*time.Second)
+	defer annuler()
+
+	if p.api == nil {
+		return nil, true
+	}
+
+	races, err := p.api.Races(ctx)
+
+	if err != nil {
+		log.Printf("Tracker - catalogue des races : %v", err)
+		return nil, true
+	}
+
+	noms := make([]string, 0, len(races))
+	dejaAjoutes := make(map[string]bool)
+
+	for _, race := range races {
+		nom := strings.TrimSpace(race.NomFrancais())
+		cle := strings.ToLower(nom)
+
+		if nom != "" && !dejaAjoutes[cle] {
+			noms = append(noms, nom)
+			dejaAjoutes[cle] = true
+		}
+	}
+
+	sort.Slice(noms, func(i, j int) bool {
+		return normaliser(noms[i]) < normaliser(noms[j])
+	})
+
+	return noms, len(noms) == 0
 }
 
 func (p *Pages) ProfilChien(w http.ResponseWriter, r *http.Request) {
@@ -148,4 +191,55 @@ func (p *Pages) ProfilChien(w http.ResponseWriter, r *http.Request) {
 		Profil: &chien,
 		Jeton:  p.jetonTracker,
 	})
+}
+
+func (p *Pages) SupprimerProfilChien(w http.ResponseWriter, r *http.Request) {
+	w.Header().Set("Cache-Control", "no-store")
+
+	if r.Method != http.MethodPost {
+		w.Header().Set("Allow", "POST")
+		p.afficherErreur(w, http.StatusMethodNotAllowed, "Action non autorisée.")
+		return
+	}
+
+	r.Body = http.MaxBytesReader(w, r.Body, 8192)
+
+	if err := r.ParseForm(); err != nil {
+		p.afficherErreur(w, http.StatusBadRequest, "Formulaire invalide.")
+		return
+	}
+
+	jeton := r.PostForm.Get("jeton")
+
+	if subtle.ConstantTimeCompare([]byte(jeton), []byte(p.jetonTracker)) != 1 {
+		p.afficherErreur(w, http.StatusForbidden, "Formulaire non autorisé.")
+		return
+	}
+
+	if r.PostForm.Get("confirmation") != "oui" {
+		p.afficherErreur(w, http.StatusBadRequest, "Vous devez confirmer la suppression.")
+		return
+	}
+
+	id := r.PostForm.Get("id")
+
+	if id == "" {
+		p.afficherErreur(w, http.StatusBadRequest, "Aucun chien sélectionné.")
+		return
+	}
+
+	err := p.tracker.SupprimerChien(id)
+
+	if errors.Is(err, services.ErrChienIntrouvable) {
+		p.afficherErreur(w, http.StatusNotFound, "Ce profil n'existe pas.")
+		return
+	}
+
+	if err != nil {
+		log.Printf("Tracker - suppression : %v", err)
+		p.afficherErreur(w, http.StatusInternalServerError, "Impossible de supprimer le profil.")
+		return
+	}
+
+	http.Redirect(w, r, "/mon-chien", http.StatusSeeOther)
 }
