@@ -1,0 +1,524 @@
+{
+  "source": "BioVet veterinary clinic network, Moscow — https://bio.vet",
+  "source_url": "https://github.com/Bio-Vet/pet-food-safety",
+  "license": "CC-BY-4.0",
+  "version_originale": "1.6.0",
+  "note": "Adaptation française assistée par IA des notes concernant les chiens, non validée individuellement par un vétérinaire. Aucun seuil de dose ni protocole thérapeutique. Les verdicts et références proviennent des données distantes.",
+  "fiches": {
+    "grapes-raisins": {
+      "nom": "Raisin frais et raisin sec",
+      "description": "Même une petite quantité peut provoquer une insuffisance rénale aiguë chez le chien. Aucune dose sans danger n'est établie.",
+      "empreinte": "ff82d90b88460d523639c3575b037dcae7b054bdde302ed44f9f63d9fa108eea"
+    },
+    "chocolate-cocoa": {
+      "nom": "Chocolat et cacao",
+      "description": "La théobromine est toxique et peut provoquer des vomissements, des troubles du rythme cardiaque et des convulsions. Le chocolat noir est généralement plus dangereux que le chocolat au lait.",
+      "empreinte": "6510790d08f2a709a11d5d514c96b54e2afcaf38a61dce46b754e2ff2e9520a6"
+    },
+    "onion-garlic-leek": {
+      "nom": "Oignon, ail, poireau et ciboulette",
+      "description": "Ces aliments peuvent endommager les globules rouges et provoquer une anémie. Ils présentent un risque crus, cuits, en poudre ou incorporés à des plats.",
+      "empreinte": "7c51e638067005c7d4b7fa7a8b9c123475e878293fc64ae6d7cf97c30f8ee040"
+    },
+    "xylitol": {
+      "nom": "Xylitol (E967) et chewing-gums sans sucre",
+      "description": "Le xylitol peut provoquer une chute rapide de la glycémie et une atteinte hépatique grave chez le chien. Il est notamment présent dans certains chewing-gums, bonbons sans sucre et dentifrices.",
+      "empreinte": "160cb3d8723c835c887895929f77ed91f9d050ef342a0c9480499476e2f1ff9b"
+    },
+    "avocado": {
+      "nom": "Avocat",
+      "description": "BioVet signale la persine et le risque d'obstruction digestive lié au noyau. La sensibilité varie selon les espèces ; ne pas assimiler le risque chez le chien à celui des oiseaux.",
+      "empreinte": "e872eefad817c5ba431c488d830b2042c43a3ea23c730fb81661c44d6f9f5bcf"
+    },
+    "alcohol": {
+      "nom": "Alcool, bière et vin",
+      "description": "L'alcool peut provoquer des troubles respiratoires et neurologiques graves, notamment un coma. Ne pas en donner au chien.",
+      "empreinte": "66122d805fe8f408ecde709ddd1f1ce65eb444073fb8152fb76bf1893a490ead"
+    },
+    "caffeine": {
+      "nom": "Café, thé, caféine et boissons énergisantes",
+      "description": "La caféine peut entraîner une accélération du rythme cardiaque, des tremblements et des convulsions.",
+      "empreinte": "6783d6b4489236edcd8a546ad37c6332e422dac3deb7af49b2a97578efb40b3d"
+    },
+    "raw-yeast-dough": {
+      "nom": "Pâte crue levée",
+      "description": "La pâte peut gonfler dans l'estomac et la fermentation produit de l'alcool. La pâte crue présente donc un danger différent de celui du pain cuit.",
+      "empreinte": "ff8e7299f6e50467e1105ec050cf3416479152ecd3d540104fdd03769c49441a"
+    },
+    "cooked-bones": {
+      "nom": "Os cuits, os de volaille et autres os",
+      "description": "Les os cuits et creux peuvent se fragmenter, blesser le tube digestif, provoquer une obstruction ou casser des dents. Ne pas en donner. Cette fiche ne constitue pas une recommandation de donner des os crus.",
+      "empreinte": "2423cd1f1a9a7974c8c66d1df04eb6af4ea88c4172bf0193f12befa857ff610a"
+    },
+    "milk": {
+      "nom": "Lait",
+      "description": "Le lait peut provoquer des diarrhées en raison d'une mauvaise digestion du lactose. Le lait de vache ne remplace pas le lait maternel d'un chiot.",
+      "empreinte": "90893225f1dd5b92fa3b838ed4c18701add8e9a53f24326783b2f45d0ad5943d"
+    },
+    "cheese-dairy": {
+      "nom": "Fromages et produits laitiers fermentés",
+      "description": "BioVet distingue les produits peu gras et non salés des fromages gras ou salés, à éviter. Leur tolérance varie selon le chien.",
+      "empreinte": "b49151c7d2d15d00247f89ee3807ff65746eba7b7a2312cfaf8599a697bbf3d8"
+    },
+    "fish-raw": {
+      "nom": "Poisson et poisson cru",
+      "description": "Le poisson cuit sans arêtes peut être proposé occasionnellement selon BioVet. Le poisson cru, notamment d'eau douce, présente un risque parasitaire.",
+      "empreinte": "0e2b61c7efc1fee58c66596db1e4fbf2ccf401537c98b29ec84cd5b901f6cae7"
+    },
+    "liver-offal": {
+      "nom": "Foie et abats",
+      "description": "Les abats doivent rester une composante modérée de l'alimentation. Un excès de foie peut notamment entraîner un apport excessif en vitamine A.",
+      "empreinte": "18512bc0292ac789d5a602cf88ebb5f3fd17ee1250e10790354e4fe585ce214a"
+    },
+    "nuts-macadamia": {
+      "nom": "Noix, noix de macadamia et autres fruits à coque",
+      "description": "Les noix de macadamia sont toxiques pour le chien. Les autres noix peuvent présenter des risques liés aux matières grasses, au sel ou à une obstruction.",
+      "empreinte": "317dfafb3a1d7013e034c1ca364b5cdc32c196a65fd280598447c65c3daa8728"
+    },
+    "eggs-raw": {
+      "nom": "Œufs crus",
+      "description": "Les œufs crus présentent notamment un risque de contamination par Salmonella. BioVet distingue les œufs cuits, à proposer occasionnellement, des œufs crus.",
+      "empreinte": "8321a1a4de51b423feeb8401855a3f852e5a47bfc512ed9c6aabaeed7fc01b4c"
+    },
+    "pork-raw-meat": {
+      "nom": "Porc cru et viandes crues",
+      "description": "Le porc cru peut transmettre la maladie d'Aujeszky, mortelle chez le chien. La congélation n'élimine pas ce virus et n'écarte pas tous les autres risques infectieux. BioVet préconise une cuisson complète du porc.",
+      "empreinte": "48ec05d446cd3fd4384540746bd4f0ee524064bd2b4465ecc55c19d42579f31e"
+    },
+    "sweets-sugar": {
+      "nom": "Bonbons, gâteaux et biscuits sucrés",
+      "description": "Les sucreries ne sont pas adaptées au chien. Certains produits contiennent du chocolat ou du xylitol, substances toxiques. Tous les sucres ne sont pas pour autant des poisons aigus.",
+      "empreinte": "20e04e2a3d6d8c2c8b5cc7a6eb68c11ec530337fcd92aa3e7f0df257605c75ec"
+    },
+    "grains-porridge": {
+      "nom": "Riz, céréales, sarrasin, avoine et pâtes",
+      "description": "Le riz et le sarrasin peuvent faire partie de l'alimentation canine selon BioVet. Cette indication ne garantit pas la sécurité de tous les plats préparés à base de céréales.",
+      "empreinte": "97342c09df9afb6a8721c9db5f6990aba6aabdcbfce9185f8544b6ad7bc3e05a"
+    },
+    "vegetables": {
+      "nom": "Courgette, citrouille, carotte, concombre et chou",
+      "description": "La courgette, la citrouille, la carotte et le concombre peuvent être proposés en petites quantités selon BioVet. Le chou peut provoquer des gaz. L'oignon est à exclure.",
+      "empreinte": "0480b597457dafd38814761e781c4a284243dafcb2a2b8e73ed36d1c6203a4ac"
+    },
+    "berries": {
+      "nom": "Myrtilles, fraises et framboises",
+      "description": "BioVet indique que quelques myrtilles peuvent être proposées en friandise. Ne pas généraliser à toutes les baies : le raisin frais et sec est dangereux.",
+      "empreinte": "88848862ba4f5b26965fe7a32ff4670f6c992a8245e4eb0ccc7b940e7e5843b0"
+    },
+    "apple-banana-pear": {
+      "nom": "Pomme, banane et poire",
+      "description": "De petits morceaux de chair peuvent être proposés occasionnellement selon BioVet. Retirer les pépins et le cœur des pommes et des poires.",
+      "empreinte": "4eaee48583e2a2eae5580c2cdfe69fd4fe525a1f0b1b07d5649e5b75f16d97b4"
+    },
+    "bread": {
+      "nom": "Pain, viennoiseries et pâtisseries",
+      "description": "Le pain cuit nature n'apporte pas de bénéfice particulier selon BioVet. Les pâtisseries peuvent contenir des ingrédients inadaptés ou toxiques ; la pâte crue levée est dangereuse.",
+      "empreinte": "5cd2f9e0d2409cacb794d46ed106ffe4a8a935f5f8e46b9e49db404e5c7372f3"
+    },
+    "salty-processed": {
+      "nom": "Sel, charcuteries et produits très salés",
+      "description": "Les produits salés, fumés ou épicés sont à éviter. Ils ne constituent pas une alimentation adaptée au chien.",
+      "empreinte": "8fc3da8882ab5d816680e117abb3d1ae637b8a31df7387e4343c2f53a9a5e8b4"
+    },
+    "mushrooms": {
+      "nom": "Champignons",
+      "description": "Certains champignons sauvages peuvent entraîner des intoxications graves. Éviter de donner ou de laisser manger des champignons dont l'identification est incertaine.",
+      "empreinte": "b541e8399be1a039d2ebee54160c14366529af25d279c487534fdca1534e00a0"
+    },
+    "potato": {
+      "nom": "Pomme de terre",
+      "description": "BioVet distingue la pomme de terre cuite de la pomme de terre crue ou verte, qui contient notamment des glycoalcaloïdes toxiques.",
+      "empreinte": "4b898d9713044617726499774abc4f225c4c9e78529b7936e7c476a1df5a1353"
+    },
+    "tomato-eggplant": {
+      "nom": "Tomate et aubergine",
+      "description": "BioVet distingue la partie mûre des parties vertes et du feuillage des solanacées, qui peuvent contenir de la solanine. Cette classification ne concerne pas toutes les préparations.",
+      "empreinte": "988ac7918347646d9a3ef24663ef87d039c9246640537bfecc94257623e86c63"
+    },
+    "watermelon-melon": {
+      "nom": "Pastèque et melon",
+      "description": "La chair peut être proposée en petites quantités selon BioVet, sans pépins ni écorce.",
+      "empreinte": "d2661e110b4b1db113b60041f3d504da41b6fd834d63c22335b944ce86341c1b"
+    },
+    "chicken-turkey": {
+      "nom": "Poulet et dinde",
+      "description": "La volaille cuite, sans os, peau ni assaisonnement, peut être une source de protéines. Les os de volaille présentent un danger.",
+      "empreinte": "18b3b56aba437d93a168da3359c5c433146dda2d45ce1c84b4a2dc00dc5eb088"
+    },
+    "fruit-pits": {
+      "nom": "Noyaux de fruits et pépins de pomme",
+      "description": "Les amandes de certains noyaux et les pépins de pomme contiennent des composés cyanogènes. Les noyaux peuvent aussi provoquer une obstruction. Les retirer avant de proposer la chair.",
+      "empreinte": "d93bebff88ac8182dd4a2bb271c98d672405599cf82f83bfa1bcfe17b09588a5"
+    },
+    "spinach": {
+      "nom": "Épinards",
+      "description": "Les épinards contiennent des oxalates. BioVet recommande de les éviter chez les animaux présentant des calculs urinaires ; demander conseil au vétérinaire pour une alimentation adaptée.",
+      "empreinte": "444cc52b8aaf3797f0e80d7cf2443d171d74b3b6129b2850cd5266f3f13c36ce"
+    },
+    "rhubarb": {
+      "nom": "Rhubarbe",
+      "description": "Les feuilles de rhubarbe contiennent beaucoup d'oxalates et peuvent provoquer des atteintes rénales. Ne pas en donner.",
+      "empreinte": "f8f9def7f184c4145dd472b14328f26d947af86255759b24217e0e9297aef991"
+    },
+    "tulip-hyacinth": {
+      "nom": "Tulipe et jacinthe",
+      "description": "Les bulbes sont particulièrement préoccupants. Une ingestion peut provoquer des vomissements, une salivation excessive et des troubles du rythme cardiaque.",
+      "empreinte": "acf87fd5a9977f789afb77e9feb65c2c365bdf8c524c5ef055302c3e55fecf90"
+    },
+    "daffodil": {
+      "nom": "Jonquille et narcisse",
+      "description": "Les bulbes concentrent notamment de la lycorine. Une ingestion peut provoquer des vomissements importants et, dans les cas graves, des convulsions.",
+      "empreinte": "93a9c395255d35b94c550106aa3ac441b5edb7930090d488dc94cfd05ec28dc4"
+    },
+    "azalea-rhododendron": {
+      "nom": "Azalée et rhododendron",
+      "description": "Les grayanotoxines peuvent provoquer vomissements, faiblesse, ralentissement du rythme cardiaque et baisse de la pression artérielle. Une intoxication sévère peut être grave.",
+      "empreinte": "aaebd055f90ed29d17c701b9420f3d3a639d25d276c8952e13118680dff42a56"
+    },
+    "oleander": {
+      "nom": "Laurier-rose",
+      "description": "Cet arbuste contient des glycosides cardiaques pouvant entraîner une intoxication grave. Ne pas laisser le chien le mâcher.",
+      "empreinte": "a888bfc65d951fa29b8b316405b474bc88a157a475c112dc28f7fc74ebc6a6ec"
+    },
+    "dieffenbachia": {
+      "nom": "Dieffenbachia",
+      "description": "Les oxalates de calcium peuvent entraîner une douleur buccale, un gonflement, une salivation excessive et parfois une difficulté respiratoire.",
+      "empreinte": "483ca10907afc7f619811a7e69a494d10ac8ac1ea108b1ec55eab6f19e446b0b"
+    },
+    "monstera-philodendron": {
+      "nom": "Monstera et philodendron",
+      "description": "Mâcher les feuilles peut provoquer une irritation ou une brûlure de la bouche, une salivation excessive et des vomissements.",
+      "empreinte": "675de1766193a5e304111a0a7b12c4ee8984974ad87681b123f8e0be80c53622"
+    },
+    "peace-lily": {
+      "nom": "Spathiphyllum (fleur de lune)",
+      "description": "Cette plante contient des oxalates de calcium pouvant irriter la bouche et provoquer une salivation excessive et des vomissements.",
+      "empreinte": "32d2af4b92997f7af5abee8eeff2b70e180311779d294734f15ebde731af1063"
+    },
+    "snake-plant": {
+      "nom": "Sansevière (langue de belle-mère)",
+      "description": "Les saponines présentes dans la plante peuvent provoquer nausées, vomissements et diarrhées après ingestion.",
+      "empreinte": "e354f935af66c5ccee01e727339488a6d470dd34927af8d0db64f02c13a90a93"
+    },
+    "aloe": {
+      "nom": "Aloe vera",
+      "description": "Les composants de la feuille peuvent provoquer vomissements, diarrhées et abattement. Ne pas utiliser cette plante comme traitement maison du chien.",
+      "empreinte": "6d70ac3d0cf1d8488cbd805304e5aa2d58629b99539c039ce4590817427659a2"
+    },
+    "ficus": {
+      "nom": "Ficus et caoutchouc",
+      "description": "La sève peut irriter la peau et les muqueuses et provoquer une salivation excessive ou des vomissements.",
+      "empreinte": "c8c60661e22ef37db50bd15d3060f5f3cb6acffcf2dae2608d177d387b516a35"
+    },
+    "zz-plant": {
+      "nom": "Zamioculcas (plante ZZ)",
+      "description": "Toutes les parties de cette plante contiennent des oxalates de calcium et peuvent provoquer une irritation, de la salivation et des vomissements.",
+      "empreinte": "f28284fbde5c04970065c27d056ed1b07cce8db0912bc95d0e15f34c42b543a0"
+    },
+    "ivy": {
+      "nom": "Lierre",
+      "description": "Les saponines, notamment présentes dans les feuilles, peuvent provoquer salivation, vomissements, diarrhées et douleurs abdominales. La sève peut irriter la peau.",
+      "empreinte": "a968c6d59e08f179eca5977881be6c2bfc2b7a33f9e9f698dcd898e453a8c667"
+    },
+    "cyclamen": {
+      "nom": "Cyclamen",
+      "description": "Les substances toxiques se concentrent particulièrement dans les tubercules. L'ingestion peut provoquer vomissements, diarrhées et, dans les cas graves, troubles cardiaques ou convulsions.",
+      "empreinte": "a71090f21a3a3af57326fb71c6cf87ff4307ff9871e0147d17b36d4394b57cda"
+    },
+    "kalanchoe": {
+      "nom": "Kalanchoé",
+      "description": "La plante contient des substances pouvant affecter le cœur. Une ingestion peut provoquer des vomissements, des diarrhées et des troubles du rythme cardiaque.",
+      "empreinte": "84db0847f7cf13e2c40b4396b0191a7360d65a4351cabc7b12277a5805266e16"
+    },
+    "euphorbia-poinsettia": {
+      "nom": "Poinsettia (étoile de Noël)",
+      "description": "Sa sève peut irriter la bouche et l'estomac, et provoquer une salivation excessive ou des vomissements.",
+      "empreinte": "778b473b9f231f6c16bbd666c21e8f5d4cd9a01bb9915fe157635571b86546e0"
+    },
+    "sago-palm": {
+      "nom": "Cycas (faux palmier sagou)",
+      "description": "Toutes les parties de la plante, particulièrement les graines, présentent un danger. La cycasine peut entraîner une atteinte grave du foie.",
+      "empreinte": "81e8daf93e69f8d63569cafb04440d802247689d669906ac37a8848e1e0ba9a8"
+    },
+    "lily-of-the-valley": {
+      "nom": "Muguet",
+      "description": "Les glycosides cardiaques peuvent provoquer des vomissements et des troubles du rythme cardiaque. La plante et l'eau du vase sont à tenir hors de portée.",
+      "empreinte": "f320a8eda3665e7220426540aef313c406dc5bc4da29a0293992251dfee05540"
+    },
+    "geranium": {
+      "nom": "Géranium et pélargonium",
+      "description": "Les composants de la plante peuvent provoquer des vomissements et une baisse d'appétit chez le chien, ainsi qu'une irritation au contact de la peau.",
+      "empreinte": "44e7eecfa604a5927dc0b3808881530d480c04272648bb62257b91661bf38416"
+    },
+    "autumn-crocus": {
+      "nom": "Colchique d'automne",
+      "description": "La colchicine peut provoquer des vomissements importants, parfois sanglants, et des atteintes de plusieurs organes. Il s'agit d'une plante dangereuse.",
+      "empreinte": "afa87c3911d46d4d0cbe9da792471bea3b3dc4d50ef6d13e5ed6592e4c96209d"
+    },
+    "yew": {
+      "nom": "If",
+      "description": "Les taxines de l'if peuvent entraîner de graves troubles cardiaques, voire un arrêt cardiaque. Les branches et aiguilles restent dangereuses même sèches.",
+      "empreinte": "52f30100731e65565fd41d90cdc744e979bd5fecf334062c52a080243523e8fd"
+    },
+    "dracaena": {
+      "nom": "Dracaena (dragonnier)",
+      "description": "Les saponines peuvent provoquer des vomissements et une salivation excessive. Ne pas attendre si le chien présente des symptômes importants.",
+      "empreinte": "d046028b9b3b8ea99c3e3896b653a8492279ebd9dfb9d0ca9dbaceefab77a0ce"
+    },
+    "spider-plant": {
+      "nom": "Chlorophytum (plante araignée)",
+      "description": "La plante est décrite comme non toxique pour les chiens dans la source. Une ingestion excessive de végétaux peut néanmoins provoquer des troubles digestifs.",
+      "empreinte": "c962d0ff77caa3079087e8cc2fd6c6a2878bb21a3059264cdaf3845f12a1f1fb"
+    },
+    "cat-grass": {
+      "nom": "Herbe cultivée et avoine germée",
+      "description": "BioVet présente l'herbe cultivée à cet effet comme une option généralement tolérée. Éviter les herbes sauvages rigides susceptibles d'irriter la gorge.",
+      "empreinte": "c0a6449547111298328400d6e11606099bc7c17e27dcea45e0fc4e0231094a09"
+    },
+    "orchid": {
+      "nom": "Orchidée Phalaenopsis",
+      "description": "Cette orchidée est décrite comme non toxique pour les chiens. Les engrais du pot constituent un risque distinct.",
+      "empreinte": "130a279ec6e515e1179b0cbe126b813c67347ecbc050d70c56f2ae21cb935032"
+    },
+    "african-violet": {
+      "nom": "Saintpaulia (violette africaine)",
+      "description": "Cette plante est décrite comme non toxique pour le chien. Cela ne signifie pas qu'il soit souhaitable de la laisser manger.",
+      "empreinte": "8128a98f7155be73faa7594e04dcbfb231a1d964be3041bb782e0c96c7aa0cfc"
+    },
+    "sedge-wild-grass": {
+      "nom": "Carex et herbes sauvages rigides",
+      "description": "Les brins rigides peuvent se coincer dans la gorge et provoquer une irritation. BioVet déconseille les carex sauvages.",
+      "empreinte": "d7f8ba49848281de422554b85a5f93f67a5ab9e3e57babc10c6389bb01a478da"
+    },
+    "rose": {
+      "nom": "Rose",
+      "description": "Les roses ne sont pas décrites comme toxiques dans la source. Les épines peuvent blesser et les traitements appliqués sur les fleurs coupées présentent un risque distinct.",
+      "empreinte": "7e40788af387701e3284328fb9acb4ff38de4e6f5063ef19ffa1181560b51a33"
+    },
+    "peony": {
+      "nom": "Pivoine",
+      "description": "L'ingestion peut provoquer des vomissements et des diarrhées. Garder les bouquets hors de portée.",
+      "empreinte": "1f34071c2b8e060887de27a8ef4aabff717486776cc910453acf0a641771b23a"
+    },
+    "eucalyptus": {
+      "nom": "Eucalyptus",
+      "description": "Les branches et les produits concentrés, notamment les huiles essentielles, présentent un risque. Une exposition peut provoquer salivation excessive, vomissements et faiblesse.",
+      "empreinte": "5249238082bc3cac9bef94e0edcfa6692bf270379b91a020be839aefc210da8b"
+    },
+    "euphorbia": {
+      "nom": "Euphorbe",
+      "description": "La sève irritante peut provoquer des lésions des muqueuses, des vomissements ou une atteinte oculaire. Tenir cette plante hors de portée.",
+      "empreinte": "fc046dc464b364f11d0be57ff82c20c239c15e2a2acc9a00ff83b0b57cf3b02f"
+    },
+    "ibuprofen-nsaids": {
+      "nom": "Ibuprofène et anti-inflammatoires humains",
+      "description": "Certains anti-inflammatoires humains peuvent provoquer des ulcères digestifs et des atteintes rénales. Ne jamais administrer un médicament humain sans avis vétérinaire.",
+      "empreinte": "fe9160b1df8dd7c52d5a533fdc734fbe2bef9bf9030ebfb4fdcf1d934d3f1fd6"
+    },
+    "aspirin": {
+      "nom": "Aspirine (acide acétylsalicylique)",
+      "description": "L'aspirine peut provoquer des saignements digestifs. Elle ne doit être administrée au chien que sur prescription vétérinaire.",
+      "empreinte": "b9099bcc501208dcc7c584b4cc10ae9dd8791d58134444feac8cf74f13eeedf8"
+    },
+    "antifreeze": {
+      "nom": "Antigel et éthylène glycol",
+      "description": "L'antigel représente un danger grave. Une suspicion d'ingestion nécessite une prise en charge vétérinaire urgente, même en l'absence de symptômes.",
+      "empreinte": "a8c4d876bc49a81517c7c529d78f6d7f74e117a01df475a5725bf51b5a4c99a3"
+    },
+    "rodenticide": {
+      "nom": "Mort-aux-rats et rodenticides",
+      "description": "Certains rodenticides entraînent des saignements retardés. Les effets et la prise en charge dépendent du produit. Garder l'emballage pour le vétérinaire et ne pas attendre les symptômes.",
+      "empreinte": "6754672466275c9789251bb1256ac2f6157385103d1d28e26b014c80f171f7fc"
+    },
+    "household-bleach": {
+      "nom": "Eau de Javel et nettoyants chlorés",
+      "description": "Les produits chlorés concentrés peuvent brûler les muqueuses. En cas d'exposition, demander immédiatement conseil à un vétérinaire et ne pas faire vomir le chien.",
+      "empreinte": "3c882b1d65facf0d728d431a32ba413f7c150ef2c7f3d9653e5111fa49b148d5"
+    },
+    "laundry-pods": {
+      "nom": "Capsules de lessive",
+      "description": "Une capsule mordue libère un produit concentré pouvant provoquer des brûlures et une aspiration de mousse dans les voies respiratoires.",
+      "empreinte": "3fb44b1699564ac4d6727a88daa59cbc5163b5235f73e8b947f97a2dd95d952b"
+    },
+    "nicotine-vapes": {
+      "nom": "Nicotine, cigarettes et liquides de vapotage",
+      "description": "Les mégots, sachets nicotinés et liquides de vapotage peuvent entraîner une intoxication rapide, avec vomissements, tremblements et convulsions.",
+      "empreinte": "77a944ebb6036c2fc72d40e77447fceb115d2993fad930e9922463b25b71de80"
+    },
+    "cannabis": {
+      "nom": "Cannabis et produits contenant du THC",
+      "description": "Le cannabis présente un risque pour le chien. Les produits comestibles peuvent contenir en plus du chocolat ou du xylitol. Indiquer au vétérinaire la nature du produit ingéré.",
+      "empreinte": "575880dc3284daeb86f752aa28caee815977442fc1232188b18211635619d16a"
+    },
+    "batteries": {
+      "nom": "Piles et piles boutons",
+      "description": "Une pile avalée peut provoquer de graves brûlures digestives. Une pile endommagée peut libérer des substances corrosives. L'ingestion est une urgence, même sans symptômes.",
+      "empreinte": "9d2131122a3cab8081257fa2d40e5f8603447adb104945e1da975f618a8a0230"
+    },
+    "deicing-reagents": {
+      "nom": "Sel de déneigement et produits de dégivrage",
+      "description": "Ces produits peuvent irriter les coussinets et être ingérés lors du léchage. BioVet recommande de nettoyer les pattes après une promenade sur des surfaces traitées.",
+      "empreinte": "34035e9a9c9b24a98db8e1cf93b9aa769f41b7e7b50128cc4bc72f584973dcb9"
+    },
+    "human-cold-drops": {
+      "nom": "Gouttes nasales humaines vasoconstrictrices",
+      "description": "Les médicaments nasaux vasoconstricteurs humains peuvent provoquer des troubles importants de la fréquence cardiaque et de la pression artérielle. Ne pas les utiliser sans avis vétérinaire.",
+      "empreinte": "0d2e6d4182626690f5e4dbb7f2185e5a5a87c10202fa92d354139c7a27945aa0"
+    },
+    "isoniazid": {
+      "nom": "Isoniazide",
+      "description": "Ce médicament humain peut provoquer une intoxication grave chez le chien, notamment des convulsions. Une ingestion suspectée nécessite un avis vétérinaire urgent.",
+      "empreinte": "8f087d303e00f4dd62a3c45f480d090f1ea7356650a37b911f4ce229f007d6cd"
+    },
+    "yogurt": {
+      "nom": "Yaourt et lait fermenté",
+      "description": "Les produits laitiers peuvent provoquer des diarrhées chez certains chiens. Les yaourts contenant du xylitol sont dangereux. La source distingue les produits nature non sucrés des produits édulcorés.",
+      "empreinte": "e2ae8604992fba9e04e2dc7f7adbe325b2d80d49ab7a05c10c9e61f32b199dfa"
+    },
+    "begonia": {
+      "nom": "Bégonia",
+      "description": "Les oxalates sont notamment concentrés dans les racines et les tubercules ; l'ingestion peut provoquer salivation excessive et vomissements.",
+      "empreinte": "ae1d51c511de3365ad1fe26a36d30056521a0b9f53276613027cd1a847367603"
+    },
+    "jade-plant": {
+      "nom": "Crassula (arbre de jade)",
+      "description": "Une ingestion peut provoquer des vomissements, de la léthargie et parfois une démarche instable. Le principe toxique n'est pas précisé par BioVet.",
+      "empreinte": "f07790a76a1ff02a2765440abbf24ee31a8a6c12f4d6bac939b3c10b8e0805b4"
+    },
+    "calla-lily": {
+      "nom": "Zantedeschia (arum des fleuristes)",
+      "description": "Les oxalates de calcium peuvent provoquer brûlure buccale, salivation, vomissements et difficultés à avaler.",
+      "empreinte": "bf2d8b4901a527f8753c829da0c93c266cf8e8d9311a4ae5a4efef1c13ebcbd3"
+    },
+    "pothos": {
+      "nom": "Pothos (Epipremnum)",
+      "description": "Les oxalates de calcium peuvent provoquer une forte irritation buccale, une salivation excessive, des vomissements et une difficulté à avaler.",
+      "empreinte": "15f56714a0fd14de885f352f11be268f0170fcbcda69be696a07eb2467ba5159"
+    },
+    "amaryllis": {
+      "nom": "Amaryllis (Hippeastrum)",
+      "description": "Les bulbes concentrent notamment de la lycorine. L'ingestion peut provoquer vomissements, diarrhées, douleurs abdominales, abattement et tremblements.",
+      "empreinte": "99cc31a0d752d5443e4679f8f0f891d9b1547e0568a84f3636022449bec68564"
+    },
+    "yucca": {
+      "nom": "Yucca",
+      "description": "Les saponines peuvent provoquer des vomissements. Les feuilles rigides et pointues peuvent aussi blesser la bouche.",
+      "empreinte": "9a3d3dcc1238b452f4ee40b07c7207e9bd892bae63505d1026da86df0f3fc84c"
+    },
+    "boston-fern": {
+      "nom": "Fougère de Boston (Nephrolepis)",
+      "description": "Cette fougère est décrite comme non toxique pour les chiens. Ne pas la confondre avec d'autres plantes couramment appelées fougères.",
+      "empreinte": "c97065303ba8d12ff7083320e7c9b2ee79a056b18b6ba340b2371170d1b988bf"
+    },
+    "areca-palm": {
+      "nom": "Palmier areca",
+      "description": "L'areca est décrit comme non toxique pour les chiens. Ne pas le confondre avec le cycas, qui présente un grave danger.",
+      "empreinte": "b0096f209d90b146943badb13f50d059f73074dc0bf0737dee8467be8f2da29e"
+    },
+    "christmas-cactus": {
+      "nom": "Cactus de Noël (Schlumbergera)",
+      "description": "Cette plante est décrite comme non toxique pour les chiens, mais une ingestion importante peut provoquer des troubles digestifs.",
+      "empreinte": "6b93aba33baa46b9355eb49032131348f93cab458b3173ecbde2775ba0e2d981"
+    },
+    "anthurium": {
+      "nom": "Anthurium",
+      "description": "La mastication peut provoquer douleur et gonflement de la bouche et de la langue, salivation excessive, vomissements et difficulté à avaler.",
+      "empreinte": "553c2fc418921b6b9f301882c3fd5b6c3df3155b73a54cd65942d00f16939e13"
+    },
+    "corn": {
+      "nom": "Maïs et épis de maïs",
+      "description": "BioVet distingue les grains cuits nature de l'épi, dont des morceaux avalés peuvent provoquer une obstruction digestive. Ne pas donner d'épis.",
+      "empreinte": "b997e3d108cc7e305605284efba6d620dd8dfa2928aaa0815f5cbfb4f82d2c33"
+    },
+    "ice-cream": {
+      "nom": "Glaces et desserts glacés",
+      "description": "Le lactose, les sucres et les matières grasses rendent ces produits inadaptés. Les glaces au chocolat ou au xylitol présentent des dangers spécifiques.",
+      "empreinte": "4a41bbfc4953aec0a51d68bcad21c206b7091c29d584adc01252369fca4e3c83"
+    },
+    "mango": {
+      "nom": "Mangue",
+      "description": "La source indique que la chair mûre sans peau peut être proposée occasionnellement en petits morceaux. Le noyau peut provoquer une obstruction.",
+      "empreinte": "4fb3a15123c465f7d31899b0a4eb07480b02135e84fdb84a4d0f089440d50809"
+    },
+    "blackberry": {
+      "nom": "Mûres",
+      "description": "BioVet indique que quelques mûres fraîches peuvent être proposées occasionnellement. Les confitures et préparations sucrées ne sont pas adaptées.",
+      "empreinte": "b29bab86ab507a0d5107490b2fbc95d79c263f1c1a0fc0b05766d3c782c512a0"
+    },
+    "peach-nectarine": {
+      "nom": "Pêche et nectarine",
+      "description": "Retirer le noyau : il peut provoquer une obstruction et son amande contient des composés cyanogènes. En cas d'ingestion du noyau, contacter un vétérinaire.",
+      "empreinte": "15059c735c9c63d68d4e5734f60865466b789935c0a0b11d2902ad89632b77cc"
+    },
+    "kiwi": {
+      "nom": "Kiwi",
+      "description": "BioVet conseille uniquement de petits morceaux épluchés et occasionnels. Une quantité importante peut provoquer des troubles digestifs.",
+      "empreinte": "84900b2b7095fb37ba45d6f527c7ff10376be50cdeab71b49a8223b55c957e68"
+    },
+    "honey": {
+      "nom": "Miel",
+      "description": "Le miel est riche en sucres et n'est pas adapté aux animaux diabétiques ou en surpoids. La source déconseille le miel cru chez les chiots.",
+      "empreinte": "39ccb29b0681cf2602b17aba2e2cddd229993b717c0a43d97e623101ef0d0d26"
+    },
+    "pomegranate": {
+      "nom": "Grenade",
+      "description": "Les grains peuvent provoquer des troubles digestifs en quantité importante. L'écorce et la partie blanche, difficiles à digérer, présentent un risque d'obstruction.",
+      "empreinte": "f6d6c1662ce25e47ca02d79697d8185b2819ea68b2ec06726a641b9db037015c"
+    },
+    "cherry": {
+      "nom": "Cerise",
+      "description": "Le noyau peut provoquer une obstruction et son amande contient des composés cyanogènes. Retirer le noyau et la queue ; contacter un vétérinaire en cas d'ingestion du noyau.",
+      "empreinte": "dbdf4b40ae2ee9b27b88a67ee2f2cce7c0931cb7c38a8a1510b1920b94ef8413"
+    },
+    "plum": {
+      "nom": "Prune et pruneau",
+      "description": "Les prunes peuvent ramollir les selles. Le noyau présente des risques d'obstruction et contient des composés cyanogènes. Contacter un vétérinaire si un noyau est avalé.",
+      "empreinte": "1aabbde3c89003e7307b41260ad5a0379f43653cabc294be99cf4543011e6abe"
+    },
+    "apricot": {
+      "nom": "Abricot et abricot sec",
+      "description": "Le noyau peut provoquer une obstruction et son amande contient des composés cyanogènes. Les abricots secs sont très sucrés. Contacter un vétérinaire si un noyau est avalé.",
+      "empreinte": "c3f62f50c480811f1797cf20ddefb5636a52b6d47088dbf0473d65a6c01c3613"
+    },
+    "broccoli": {
+      "nom": "Brocoli",
+      "description": "BioVet indique que de petites quantités nature peuvent être tolérées. De grandes portions peuvent irriter le système digestif.",
+      "empreinte": "df5e128e095225923643f2f0c9cd3fa03174328a29c4bf65e176813d91745bac"
+    },
+    "sweet-pepper": {
+      "nom": "Poivron doux",
+      "description": "La source recommande de petits morceaux nature, sans tige ni graines. Ne pas confondre le poivron doux avec le piment fort.",
+      "empreinte": "10d890942cc6f87d81ca98cb829c793d3787162d063eb1b1059b415e27d7046d"
+    },
+    "radish": {
+      "nom": "Radis et daikon",
+      "description": "Le radis peut irriter le système digestif en quantité importante. Le raifort n'est pas le même aliment.",
+      "empreinte": "d69efa8168cb35e63b6874671a1422aaef520fc618ed133dfd6e28bfe21b5081"
+    },
+    "caviar": {
+      "nom": "Caviar et œufs de poisson salés",
+      "description": "Le caviar vendu dans le commerce est généralement très salé et n'est pas adapté au chien. Les œufs de poisson préparés artisanalement peuvent aussi présenter un risque parasitaire.",
+      "empreinte": "c453c7fd4df96a30f3d632fb8a02af958d8052c2dfa81ea3223b345e84021d4a"
+    },
+    "flour": {
+      "nom": "Farine",
+      "description": "La farine seule n'est pas considérée comme toxique par BioVet, mais elle n'apporte pas de bénéfice particulier. La pâte levée crue et les pâtisseries contenant des ingrédients toxiques présentent des risques distincts.",
+      "empreinte": "480d8be095fe78e3c2d079eacfb69eed2ff4eeef1692d855e1ff570290882e49"
+    },
+    "heart": {
+      "nom": "Cœur de bœuf ou de volaille",
+      "description": "Le cœur peut être une composante de l'alimentation, mais pas un régime complet. La cuisson réduit les risques infectieux de la viande crue ; le cœur de porc doit être bien cuit.",
+      "empreinte": "706ed82d5503d785cd32602e50205976ebb00f950580c5e2541b6a22ea1faf9c"
+    },
+    "schefflera": {
+      "nom": "Schefflera (arbre ombrelle)",
+      "description": "Mâcher cette plante peut provoquer des brûlures et un gonflement de la bouche, une salivation excessive, des vomissements et une difficulté à avaler.",
+      "empreinte": "4508393b31d25c923b14e3500c18a6cb7d088e25f6cd92d7fc63ca2cdbd553a8"
+    },
+    "syngonium": {
+      "nom": "Syngonium",
+      "description": "Les oxalates de calcium peuvent provoquer douleur et gonflement de la bouche et de la langue, salivation excessive, vomissements et difficultés à avaler.",
+      "empreinte": "8ae43c305fecc573bd101015079d1b7b38e26a085d52b2e98139ec327c0a071c"
+    }
+  }
+}
