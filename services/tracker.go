@@ -17,6 +17,7 @@ import (
 )
 
 var ErrChienIntrouvable = errors.New("chien introuvable")
+var ErrProfilInvalide = errors.New("profil invalide")
 
 type Tracker struct {
 	chemin string
@@ -131,22 +132,22 @@ func (t *Tracker) AjouterChien(nom, race, dateNaissance string) (models.ChienPer
 	dateNaissance = strings.TrimSpace(dateNaissance)
 
 	if nom == "" || utf8.RuneCountInString(nom) > 80 {
-		return models.ChienPersonnel{}, fmt.Errorf("le nom du chien est invalide")
+		return models.ChienPersonnel{}, fmt.Errorf("%w : le nom du chien est invalide", ErrProfilInvalide)
 	}
 
 	if utf8.RuneCountInString(race) > 100 {
-		return models.ChienPersonnel{}, fmt.Errorf("le nom de la race est trop long")
+		return models.ChienPersonnel{}, fmt.Errorf("%w : le nom de la race est trop long", ErrProfilInvalide)
 	}
 
 	if dateNaissance != "" {
 		_, err := time.Parse("2006-01-02", dateNaissance)
 
 		if err != nil {
-			return models.ChienPersonnel{}, fmt.Errorf("la date de naissance est invalide")
+			return models.ChienPersonnel{}, fmt.Errorf("%w : la date de naissance est invalide", ErrProfilInvalide)
 		}
 
 		if dateNaissance > time.Now().Format("2006-01-02") {
-			return models.ChienPersonnel{}, fmt.Errorf("la date de naissance ne peut pas être dans le futur")
+			return models.ChienPersonnel{}, fmt.Errorf("%w : la date de naissance ne peut pas être dans le futur", ErrProfilInvalide)
 		}
 	}
 
