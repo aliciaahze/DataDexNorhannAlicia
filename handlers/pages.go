@@ -11,58 +11,92 @@ import (
 )
 
 type DonneesPage struct {
-	Titre        string
-	Page         string
-	Code         int
-	Message      string
-	StyleAccueil bool
-	StyleChiens  bool
+	Titre           string
+	Page            string
+	Code            int
+	Message         string
+	StyleAccueil    bool
+	StyleChiens     bool
+	StylePrevention bool
 }
 
 type Pages struct {
-	accueil     *template.Template
-	erreur      *template.Template
-	chiens      *template.Template
-	detailChien *template.Template
-	favoris     *template.Template
-	api         SourceChiens
+	accueil       *template.Template
+	erreur        *template.Template
+	chiens        *template.Template
+	detailChien   *template.Template
+	favoris       *template.Template
+	prevention    *template.Template
+	api           SourceChiens
+	preventionAPI SourcePrevention
 }
 
 func NouvellesPages(dossier string) (*Pages, error) {
 	layout := filepath.Join(dossier, "layout.html")
 
-	accueil, err := template.ParseFiles(layout, filepath.Join(dossier, "accueil.html"))
+	accueil, err := template.ParseFiles(
+		layout,
+		filepath.Join(dossier, "accueil.html"),
+	)
+
 	if err != nil {
 		return nil, err
 	}
 
-	erreur, err := template.ParseFiles(layout, filepath.Join(dossier, "erreur.html"))
+	erreur, err := template.ParseFiles(
+		layout,
+		filepath.Join(dossier, "erreur.html"),
+	)
+
 	if err != nil {
 		return nil, err
 	}
 
-	chiens, err := template.ParseFiles(layout, filepath.Join(dossier, "chiens.html"))
+	chiens, err := template.ParseFiles(
+		layout,
+		filepath.Join(dossier, "chiens.html"),
+	)
+
 	if err != nil {
 		return nil, err
 	}
 
-	detail, err := template.ParseFiles(layout, filepath.Join(dossier, "detail_chien.html"))
+	detail, err := template.ParseFiles(
+		layout,
+		filepath.Join(dossier, "detail_chien.html"),
+	)
+
 	if err != nil {
 		return nil, err
 	}
 
-	favoris, err := template.ParseFiles(layout, filepath.Join(dossier, "favoris.html"))
+	favoris, err := template.ParseFiles(
+		layout,
+		filepath.Join(dossier, "favoris.html"),
+	)
+
+	if err != nil {
+		return nil, err
+	}
+
+	prevention, err := template.ParseFiles(
+		layout,
+		filepath.Join(dossier, "prevention.html"),
+	)
+
 	if err != nil {
 		return nil, err
 	}
 
 	return &Pages{
-		accueil:     accueil,
-		erreur:      erreur,
-		chiens:      chiens,
-		detailChien: detail,
-		favoris:     favoris,
-		api:         services.NouvelleDogAPI("https://dogapi.dog/api/v2"),
+		accueil:       accueil,
+		erreur:        erreur,
+		chiens:        chiens,
+		detailChien:   detail,
+		favoris:       favoris,
+		prevention:    prevention,
+		api:           services.NouvelleDogAPI("https://dogapi.dog/api/v2"),
+		preventionAPI: services.NouvellePreventionAPI(services.URLBioVet),
 	}, nil
 }
 

@@ -1,0 +1,210 @@
+{{define "contenu"}}
+
+<main class="page-prevention">
+
+    <section class="intro-prevention">
+        <h2>Les bons gestes</h2>
+
+        <p>
+            Apprenez à identifier les aliments, les plantes et les
+            produits du quotidien qui peuvent présenter un risque
+            pour votre chien.
+        </p>
+    </section>
+
+    <aside class="alerte-prevention">
+        <h3>Une intoxication suspectée ?</h3>
+
+        <p>
+            Contactez rapidement un vétérinaire ou un centre antipoison
+            animal. N'attendez pas l'apparition de symptômes et ne faites
+            pas vomir votre chien sans avis professionnel.
+        </p>
+
+        <a href="https://www.centre-antipoison-animal.com/">
+            Contacter un centre antipoison animal →
+        </a>
+    </aside>
+
+    <form class="form-prevention" method="get" action="/prevention">
+
+        <div class="champ-prevention recherche-prevention">
+            <label for="q">Que recherchez-vous ?</label>
+
+            <input
+                type="search"
+                id="q"
+                name="q"
+                value="{{.Criteres.Recherche}}"
+                placeholder="Chocolat, tomate, plante, médicament..."
+            >
+        </div>
+
+        <div class="champ-prevention">
+            <label for="categorie">Catégorie</label>
+
+            <select id="categorie" name="categorie">
+                <option value="">Toutes les catégories</option>
+
+                <option value="food" {{if eq .Criteres.Categorie "food"}}selected{{end}}>
+                    Alimentation
+                </option>
+
+                <option value="plant" {{if eq .Criteres.Categorie "plant"}}selected{{end}}>
+                    Plantes
+                </option>
+
+                <option value="medication" {{if eq .Criteres.Categorie "medication"}}selected{{end}}>
+                    Médicaments
+                </option>
+
+                <option value="household" {{if eq .Criteres.Categorie "household"}}selected{{end}}>
+                    Dangers domestiques
+                </option>
+            </select>
+        </div>
+
+        <div class="champ-prevention">
+            <label for="verdict">Niveau de risque</label>
+
+            <select id="verdict" name="verdict">
+                <option value="">Tous les risques</option>
+
+                <option value="danger" {{if eq .Criteres.Verdict "danger"}}selected{{end}}>
+                    À éviter / dangereux
+                </option>
+
+                <option value="caution" {{if eq .Criteres.Verdict "caution"}}selected{{end}}>
+                    Précautions nécessaires
+                </option>
+
+                <option value="safe" {{if eq .Criteres.Verdict "safe"}}selected{{end}}>
+                    Risque faible selon la source
+                </option>
+            </select>
+        </div>
+
+        <div class="champ-prevention">
+            <label for="par_page">Fiches par page</label>
+
+            <select id="par_page" name="par_page">
+                <option value="12" {{if eq .Criteres.ParPage 12}}selected{{end}}>12</option>
+                <option value="24" {{if eq .Criteres.ParPage 24}}selected{{end}}>24</option>
+                <option value="48" {{if eq .Criteres.ParPage 48}}selected{{end}}>48</option>
+            </select>
+        </div>
+
+        <div class="actions-prevention">
+            <a href="/prevention">Réinitialiser</a>
+            <button type="submit">Rechercher</button>
+        </div>
+
+    </form>
+
+    <p class="resultats-prevention">
+        {{.Pagination.Total}} fiche(s) trouvée(s)
+    </p>
+
+    {{if .Fiches}}
+
+    <section class="grille-prevention">
+
+        {{range .Fiches}}
+
+        <article class="carte-prevention risque-{{.Verdict}}">
+
+            <div class="entete-prevention">
+
+                <span class="categorie-prevention">
+                    {{.CategorieFrancaise}}
+                </span>
+
+                <span class="badge-prevention badge-{{.Verdict}}">
+                    {{if eq .Verdict "safe"}}
+                        Risque faible selon BioVet
+                    {{else}}
+                        {{.VerdictFrancais}}
+                    {{end}}
+                </span>
+
+            </div>
+
+            <h3>{{.Nom}}</h3>
+
+            <p>{{.Description}}</p>
+
+            <details class="sources-prevention">
+                <summary>Consulter les sources</summary>
+
+                <ul>
+                    {{range .Sources}}
+                    <li>
+                        <a href="{{.}}" target="_blank" rel="noopener noreferrer">
+                            {{.}}
+                        </a>
+                    </li>
+                    {{end}}
+                </ul>
+            </details>
+
+        </article>
+
+        {{end}}
+
+    </section>
+
+    {{else}}
+
+    <section class="prevention-vide">
+        <h3>Aucune fiche trouvée</h3>
+
+        <p>
+            Essayez un autre mot-clé ou modifiez vos filtres.
+            L'absence de résultat ne signifie pas qu'un produit est sans danger.
+        </p>
+
+        <a href="/prevention">Réinitialiser la recherche</a>
+    </section>
+
+    {{end}}
+
+    <nav class="pagination-prevention" aria-label="Pagination">
+
+        {{if .Pagination.Precedent}}
+        <a href="{{.Pagination.Precedent}}">← Précédent</a>
+        {{end}}
+
+        <span>Page {{.Pagination.Page}} sur {{.Pagination.Pages}}</span>
+
+        {{if .Pagination.Suivant}}
+        <a href="{{.Pagination.Suivant}}">Suivant →</a>
+        {{end}}
+
+    </nav>
+
+    <section class="note-prevention">
+
+        <p>
+            Les classifications sont issues de BioVet.
+            Un risque faible ne signifie pas qu'un produit est comestible
+            ou adapté à tous les chiens.
+            Ces informations ne remplacent pas un avis vétérinaire.
+        </p>
+
+        <p>
+            Source :
+            <a href="https://github.com/Bio-Vet/pet-food-safety">
+                BioVet
+            </a>
+            —
+            <a href="https://creativecommons.org/licenses/by/4.0/">
+                CC BY 4.0
+            </a>.
+            Adaptation française assistée par IA.
+        </p>
+
+    </section>
+
+</main>
+
+{{end}}
