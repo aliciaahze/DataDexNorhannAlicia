@@ -1,0 +1,186 @@
+.page-a-propos {
+    max-width: 1200px;
+    text-align: left;
+}
+
+.apropos-introduction {
+    max-width: 760px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.apropos-introduction p {
+    line-height: 1.8;
+}
+
+.apropos-section {
+    margin-top: 45px;
+}
+
+.apropos-section h3 {
+    font: normal 30px Georgia, serif;
+    color: var(--vert);
+    margin-bottom: 22px;
+}
+
+.apropos-grille {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.apropos-grille-sources {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.apropos-carte {
+    display: flex;
+    flex-direction: column;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-top: 3px solid var(--or);
+    padding: 28px;
+    box-shadow: var(--ombre);
+}
+
+.apropos-carte h4 {
+    font: normal 24px Georgia, serif;
+    color: var(--vert);
+    margin-bottom: 16px;
+}
+
+.apropos-carte p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.apropos-carte p:last-child {
+    margin-bottom: 0;
+}
+
+.apropos-carte > a {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: auto;
+    padding-top: 10px;
+    color: var(--vert);
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.apropos-carte > a:hover {
+    text-decoration: underline;
+}
+
+.apropos-carte .apropos-licence {
+    font-size: 12px;
+}
+
+.apropos-licence a {
+    color: var(--gris);
+}
+
+.apropos-note {
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.liste-faq {
+    display: grid;
+    gap: 12px;
+}
+
+.faq-question {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+}
+
+.faq-question summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 22px 26px;
+    color: var(--vert);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-question summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-question summary::after {
+    content: "+";
+    color: var(--vert);
+    font-size: 22px;
+    font-weight: normal;
+    flex-shrink: 0;
+}
+
+.faq-question[open] {
+    border-left: 3px solid var(--or);
+}
+
+.faq-question[open] summary::after {
+    content: "−";
+}
+
+.faq-question summary:hover {
+    background: var(--creme);
+}
+
+.faq-question summary:focus-visible {
+    outline: 3px solid var(--or);
+    outline-offset: -3px;
+}
+
+.faq-question p {
+    margin: 0;
+    padding: 0 26px 20px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.apropos-equipe {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    text-align: center;
+}
+
+.apropos-projet {
+    margin-top: 45px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.apropos-projet a {
+    display: block;
+    margin-top: 8px;
+    color: var(--vert);
+}
+
+@media (max-width: 650px) {
+    .apropos-grille,
+    .apropos-equipe {
+        grid-template-columns: 1fr;
+    }
+
+    .apropos-carte {
+        padding: 22px;
+    }
+
+    .faq-question summary {
+        padding: 18px;
+    }
+
+    .faq-question p {
+        padding: 0 18px 18px;
+    }
+}
