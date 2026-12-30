@@ -22,6 +22,10 @@
     {{if .StylePrevention}}
     <link rel="stylesheet" href="/static/css/prevention.css">
     {{end}}
+
+    {{if .StyleTracker}}
+    <link rel="stylesheet" href="/static/css/tracker.css">
+    {{end}}
 </head>
 
 <body>
@@ -41,6 +45,10 @@
 
             <a href="/prevention"{{if eq .Page "prevention"}} aria-current="page"{{end}}>
                 Les bons gestes
+            </a>
+
+            <a href="/mon-chien"{{if eq .Page "tracker"}} aria-current="page"{{end}}>
+                Mon chien
             </a>
 
             <a href="/favoris"{{if eq .Page "favoris"}} aria-current="page"{{end}}>

@@ -1,0 +1,342 @@
+{{define "contenu"}}
+<main class="page-tracker">
+
+    {{if .Profil}}
+
+    <a class="tracker-retour" href="/mon-chien">← Mes chiens</a>
+
+    <section class="profil-chien">
+
+        <p class="profil-race">{{.Profil.Race}}</p>
+
+        <h2>{{.Profil.Nom}}</h2>
+
+        {{with .Profil.DateNaissance}}
+        <p>Date de naissance : {{.}}</p>
+        {{end}}
+
+    </section>
+<section class="section-rappels">
+
+    <h3>Prochaines échéances</h3>
+
+    <p>Vos rappels et rendez-vous des 30 prochains jours.</p>
+
+    {{with .Profil.Rappels}}
+
+    <div class="liste-rappels">
+
+        {{range .}}
+
+        <a class="carte-rappel"
+           href="/mon-chien/carnet?id={{$.Profil.ID}}&amp;categorie={{.Categorie}}">
+
+            <div class="rappel-informations">
+
+                <p class="rappel-categorie">
+                    {{if eq .Categorie "vaccinations"}}
+                        Rappel de vaccination
+                    {{else}}
+                        Rendez-vous vétérinaire
+                    {{end}}
+                </p>
+
+                <h4>{{.Titre}}</h4>
+
+                <p>{{.Date}}</p>
+
+            </div>
+
+            <span class="rappel-delai {{if .Imminent}}rappel-imminent{{end}}">
+                {{.Delai}}
+            </span>
+
+        </a>
+
+        {{end}}
+
+    </div>
+
+    {{else}}
+
+    <div class="tracker-vide">
+        <h4>Aucune échéance à venir</h4>
+        <p>Aucun rappel ou rendez-vous prévu dans les 30 prochains jours.</p>
+    </div>
+
+    {{end}}
+
+</section>
+    <section class="resume-suivi">
+
+        <h3>Carnet de suivi</h3>
+
+        <div class="grille-suivi">
+
+            <article class="carte-suivi">
+
+                <h4>Poids</h4>
+
+                <strong>{{len .Profil.Poids}}</strong>
+
+                <p>Mesures enregistrées</p>
+
+                <a class="tracker-bouton lien-suivi"
+                   href="/mon-chien/poids?id={{.Profil.ID}}">
+                    Suivre son poids →
+                </a>
+
+            </article>
+
+            <article class="carte-suivi">
+
+                <h4>Vaccinations</h4>
+
+                <strong>{{len .Profil.Vaccinations}}</strong>
+
+                <p>Vaccins enregistrés</p>
+
+                <a class="tracker-bouton lien-suivi"
+                   href="/mon-chien/carnet?id={{.Profil.ID}}&amp;categorie=vaccinations">
+                    Suivre les vaccinations →
+                </a>
+
+            </article>
+
+            <article class="carte-suivi">
+
+                <h4>Traitements</h4>
+
+                <strong>{{len .Profil.Traitements}}</strong>
+
+                <p>Traitements enregistrés</p>
+
+                <a class="tracker-bouton lien-suivi"
+                   href="/mon-chien/carnet?id={{.Profil.ID}}&amp;categorie=traitements">
+                    Suivre les traitements →
+                </a>
+
+            </article>
+
+            <article class="carte-suivi">
+
+                <h4>Rendez-vous</h4>
+
+                <strong>{{len .Profil.RendezVous}}</strong>
+
+                <p>Rendez-vous enregistrés</p>
+
+                <a class="tracker-bouton lien-suivi"
+                   href="/mon-chien/carnet?id={{.Profil.ID}}&amp;categorie=rendez-vous">
+                    Gérer les rendez-vous →
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="gestion-profil">
+
+        <details class="suppression-profil">
+
+            <summary>Supprimer le profil</summary>
+
+            <form method="post" action="/mon-chien/supprimer">
+
+                <input type="hidden"
+                       name="id"
+                       value="{{.Profil.ID}}">
+
+                <input type="hidden"
+                       name="jeton"
+                       value="{{.Jeton}}">
+
+                <p>
+                    Cette action supprimera définitivement le profil de
+                    {{.Profil.Nom}} et toutes ses données de suivi.
+                </p>
+
+                <label class="confirmation-suppression">
+
+                    <input type="checkbox"
+                           name="confirmation"
+                           value="oui"
+                           required>
+
+                    Je confirme la suppression définitive.
+
+                </label>
+
+                <button type="submit" class="bouton-suppression">
+                    Supprimer {{.Profil.Nom}}
+                </button>
+
+            </form>
+
+        </details>
+
+    </section>
+
+    {{else}}
+
+    <section class="intro-tracker">
+
+        <h2>Mon chien</h2>
+
+        <p>
+            Retrouvez les profils de vos compagnons et rassemblez
+            leurs informations de santé au même endroit.
+        </p>
+
+    </section>
+
+    <section class="mes-chiens">
+
+        <h3>Mes compagnons</h3>
+
+        {{if .Chiens}}
+
+        <div class="grille-chiens-personnels">
+
+            {{range .Chiens}}
+
+            <article class="carte-chien-personnel">
+
+                <h3>{{.Nom}}</h3>
+
+                {{with .Race}}
+                <p>{{.}}</p>
+                {{end}}
+
+                {{with .DateNaissance}}
+                <p>Date de naissance : {{.}}</p>
+                {{end}}
+
+                <a class="tracker-bouton"
+                   href="/mon-chien/profil?id={{.ID}}">
+                    Consulter le profil →
+                </a>
+
+            </article>
+
+            {{end}}
+
+        </div>
+
+        {{else}}
+
+        <div class="tracker-vide">
+
+            <h4>Aucun compagnon enregistré</h4>
+
+            <p>
+                Ajoutez votre premier chien pour créer son carnet de suivi.
+            </p>
+
+        </div>
+
+        {{end}}
+
+    </section>
+
+    <section class="ajout-chien">
+
+        <h3>Ajouter un compagnon</h3>
+
+        {{with .Erreur}}
+        <p class="tracker-erreur" role="alert">{{.}}</p>
+        {{end}}
+
+        <form method="post" action="/mon-chien" class="form-tracker">
+
+            <input type="hidden"
+                   name="jeton"
+                   value="{{.Jeton}}">
+
+            <div class="champ-tracker">
+
+                <label for="nom">Nom du chien</label>
+
+                <input type="text"
+                       id="nom"
+                       name="nom"
+                       maxlength="80"
+                       value="{{.NomSaisi}}"
+                       required>
+
+            </div>
+
+            <div class="champ-tracker">
+
+                <label for="race">Race (facultatif)</label>
+
+                <input type="text"
+                       id="race"
+                       name="race"
+                       list="races-disponibles"
+                       maxlength="100"
+                       placeholder="Rechercher une race..."
+                       value="{{.RaceSaisie}}"
+                       autocomplete="off">
+
+                <datalist id="races-disponibles">
+
+                    <option value="Autre">
+                    <option value="Croisé">
+
+                    {{range .Races}}
+                    <option value="{{.}}">
+                    {{end}}
+
+                </datalist>
+
+                {{if .SuggestionsIndisponibles}}
+
+                <p class="aide-champ">
+                    Le catalogue est momentanément indisponible.
+                    Vous pouvez saisir la race manuellement.
+                </p>
+
+                {{else}}
+
+                <p class="aide-champ">
+                    Sélectionnez une suggestion ou saisissez librement
+                    une race si celle de votre chien ne figure pas dans la liste.
+                </p>
+
+                {{end}}
+
+            </div>
+
+            <div class="champ-tracker">
+
+                <label for="date_naissance">
+                    Date de naissance (facultatif)
+                </label>
+
+                <input type="date"
+                       id="date_naissance"
+                       name="date_naissance"
+                       value="{{.NaissanceSaisie}}">
+
+            </div>
+
+            <button type="submit" class="tracker-bouton">
+                Ajouter mon chien
+            </button>
+
+        </form>
+
+    </section>
+
+    {{end}}
+
+    <p class="note-tracker">
+        Les informations sont enregistrées localement sur cet ordinateur.
+        Ce carnet ne remplace pas un suivi vétérinaire.
+    </p>
+
+</main>
+{{end}}

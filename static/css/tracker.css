@@ -1,0 +1,401 @@
+@import url("poids.css");
+
+.page-tracker {
+    text-align: left;
+}
+
+.intro-tracker {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.intro-tracker p {
+    margin-top: 16px;
+}
+
+.mes-chiens,
+.ajout-chien,
+.resume-suivi {
+    margin-top: 36px;
+}
+
+.page-tracker h3 {
+    font: normal 28px Georgia, serif;
+    color: var(--vert);
+    margin-bottom: 20px;
+}
+
+.grille-chiens-personnels,
+.grille-suivi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.carte-chien-personnel,
+.carte-suivi {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-top: 3px solid var(--or);
+    padding: 25px;
+    box-shadow: var(--ombre);
+}
+
+.carte-chien-personnel h3 {
+    margin-bottom: 12px;
+}
+
+.carte-chien-personnel p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.tracker-bouton {
+    display: inline-block;
+    background: var(--vert);
+    color: var(--creme);
+    border: 1px solid var(--or);
+    padding: 13px 22px;
+    text-decoration: none;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.carte-chien-personnel .tracker-bouton {
+    margin-top: 18px;
+}
+
+.tracker-bouton:hover {
+    background: var(--vert-doux);
+}
+
+.tracker-vide {
+    text-align: center;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    padding: 35px;
+}
+
+.tracker-vide h4 {
+    color: var(--vert);
+    margin-bottom: 14px;
+}
+
+.ajout-chien {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    padding: 30px;
+    box-shadow: var(--ombre);
+}
+
+.form-tracker {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.champ-tracker {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.champ-tracker label {
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--vert);
+}
+
+.champ-tracker input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--bordure);
+    background: var(--creme);
+    font: inherit;
+    color: var(--texte);
+}
+
+.form-tracker button {
+    align-self: end;
+    justify-self: start;
+}
+
+.tracker-erreur {
+    color: #963c31;
+    padding: 15px;
+    background: #f9eae5;
+    margin-bottom: 20px;
+}
+
+.tracker-retour {
+    display: inline-block;
+    color: var(--vert);
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+.profil-chien {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-top: 3px solid var(--or);
+    padding: 38px;
+    box-shadow: var(--ombre);
+}
+
+.profil-race {
+    color: #806334;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.carte-suivi h4 {
+    color: var(--vert);
+    font: normal 22px Georgia, serif;
+    margin-bottom: 18px;
+}
+
+.carte-suivi strong {
+    display: block;
+    font-size: 32px;
+    color: var(--vert);
+    margin-bottom: 8px;
+}
+
+.carte-suivi p {
+    font-size: 13px;
+    color: var(--gris);
+}
+
+.note-tracker {
+    margin-top: 32px;
+    font-size: 13px;
+    color: var(--gris);
+}
+
+@media (max-width: 650px) {
+    .form-tracker {
+        grid-template-columns: 1fr;
+    }
+
+    .ajout-chien,
+    .profil-chien {
+        padding: 20px;
+    }
+}
+.aide-champ {
+    font-size: 12px;
+    color: var(--gris);
+    line-height: 1.5;
+}
+
+.gestion-profil {
+    margin-top: 40px;
+}
+
+.suppression-profil {
+    padding: 20px;
+    border: 1px solid var(--bordure);
+    background: var(--blanc);
+}
+
+.suppression-profil summary {
+    color: #963c31;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.suppression-profil form {
+    margin-top: 20px;
+}
+
+.suppression-profil p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.confirmation-suppression {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+.confirmation-suppression input {
+    accent-color: #963c31;
+}
+
+.bouton-suppression {
+    background: #963c31;
+    border: 1px solid #963c31;
+    color: white;
+    padding: 12px 20px;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.bouton-suppression:hover {
+    background: #743028;
+}
+.lien-suivi {
+    margin-top: 20px;
+}
+
+.section-poids {
+    margin-top: 36px;
+}
+
+.tableau-poids {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    overflow-x: auto;
+}
+
+.tableau-poids table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableau-poids th,
+.tableau-poids td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--bordure);
+    font-size: 14px;
+}
+
+.tableau-poids th {
+    background: var(--vert);
+    color: var(--creme);
+}
+
+.tableau-poids .bouton-suppression {
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+.grille-carnet {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.carte-carnet {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-top: 3px solid var(--or);
+    padding: 24px;
+    box-shadow: var(--ombre);
+}
+
+.carte-carnet h4 {
+    color: var(--vert);
+    font: normal 22px Georgia, serif;
+    margin-bottom: 16px;
+}
+
+.carte-carnet p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.carte-carnet form {
+    margin-top: 18px;
+}
+
+.notes-carnet {
+    padding: 14px;
+    background: var(--creme);
+    white-space: pre-wrap;
+    line-height: 1.6;
+}
+
+.champ-notes {
+    grid-column: 1 / -1;
+}
+
+.champ-tracker textarea {
+    width: 100%;
+    font: inherit;
+    padding: 13px;
+    border: 1px solid var(--bordure);
+    background: var(--creme);
+    color: var(--texte);
+    resize: vertical;
+}
+.section-rappels {
+    margin-top: 36px;
+}
+
+.liste-rappels {
+    display: grid;
+    gap: 14px;
+}
+
+.carte-rappel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-left: 4px solid var(--or);
+    padding: 22px 26px;
+    box-shadow: var(--ombre);
+    text-decoration: none;
+    color: var(--texte);
+    transition: background 0.2s;
+}
+
+.carte-rappel:hover {
+    background: #f0eee5;
+}
+
+.rappel-informations h4 {
+    font: normal 22px Georgia, serif;
+    color: var(--vert);
+    margin-bottom: 8px;
+}
+
+.rappel-informations p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.rappel-informations .rappel-categorie {
+    color: #806334;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.rappel-delai {
+    display: inline-block;
+    background: #e5eee7;
+    color: var(--vert);
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.rappel-imminent {
+    background: #f4e5cb;
+    color: #805a25;
+}
+
+@media (max-width: 650px) {
+    .carte-rappel {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+}

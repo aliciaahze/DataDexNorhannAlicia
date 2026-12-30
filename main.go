@@ -24,11 +24,24 @@ func main() {
 	mux.HandleFunc("/favoris", pages.FavorisPage)
 	mux.HandleFunc("/prevention", pages.Prevention)
 
+	mux.HandleFunc("/mon-chien", pages.MonChien)
+	mux.HandleFunc("/mon-chien/profil", pages.ProfilChien)
+	mux.HandleFunc("/mon-chien/supprimer", pages.SupprimerProfilChien)
+	mux.HandleFunc("/mon-chien/poids", pages.PoidsChien)
+	mux.HandleFunc("/mon-chien/carnet", pages.CarnetChien)
+
 	mux.Handle("/static/", http.StripPrefix("/static/", http.FileServer(http.Dir("static"))))
 
 	serveur := &http.Server{
-		Addr:              ":8080",
-		Handler:           mux,
+		Addr: "127.0.0.1:8080",
+		Handler: http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+			if r.Host != "localhost:8080" && r.Host != "127.0.0.1:8080" {
+				http.Error(w, "Adresse non autorisée.", http.StatusForbidden)
+				return
+			}
+
+			mux.ServeHTTP(w, r)
+		}),
 		ReadHeaderTimeout: 5 * time.Second,
 		ReadTimeout:       10 * time.Second,
 		WriteTimeout:      20 * time.Second,
