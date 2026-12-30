@@ -16,7 +16,57 @@
         {{end}}
 
     </section>
+<section class="section-rappels">
 
+    <h3>Prochaines échéances</h3>
+
+    <p>Vos rappels et rendez-vous des 30 prochains jours.</p>
+
+    {{with .Profil.Rappels}}
+
+    <div class="liste-rappels">
+
+        {{range .}}
+
+        <a class="carte-rappel"
+           href="/mon-chien/carnet?id={{$.Profil.ID}}&amp;categorie={{.Categorie}}">
+
+            <div class="rappel-informations">
+
+                <p class="rappel-categorie">
+                    {{if eq .Categorie "vaccinations"}}
+                        Rappel de vaccination
+                    {{else}}
+                        Rendez-vous vétérinaire
+                    {{end}}
+                </p>
+
+                <h4>{{.Titre}}</h4>
+
+                <p>{{.Date}}</p>
+
+            </div>
+
+            <span class="rappel-delai {{if .Imminent}}rappel-imminent{{end}}">
+                {{.Delai}}
+            </span>
+
+        </a>
+
+        {{end}}
+
+    </div>
+
+    {{else}}
+
+    <div class="tracker-vide">
+        <h4>Aucune échéance à venir</h4>
+        <p>Aucun rappel ou rendez-vous prévu dans les 30 prochains jours.</p>
+    </div>
+
+    {{end}}
+
+</section>
     <section class="resume-suivi">
 
         <h3>Carnet de suivi</h3>
@@ -46,6 +96,11 @@
 
                 <p>Vaccins enregistrés</p>
 
+                <a class="tracker-bouton lien-suivi"
+                   href="/mon-chien/carnet?id={{.Profil.ID}}&amp;categorie=vaccinations">
+                    Suivre les vaccinations →
+                </a>
+
             </article>
 
             <article class="carte-suivi">
@@ -56,6 +111,11 @@
 
                 <p>Traitements enregistrés</p>
 
+                <a class="tracker-bouton lien-suivi"
+                   href="/mon-chien/carnet?id={{.Profil.ID}}&amp;categorie=traitements">
+                    Suivre les traitements →
+                </a>
+
             </article>
 
             <article class="carte-suivi">
@@ -65,6 +125,11 @@
                 <strong>{{len .Profil.RendezVous}}</strong>
 
                 <p>Rendez-vous enregistrés</p>
+
+                <a class="tracker-bouton lien-suivi"
+                   href="/mon-chien/carnet?id={{.Profil.ID}}&amp;categorie=rendez-vous">
+                    Gérer les rendez-vous →
+                </a>
 
             </article>
 

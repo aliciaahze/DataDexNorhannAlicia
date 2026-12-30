@@ -1,17 +1,13 @@
 {{define "contenu"}}
 <main class="page-tracker">
 
-    <a class="tracker-retour"
-       href="/mon-chien/profil?id={{.Chien.ID}}">
+    <a class="tracker-retour" href="/mon-chien/profil?id={{.Chien.ID}}">
         ← Retour au profil de {{.Chien.Nom}}
     </a>
 
     <section class="intro-tracker">
-
         <h2>Suivi du poids</h2>
-
         <p>Consultez l'historique des pesées de {{.Chien.Nom}}.</p>
-
     </section>
 
     <div class="grille-suivi">
@@ -20,14 +16,10 @@
             <h4>Dernier poids enregistré</h4>
 
             {{with .Derniere}}
-
-            <strong>{{printf "%.2f" .Poids}} kg</strong>
-            <p>Mesure du {{.Date}}</p>
-
+                <strong>{{printf "%.2f" .Poids}} kg</strong>
+                <p>Mesure du {{.Date}}</p>
             {{else}}
-
-            <p>Aucune mesure enregistrée.</p>
-
+                <p>Aucune mesure enregistrée.</p>
             {{end}}
         </article>
 
@@ -45,30 +37,32 @@
 
         <h3>Évolution du poids</h3>
 
-        <div class="graphique-poids">
+        <div class="poids-diagramme">
 
-            <p class="graphique-legende">
+            <p class="poids-legende">
                 Poids en kg — échelle de 0 à {{printf "%.2f" .MaximumGraphique}} kg
             </p>
 
-            <div class="graphique-evolution">
+            <div class="poids-colonnes">
 
                 {{range .Graphique}}
 
-                <div class="colonne-poids">
+                <div class="poids-colonne">
 
-                    <div class="zone-barre">
+                    <div class="poids-zone">
 
-                        <div class="barre-poids"
-                             style="height: {{printf "%.2f" .Hauteur}}%;">
+                        <div class="poids-barre"
+                             style='height: {{printf "%.2f" .Hauteur}}%;'>
 
-                            <span>{{printf "%.2f" .Poids}}</span>
+                            <span class="poids-valeur">
+                                {{printf "%.2f" .Poids}} kg
+                            </span>
 
                         </div>
 
                     </div>
 
-                    <p class="date-graphique">{{.Date}}</p>
+                    <time class="poids-date">{{.Date}}</time>
 
                 </div>
 
@@ -76,8 +70,8 @@
 
             </div>
 
-            <p class="graphique-legende">
-                Dernières mesures successives, classées par date.
+            <p class="poids-legende">
+                Dernières pesées enregistrées, classées par date.
             </p>
 
         </div>
@@ -91,7 +85,7 @@
         <h3>Ajouter une pesée</h3>
 
         {{with .Erreur}}
-        <p class="tracker-erreur" role="alert">{{.}}</p>
+            <p class="tracker-erreur" role="alert">{{.}}</p>
         {{end}}
 
         <form method="post" action="/mon-chien/poids" class="form-tracker">
@@ -168,11 +162,8 @@
                             <form method="post" action="/mon-chien/poids">
 
                                 <input type="hidden" name="id" value="{{$.Chien.ID}}">
-
                                 <input type="hidden" name="jeton" value="{{$.Jeton}}">
-
                                 <input type="hidden" name="id_mesure" value="{{.ID}}">
-
                                 <input type="hidden" name="action" value="supprimer">
 
                                 <button type="submit" class="bouton-suppression">

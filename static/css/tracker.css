@@ -1,3 +1,5 @@
+@import url("poids.css");
+
 .page-tracker {
     text-align: left;
 }
@@ -247,67 +249,6 @@
     margin-top: 36px;
 }
 
-.graphique-poids {
-    background: var(--blanc);
-    border: 1px solid var(--bordure);
-    padding: 28px;
-    box-shadow: var(--ombre);
-}
-
-.graphique-evolution {
-    display: flex;
-    align-items: flex-start;
-    gap: 20px;
-    overflow-x: auto;
-    padding-top: 30px;
-    padding-bottom: 15px;
-}
-
-.colonne-poids {
-    flex: 1 0 90px;
-    min-width: 90px;
-    text-align: center;
-}
-
-.zone-barre {
-    height: 190px;
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-    border-bottom: 1px solid var(--bordure);
-}
-
-.barre-poids {
-    width: 44px;
-    max-width: 80%;
-    position: relative;
-    background: var(--vert);
-    border-top: 3px solid var(--or);
-    border-radius: 3px 3px 0 0;
-}
-
-.barre-poids span {
-    position: absolute;
-    top: -25px;
-    left: 50%;
-    transform: translateX(-50%);
-    color: var(--vert);
-    font-size: 13px;
-    font-weight: bold;
-    white-space: nowrap;
-}
-
-.date-graphique {
-    font-size: 11px;
-    color: var(--gris);
-    margin-top: 10px;
-}
-
-.graphique-legende {
-    color: var(--gris);
-    font-size: 12px;
-}
-
 .tableau-poids {
     background: var(--blanc);
     border: 1px solid var(--bordure);
@@ -335,4 +276,126 @@
 .tableau-poids .bouton-suppression {
     padding: 8px 12px;
     font-size: 12px;
+}
+
+.grille-carnet {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.carte-carnet {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-top: 3px solid var(--or);
+    padding: 24px;
+    box-shadow: var(--ombre);
+}
+
+.carte-carnet h4 {
+    color: var(--vert);
+    font: normal 22px Georgia, serif;
+    margin-bottom: 16px;
+}
+
+.carte-carnet p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.carte-carnet form {
+    margin-top: 18px;
+}
+
+.notes-carnet {
+    padding: 14px;
+    background: var(--creme);
+    white-space: pre-wrap;
+    line-height: 1.6;
+}
+
+.champ-notes {
+    grid-column: 1 / -1;
+}
+
+.champ-tracker textarea {
+    width: 100%;
+    font: inherit;
+    padding: 13px;
+    border: 1px solid var(--bordure);
+    background: var(--creme);
+    color: var(--texte);
+    resize: vertical;
+}
+.section-rappels {
+    margin-top: 36px;
+}
+
+.liste-rappels {
+    display: grid;
+    gap: 14px;
+}
+
+.carte-rappel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-left: 4px solid var(--or);
+    padding: 22px 26px;
+    box-shadow: var(--ombre);
+    text-decoration: none;
+    color: var(--texte);
+    transition: background 0.2s;
+}
+
+.carte-rappel:hover {
+    background: #f0eee5;
+}
+
+.rappel-informations h4 {
+    font: normal 22px Georgia, serif;
+    color: var(--vert);
+    margin-bottom: 8px;
+}
+
+.rappel-informations p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.rappel-informations .rappel-categorie {
+    color: #806334;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.rappel-delai {
+    display: inline-block;
+    background: #e5eee7;
+    color: var(--vert);
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.rappel-imminent {
+    background: #f4e5cb;
+    color: #805a25;
+}
+
+@media (max-width: 650px) {
+    .carte-rappel {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
 }

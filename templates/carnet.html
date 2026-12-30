@@ -1,0 +1,214 @@
+{{define "contenu"}}
+<main class="page-tracker">
+
+    <a class="tracker-retour"
+       href="/mon-chien/profil?id={{.Chien.ID}}">
+        ← Retour au profil de {{.Chien.Nom}}
+    </a>
+
+    <section class="intro-tracker">
+
+        <h2>{{.TitreRubrique}}</h2>
+
+        <p>Carnet de suivi de {{.Chien.Nom}}</p>
+
+    </section>
+
+    <section class="section-poids">
+
+        <h3>Informations enregistrées</h3>
+
+        {{if .Entrees}}
+
+        <div class="grille-carnet">
+
+            {{range .Entrees}}
+
+            <article class="carte-carnet">
+
+                <h4>{{.Titre}}</h4>
+
+                {{range .Informations}}
+                <p>{{.}}</p>
+                {{end}}
+
+                {{with .Notes}}
+                <p class="notes-carnet">{{.}}</p>
+                {{end}}
+
+                <form method="post" action="/mon-chien/carnet">
+
+                    <input type="hidden" name="id" value="{{$.Chien.ID}}">
+
+                    <input type="hidden" name="jeton" value="{{$.Jeton}}">
+
+                    <input type="hidden" name="categorie" value="{{$.Categorie}}">
+
+                    <input type="hidden" name="id_entree" value="{{.ID}}">
+
+                    <input type="hidden" name="action" value="supprimer">
+
+                    <button type="submit" class="bouton-suppression">
+                        Supprimer
+                    </button>
+
+                </form>
+
+            </article>
+
+            {{end}}
+
+        </div>
+
+        {{else}}
+
+        <div class="tracker-vide">
+            <p>Aucune information enregistrée pour le moment.</p>
+        </div>
+
+        {{end}}
+
+    </section>
+
+    <section class="ajout-chien">
+
+        {{if eq .Categorie "vaccinations"}}
+        <h3>Ajouter une vaccination</h3>
+
+        {{else if eq .Categorie "traitements"}}
+        <h3>Ajouter un traitement</h3>
+
+        {{else}}
+        <h3>Ajouter un rendez-vous</h3>
+        {{end}}
+
+        {{with .Erreur}}
+        <p class="tracker-erreur" role="alert">{{.}}</p>
+        {{end}}
+
+        <form method="post" action="/mon-chien/carnet" class="form-tracker">
+
+            <input type="hidden" name="id" value="{{.Chien.ID}}">
+
+            <input type="hidden" name="jeton" value="{{.Jeton}}">
+
+            <input type="hidden" name="categorie" value="{{.Categorie}}">
+
+            <input type="hidden" name="action" value="ajouter">
+
+            <div class="champ-tracker">
+
+                {{if eq .Categorie "vaccinations"}}
+                <label for="nom">Nom du vaccin</label>
+
+                {{else if eq .Categorie "traitements"}}
+                <label for="nom">Nom du traitement</label>
+
+                {{else}}
+                <label for="nom">Motif du rendez-vous</label>
+                {{end}}
+
+                <input type="text"
+                       id="nom"
+                       name="nom"
+                       maxlength="120"
+                       required>
+
+            </div>
+
+            <div class="champ-tracker">
+
+                {{if eq .Categorie "vaccinations"}}
+
+                <label for="date">Date de vaccination</label>
+
+                <input type="date"
+                       id="date"
+                       name="date"
+                       value="{{.Aujourdhui}}"
+                       max="{{.Aujourdhui}}"
+                       required>
+
+                {{else}}
+
+                {{if eq .Categorie "traitements"}}
+                <label for="date">Date de début</label>
+
+                {{else}}
+                <label for="date">Date du rendez-vous</label>
+                {{end}}
+
+                <input type="date"
+                       id="date"
+                       name="date"
+                       value="{{.Aujourdhui}}"
+                       required>
+
+                {{end}}
+
+            </div>
+
+            {{if eq .Categorie "rendez-vous"}}
+
+            <div class="champ-tracker">
+
+                <label for="heure">Heure (facultatif)</label>
+
+                <input type="time" id="heure" name="heure">
+
+            </div>
+
+            <div class="champ-tracker">
+
+                <label for="veterinaire">Vétérinaire (facultatif)</label>
+
+                <input type="text"
+                       id="veterinaire"
+                       name="veterinaire"
+                       maxlength="120">
+
+            </div>
+
+            {{else}}
+
+            <div class="champ-tracker">
+
+                {{if eq .Categorie "vaccinations"}}
+                <label for="date_fin">Date de rappel (facultatif)</label>
+
+                {{else}}
+                <label for="date_fin">Date de fin (facultatif)</label>
+                {{end}}
+
+                <input type="date" id="date_fin" name="date_fin">
+
+            </div>
+
+            {{end}}
+
+            <div class="champ-tracker champ-notes">
+
+                <label for="notes">Notes (facultatif)</label>
+
+                <textarea id="notes"
+                          name="notes"
+                          maxlength="1000"
+                          rows="4"></textarea>
+
+            </div>
+
+            <button type="submit" class="tracker-bouton">
+                Enregistrer
+            </button>
+
+        </form>
+
+    </section>
+
+    <p class="note-tracker">
+        Les informations saisies sont enregistrées localement.
+        Respectez les recommandations de votre vétérinaire.
+    </p>
+
+</main>
+{{end}}

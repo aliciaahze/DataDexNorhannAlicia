@@ -29,12 +29,13 @@ type Pages struct {
 	favoris       *template.Template
 	prevention    *template.Template
 	trackerPage   *template.Template
+	poidsPage     *template.Template
+	carnetPage    *template.Template
 	api           SourceChiens
 	preventionAPI SourcePrevention
 	santeAPI      SourceSante
 	tracker       *services.Tracker
 	jetonTracker  string
-	poidsPage     *template.Template
 }
 
 func NouvellesPages(dossier string) (*Pages, error) {
@@ -103,15 +104,25 @@ func NouvellesPages(dossier string) (*Pages, error) {
 		return nil, err
 	}
 
-	jetonTracker, err := nouveauJetonTracker()
-
-	if err != nil {
-		return nil, err
-	}
 	poidsPage, err := template.ParseFiles(
 		layout,
 		filepath.Join(dossier, "poids.html"),
 	)
+
+	if err != nil {
+		return nil, err
+	}
+
+	carnetPage, err := template.ParseFiles(
+		layout,
+		filepath.Join(dossier, "carnet.html"),
+	)
+
+	if err != nil {
+		return nil, err
+	}
+
+	jetonTracker, err := nouveauJetonTracker()
 
 	if err != nil {
 		return nil, err
@@ -125,12 +136,13 @@ func NouvellesPages(dossier string) (*Pages, error) {
 		favoris:       favoris,
 		prevention:    prevention,
 		trackerPage:   trackerPage,
+		poidsPage:     poidsPage,
+		carnetPage:    carnetPage,
 		api:           services.NouvelleDogAPI("https://dogapi.dog/api/v2"),
 		preventionAPI: services.NouvellePreventionAPI(services.URLBioVet),
 		santeAPI:      services.NouvelleSanteAPI(services.URLSante),
 		tracker:       services.NouveauTracker("data/tracker.json"),
 		jetonTracker:  jetonTracker,
-		poidsPage:     poidsPage,
 	}, nil
 }
 
