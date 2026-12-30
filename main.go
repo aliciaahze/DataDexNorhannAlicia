@@ -23,6 +23,7 @@ func main() {
 	mux.HandleFunc("/favori", pages.GererFavori)
 	mux.HandleFunc("/favoris", pages.FavorisPage)
 	mux.HandleFunc("/prevention", pages.Prevention)
+	mux.HandleFunc("/quiz", pages.Quiz)
 
 	mux.HandleFunc("/mon-chien", pages.MonChien)
 	mux.HandleFunc("/mon-chien/profil", pages.ProfilChien)
@@ -30,7 +31,10 @@ func main() {
 	mux.HandleFunc("/mon-chien/poids", pages.PoidsChien)
 	mux.HandleFunc("/mon-chien/carnet", pages.CarnetChien)
 
-	mux.Handle("/static/", http.StripPrefix("/static/", http.FileServer(http.Dir("static"))))
+	mux.Handle(
+		"/static/",
+		http.StripPrefix("/static/", http.FileServer(http.Dir("static"))),
+	)
 
 	serveur := &http.Server{
 		Addr: "127.0.0.1:8080",
