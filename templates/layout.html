@@ -31,6 +31,10 @@
     <link rel="stylesheet" href="/static/css/quiz.css">
     {{end}}
 
+    {{if .StyleAPropos}}
+    <link rel="stylesheet" href="/static/css/a_propos.css">
+    {{end}}
+
 </head>
 
 <body>
@@ -72,7 +76,17 @@
     {{template "contenu" .}}
 
     <footer>
+
+        <div class="footer-liens">
+
+            <a href="/a-propos"{{if eq .Page "a-propos"}} aria-current="page"{{end}}>
+                À propos et FAQ
+            </a>
+
+        </div>
+
         <p>PETCARE © 2026 — L'amour des animaux, au quotidien.</p>
+
     </footer>
 
 </body>

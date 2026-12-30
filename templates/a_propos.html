@@ -1,0 +1,339 @@
+{{define "contenu"}}
+<main class="page-a-propos">
+
+    <section class="apropos-introduction">
+
+        <p class="surtitre">NOTRE PROJET</p>
+
+        <h2>À propos de PETCARE</h2>
+
+        <p>
+            Parce que chaque chien est unique, PETCARE accompagne les
+            propriétaires et les futurs adoptants dans la découverte
+            des besoins de leur compagnon.
+        </p>
+
+    </section>
+
+    <section class="apropos-section">
+
+        <h3>Notre objectif</h3>
+
+        <div class="apropos-carte">
+
+            <p>
+                PETCARE est un projet étudiant réalisé dans le cadre
+                du projet DataDex à Ynov.
+            </p>
+
+            <p>
+                Notre objectif est de rendre accessibles des informations
+                permettant de mieux comprendre les chiens, de découvrir
+                leurs caractéristiques et de faciliter leur suivi au quotidien.
+            </p>
+
+            <p>
+                Le site rassemble des données provenant de sources externes,
+                ainsi que des outils de prévention, de recommandation et
+                de suivi personnalisé.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="apropos-section">
+
+        <h3>Les fonctionnalités</h3>
+
+        <div class="apropos-grille">
+
+            <article class="apropos-carte">
+
+                <h4>Comprendre</h4>
+
+                <p>
+                    Explorer les races de chiens, leurs origines,
+                    leurs caractéristiques et certaines prédispositions
+                    aux problèmes de santé.
+                </p>
+
+                <a href="/chiens">Découvrir les races →</a>
+
+            </article>
+
+            <article class="apropos-carte">
+
+                <h4>Prévenir</h4>
+
+                <p>
+                    Identifier les aliments, les plantes et les situations
+                    qui peuvent présenter un danger pour son chien.
+                </p>
+
+                <a href="/prevention">Les bons gestes →</a>
+
+            </article>
+
+            <article class="apropos-carte">
+
+                <h4>Choisir</h4>
+
+                <p>
+                    Découvrir des races susceptibles de correspondre
+                    à son mode de vie grâce au questionnaire personnalisé.
+                </p>
+
+                <a href="/quiz">Faire le quiz →</a>
+
+            </article>
+
+            <article class="apropos-carte">
+
+                <h4>Accompagner</h4>
+
+                <p>
+                    Rassembler les pesées, vaccinations, traitements
+                    et rendez-vous vétérinaires dans un carnet de suivi.
+                </p>
+
+                <a href="/mon-chien">Mon chien →</a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="apropos-section">
+
+        <h3>Les sources de nos données</h3>
+
+        <div class="apropos-grille-sources">
+
+            <article class="apropos-carte">
+
+                <h4>Dog API</h4>
+
+                <p>
+                    Informations sur les races, leurs origines,
+                    leurs caractéristiques, leurs groupes et leurs photos.
+                </p>
+
+                <a href="https://dogapi.dog/docs/api-v2">
+                    Documentation de la Dog API →
+                </a>
+
+            </article>
+
+            <article class="apropos-carte">
+
+                <h4>BioVet</h4>
+
+                <p>
+                    Données de prévention concernant les aliments,
+                    plantes, médicaments et produits du quotidien.
+                </p>
+
+                <p class="apropos-licence">
+                    Licence :
+                    <a href="https://creativecommons.org/licenses/by/4.0/">
+                        CC BY 4.0
+                    </a>
+                </p>
+
+                <a href="https://github.com/Bio-Vet/pet-food-safety">
+                    Consulter les données →
+                </a>
+
+            </article>
+
+            <article class="apropos-carte">
+
+                <h4>Breed Health Score</h4>
+
+                <p>
+                    Informations indicatives sur certaines
+                    prédispositions aux maladies associées aux races canines.
+                    PETCARE n'utilise pas les scores de santé de cette source.
+                </p>
+
+                <p class="apropos-licence">
+                    Licence :
+                    <a href="https://creativecommons.org/licenses/by/4.0/">
+                        CC BY 4.0
+                    </a>
+                </p>
+
+                <a href="https://breedhealthscore.com/">
+                    Consulter la source →
+                </a>
+
+            </article>
+
+        </div>
+
+        <p class="apropos-note">
+            Certaines traductions françaises ont été réalisées avec
+            l'assistance d'une intelligence artificielle.
+            Les sources et licences des photographies sont également
+            indiquées lorsqu'elles sont affichées.
+        </p>
+
+    </section>
+
+    <section class="apropos-section">
+
+        <h3>Questions fréquentes</h3>
+
+        <div class="liste-faq">
+
+            <details class="faq-question">
+
+                <summary>Dois-je créer un compte pour utiliser PETCARE ?</summary>
+
+                <p>
+                    Non. Le site fonctionne sans inscription dans cette
+                    version étudiante, destinée à une utilisation locale.
+                </p>
+
+            </details>
+
+            <details class="faq-question">
+
+                <summary>Où sont enregistrées mes données ?</summary>
+
+                <p>
+                    Les favoris et les informations du carnet de suivi
+                    sont enregistrés dans des fichiers JSON sur l'ordinateur
+                    qui héberge le serveur PETCARE.
+                </p>
+
+                <p>
+                    Il n'existe pas de comptes utilisateurs séparés.
+                    Les personnes ayant accès à la même instance du site
+                    peuvent consulter ses données.
+                </p>
+
+            </details>
+
+            <details class="faq-question">
+
+                <summary>Comment fonctionne le quiz ?</summary>
+
+                <p>
+                    Les réponses au questionnaire sont comparées aux
+                    caractéristiques disponibles pour les races de chiens.
+                    Le site présente ensuite jusqu'à trois races à découvrir.
+                </p>
+
+                <p>
+                    Ce classement est indicatif et ne garantit pas
+                    la compatibilité avec un animal en particulier.
+                </p>
+
+            </details>
+
+            <details class="faq-question">
+
+                <summary>Pourquoi certaines informations sont-elles absentes ?</summary>
+
+                <p>
+                    Les sources externes ne renseignent pas toujours toutes
+                    les caractéristiques d'une race. Certaines informations
+                    peuvent donc rester indisponibles.
+                </p>
+
+            </details>
+
+            <details class="faq-question">
+
+                <summary>Pourquoi certaines pages peuvent-elles être indisponibles ?</summary>
+
+                <p>
+                    PETCARE dépend en partie de services externes.
+                    Si l'un de ces services est temporairement indisponible,
+                    certaines données peuvent ne pas être accessibles.
+                </p>
+
+            </details>
+
+            <details class="faq-question">
+
+                <summary>Les rappels vétérinaires envoient-ils des notifications ?</summary>
+
+                <p>
+                    Non. Les prochaines échéances sont affichées directement
+                    sur le profil du chien pour les 30 prochains jours.
+                    Aucun SMS ni courrier électronique n'est envoyé.
+                </p>
+
+            </details>
+
+            <details class="faq-question">
+
+                <summary>PETCARE permet-il d'adopter directement un chien ?</summary>
+
+                <p>
+                    Non. PETCARE est un outil d'information et d'accompagnement.
+                    Le site ne propose pas de réservation, de vente
+                    ou de procédure d'adoption.
+                </p>
+
+            </details>
+
+            <details class="faq-question">
+
+                <summary>PETCARE peut-il remplacer un vétérinaire ?</summary>
+
+                <p>
+                    Non. Le site propose des informations générales
+                    et des outils d'organisation.
+                    Il ne réalise aucun diagnostic et ne remplace pas
+                    l'avis d'un professionnel de santé animale.
+                </p>
+
+            </details>
+
+        </div>
+
+    </section>
+
+    <section class="apropos-section">
+
+        <h3>Les créatrices du projet</h3>
+
+        <div class="apropos-equipe">
+
+            <article class="apropos-carte">
+
+                <h4>Norhann</h4>
+
+                <p>Étudiante à Ynov</p>
+
+            </article>
+
+            <article class="apropos-carte">
+
+                <h4>Alicia</h4>
+
+                <p>Étudiante à Ynov</p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <p class="apropos-projet">
+
+        Projet DataDex — Bachelor 1 • 2026–2027
+
+        <a href="https://github.com/aliciaahze/DataDexNorhannAlicia">
+            Consulter le dépôt GitHub →
+        </a>
+
+    </p>
+
+</main>
+{{end}}

@@ -20,6 +20,7 @@ type DonneesPage struct {
 	StylePrevention bool
 	StyleTracker    bool
 	StyleQuiz       bool
+	StyleAPropos    bool
 }
 
 type Pages struct {
@@ -33,6 +34,7 @@ type Pages struct {
 	poidsPage     *template.Template
 	carnetPage    *template.Template
 	quizPage      *template.Template
+	aProposPage   *template.Template
 	api           SourceChiens
 	preventionAPI SourcePrevention
 	santeAPI      SourceSante
@@ -133,6 +135,15 @@ func NouvellesPages(dossier string) (*Pages, error) {
 		return nil, err
 	}
 
+	aProposPage, err := template.ParseFiles(
+		layout,
+		filepath.Join(dossier, "a_propos.html"),
+	)
+
+	if err != nil {
+		return nil, err
+	}
+
 	jetonTracker, err := nouveauJetonTracker()
 
 	if err != nil {
@@ -150,6 +161,7 @@ func NouvellesPages(dossier string) (*Pages, error) {
 		poidsPage:     poidsPage,
 		carnetPage:    carnetPage,
 		quizPage:      quizPage,
+		aProposPage:   aProposPage,
 		api:           services.NouvelleDogAPI("https://dogapi.dog/api/v2"),
 		preventionAPI: services.NouvellePreventionAPI(services.URLBioVet),
 		santeAPI:      services.NouvelleSanteAPI(services.URLSante),

@@ -24,6 +24,7 @@ func main() {
 	mux.HandleFunc("/favoris", pages.FavorisPage)
 	mux.HandleFunc("/prevention", pages.Prevention)
 	mux.HandleFunc("/quiz", pages.Quiz)
+	mux.HandleFunc("/a-propos", pages.APropos)
 
 	mux.HandleFunc("/mon-chien", pages.MonChien)
 	mux.HandleFunc("/mon-chien/profil", pages.ProfilChien)
