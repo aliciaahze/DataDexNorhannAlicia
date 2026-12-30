@@ -86,7 +86,7 @@ func analyserRaceQuiz(
 
 		resultat.Explications = append(
 			resultat.Explications,
-			fmt.Sprintf("%s : %d/5 selon la Dog API.", description, *valeur),
+			fmt.Sprintf("%s : %d/5", description, *valeur),
 		)
 	}
 
@@ -149,7 +149,7 @@ func analyserRaceQuiz(
 		ajouterCritere(
 			caracteristiques.PertePoils,
 			1,
-			"Niveau de perte de poils",
+			"Perte de poils",
 		)
 	}
 
@@ -185,7 +185,7 @@ func analyserRaceQuiz(
 			resultat.Explications = append(
 				resultat.Explications,
 				fmt.Sprintf(
-					"Poids adulte moyen estimé à partir des intervalles de l'API : %.1f kg.",
+					"Poids adulte moyen estimé : %.1f kg",
 					poids,
 				),
 			)

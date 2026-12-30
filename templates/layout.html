@@ -26,11 +26,17 @@
     {{if .StyleTracker}}
     <link rel="stylesheet" href="/static/css/tracker.css">
     {{end}}
+
+    {{if .StyleQuiz}}
+    <link rel="stylesheet" href="/static/css/quiz.css">
+    {{end}}
+
 </head>
 
 <body>
 
     <header>
+
         <h1><a href="/">PETCARE</a></h1>
 
         <nav aria-label="Navigation principale">
@@ -47,6 +53,10 @@
                 Les bons gestes
             </a>
 
+            <a href="/quiz"{{if eq .Page "quiz"}} aria-current="page"{{end}}>
+                Quiz
+            </a>
+
             <a href="/mon-chien"{{if eq .Page "tracker"}} aria-current="page"{{end}}>
                 Mon chien
             </a>
@@ -56,6 +66,7 @@
             </a>
 
         </nav>
+
     </header>
 
     {{template "contenu" .}}

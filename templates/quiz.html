@@ -1,0 +1,241 @@
+{{define "contenu"}}
+<main class="page-quiz">
+
+    {{if not .Termine}}
+
+    <section class="quiz-introduction">
+
+        <p class="surtitre">VOTRE FUTUR COMPAGNON</p>
+
+        <h2>Quel chien est fait pour vous ?</h2>
+
+        <p>
+            Répondez à quelques questions sur votre mode de vie et vos
+            préférences. PETCARE vous proposera jusqu'à trois races à découvrir.
+        </p>
+
+    </section>
+
+    <section class="quiz-conteneur">
+
+        <div class="quiz-progression">
+
+            <span>Question {{.Etape}} sur {{.Total}}</span>
+
+            <progress value="{{.Etape}}"
+                      max="{{.Total}}"
+                      aria-label="Progression du questionnaire">
+            </progress>
+
+        </div>
+
+        {{with .Erreur}}
+        <p class="quiz-erreur" role="alert">{{.}}</p>
+        {{end}}
+
+        <form action="/quiz" method="post">
+
+            <input type="hidden" name="etape" value="{{.Etape}}">
+
+            {{range .ChampsCaches}}
+
+            <input type="hidden"
+                   name="{{.Nom}}"
+                   value="{{.Valeur}}">
+
+            {{end}}
+
+            <fieldset class="quiz-question">
+
+                <legend>{{.Question.Titre}}</legend>
+
+                <p>{{.Question.Description}}</p>
+
+                <div class="quiz-options">
+
+                    {{range .Question.Options}}
+
+                    <label class="quiz-option">
+
+                        <input type="radio"
+                               name="{{$.Question.Champ}}"
+                               value="{{.Valeur}}"
+                               {{if eq $.Reponse .Valeur}}checked{{end}}
+                               required>
+
+                        <span>{{.Label}}</span>
+
+                    </label>
+
+                    {{end}}
+
+                </div>
+
+            </fieldset>
+
+            <div class="quiz-navigation">
+
+                {{if gt .Etape 1}}
+
+                <button type="submit"
+                        name="action"
+                        value="precedent"
+                        formnovalidate
+                        class="quiz-bouton-precedent">
+                    ← Précédent
+                </button>
+
+                {{else}}
+                <span></span>
+                {{end}}
+
+                {{if eq .Etape .Total}}
+
+                <button type="submit"
+                        name="action"
+                        value="terminer"
+                        class="quiz-bouton">
+                    Voir mes résultats →
+                </button>
+
+                {{else}}
+
+                <button type="submit"
+                        name="action"
+                        value="suivant"
+                        class="quiz-bouton">
+                    Suivant →
+                </button>
+
+                {{end}}
+
+            </div>
+
+        </form>
+
+        <p class="quiz-confidentialite">
+            Vos réponses ne sont pas sauvegardées dans un fichier par PETCARE.
+        </p>
+
+    </section>
+
+    {{else}}
+
+    <section class="quiz-introduction">
+
+        <p class="surtitre">VOTRE SÉLECTION PERSONNALISÉE</p>
+
+        <h2>Les races à découvrir</h2>
+
+        <p>
+            Découvrez les races qui pourraient correspondre à votre
+            mode de vie et à vos préférences.
+        </p>
+
+    </section>
+
+    {{if .Resultats}}
+
+    <div class="quiz-resultats">
+
+        {{range .Resultats}}
+
+        {{$race := .Race}}
+
+        <article class="quiz-resultat">
+
+            {{with .Race.Photo}}
+
+            <figure class="quiz-photo">
+
+                <img src="{{.Affichage}}"
+                     alt="{{$race.NomFrancais}}"
+                     loading="lazy">
+
+                <figcaption>
+                    <a href="{{.Attribution.URLSource}}">
+                        {{.Attribution.Auteur}}
+                    </a>
+                    ·
+                    <a href="{{.Attribution.URLLicence}}">
+                        {{.Attribution.Licence}}
+                    </a>
+                </figcaption>
+
+            </figure>
+
+            {{else}}
+
+            <div class="quiz-photo-vide">
+                Image indisponible
+            </div>
+
+            {{end}}
+
+            <div class="quiz-resultat-contenu">
+
+                <h3>{{.Race.NomFrancais}}</h3>
+
+                {{with .Race.PaysFrancais}}
+
+                <p>Origine : {{.}}</p>
+
+                {{end}}
+
+                <h4>Les caractéristiques comparées</h4>
+
+                <ul>
+
+                    {{range .Explications}}
+                    <li>{{.}}</li>
+                    {{end}}
+
+                </ul>
+
+                <a class="quiz-bouton"
+                   href="/chien?id={{.Race.ID}}">
+                    Découvrir cette race →
+                </a>
+
+            </div>
+
+        </article>
+
+        {{end}}
+
+    </div>
+
+    {{else}}
+
+    <div class="quiz-conteneur">
+
+        <h3>Aucune race proposée</h3>
+
+        <p>
+            Les données disponibles ne permettent pas d'établir
+            une sélection pour l'ensemble de vos critères.
+        </p>
+
+    </div>
+
+    {{end}}
+
+    <p class="quiz-avertissement">
+        Ces recommandations sont indicatives. Les caractéristiques d'une race
+        ne déterminent pas entièrement le comportement d'un chien.
+        Renseignez-vous sur ses besoins et son histoire avant toute adoption.
+    </p>
+
+    <p class="quiz-source">
+        Source des caractéristiques :
+        <a href="https://dogapi.dog/">Dog API</a>.
+    </p>
+
+    <a class="quiz-bouton-precedent" href="/quiz">
+        Recommencer le questionnaire
+    </a>
+
+    {{end}}
+
+</main>
+{{end}}
