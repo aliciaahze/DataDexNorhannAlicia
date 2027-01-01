@@ -176,121 +176,143 @@
         <p class="apropos-note">
             Certaines traductions françaises ont été réalisées avec
             l'assistance d'une intelligence artificielle.
-            Les sources et licences des photographies sont également
-            indiquées lorsqu'elles sont affichées.
+            Les sources et licences des photographies des races
+            sont indiquées lorsqu'elles sont affichées.
         </p>
 
     </section>
 
     <section class="apropos-section">
 
-        <h3>Questions fréquentes</h3>
+        <h3>Fonctionnement et limites</h3>
+
+        <div class="apropos-grille">
+
+            <article class="apropos-carte">
+
+                <h4>Stockage des données</h4>
+
+                <p>
+                    Les favoris et les informations du carnet de suivi
+                    sont enregistrés dans des fichiers JSON sur l'ordinateur
+                    qui héberge le serveur.
+                </p>
+
+                <p>
+                    Cette version locale ne possède pas de comptes
+                    utilisateurs séparés. Les personnes ayant accès
+                    à la même instance peuvent consulter ses données.
+                </p>
+
+            </article>
+
+            <article class="apropos-carte">
+
+                <h4>Un outil d'accompagnement</h4>
+
+                <p>
+                    Les recommandations du quiz sont indicatives.
+                    Chaque chien possède son propre caractère,
+                    son histoire et ses besoins.
+                </p>
+
+                <p>
+                    PETCARE ne réalise aucun diagnostic et ne remplace
+                    pas l'avis d'un vétérinaire. Les rappels sont affichés
+                    sur le site, sans envoi de notifications externes.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="apropos-section">
+
+        <h3>Questions fréquentes — Notre retour d'expérience</h3>
 
         <div class="liste-faq">
 
             <details class="faq-question">
 
-                <summary>Dois-je créer un compte pour utiliser PETCARE ?</summary>
+                <summary>
+                    Quelle a été notre principale difficulté et comment l'avons-nous surmontée ?
+                </summary>
 
                 <p>
-                    Non. Le site fonctionne sans inscription dans cette
-                    version étudiante, destinée à une utilisation locale.
+                    L'une des principales difficultés a été de trouver des sources
+                    de données adaptées aux fonctionnalités que nous souhaitions
+                    proposer. Certaines API étaient incomplètes ou ne répondaient
+                    pas suffisamment à nos besoins.
+                </p>
+
+                <p>
+                    Nous avons comparé plusieurs sources, testé leurs réponses JSON
+                    et adapté nos structures Go aux données réellement disponibles.
+                    Nous avons également ajouté une gestion des erreurs pour
+                    anticiper les indisponibilités des services externes.
                 </p>
 
             </details>
 
             <details class="faq-question">
 
-                <summary>Où sont enregistrées mes données ?</summary>
+                <summary>
+                    De quelle fonctionnalité sommes-nous le plus fières et comment l'avons-nous implémentée ?
+                </summary>
 
                 <p>
-                    Les favoris et les informations du carnet de suivi
-                    sont enregistrés dans des fichiers JSON sur l'ordinateur
-                    qui héberge le serveur PETCARE.
+                    Le quiz de recommandation est l'une des fonctionnalités
+                    qui nous intéressent particulièrement, car il transforme
+                    les données récupérées en un outil personnalisé.
                 </p>
 
                 <p>
-                    Il n'existe pas de comptes utilisateurs séparés.
-                    Les personnes ayant accès à la même instance du site
-                    peuvent consulter ses données.
-                </p>
-
-            </details>
-
-            <details class="faq-question">
-
-                <summary>Comment fonctionne le quiz ?</summary>
-
-                <p>
-                    Les réponses au questionnaire sont comparées aux
-                    caractéristiques disponibles pour les races de chiens.
-                    Le site présente ensuite jusqu'à trois races à découvrir.
-                </p>
-
-                <p>
-                    Ce classement est indicatif et ne garantit pas
-                    la compatibilité avec un animal en particulier.
+                    Nous avons développé un algorithme en Go qui compare
+                    les réponses de l'utilisateur aux caractéristiques
+                    des races disponibles, puis classe les résultats.
+                    L'ensemble du traitement est effectué côté serveur.
                 </p>
 
             </details>
 
             <details class="faq-question">
 
-                <summary>Pourquoi certaines informations sont-elles absentes ?</summary>
+                <summary>
+                    Qu'avons-nous appris sur les API et sur Go, et quelles ressources nous ont le plus aidées ?
+                </summary>
 
                 <p>
-                    Les sources externes ne renseignent pas toujours toutes
-                    les caractéristiques d'une race. Certaines informations
-                    peuvent donc rester indisponibles.
+                    Ce projet nous a permis de travailler sur les requêtes HTTP,
+                    la lecture des réponses JSON, la manipulation des collections
+                    et la gestion des erreurs en Go.
+                </p>
+
+                <p>
+                    Les documentations des API, les ressources sur le langage Go
+                    et les tests réguliers des réponses HTTP nous ont aidées
+                    à comprendre et à résoudre les problèmes rencontrés.
                 </p>
 
             </details>
 
             <details class="faq-question">
 
-                <summary>Pourquoi certaines pages peuvent-elles être indisponibles ?</summary>
+                <summary>
+                    Que ferions-nous différemment si c'était à refaire ?
+                </summary>
 
                 <p>
-                    PETCARE dépend en partie de services externes.
-                    Si l'un de ces services est temporairement indisponible,
-                    certaines données peuvent ne pas être accessibles.
+                    Nous consacrerions davantage de temps à l'analyse des API
+                    avant de commencer le développement, notamment pour vérifier
+                    la qualité, la disponibilité et la pertinence des données.
                 </p>
 
-            </details>
-
-            <details class="faq-question">
-
-                <summary>Les rappels vétérinaires envoient-ils des notifications ?</summary>
-
                 <p>
-                    Non. Les prochaines échéances sont affichées directement
-                    sur le profil du chien pour les 30 prochains jours.
-                    Aucun SMS ni courrier électronique n'est envoyé.
-                </p>
-
-            </details>
-
-            <details class="faq-question">
-
-                <summary>PETCARE permet-il d'adopter directement un chien ?</summary>
-
-                <p>
-                    Non. PETCARE est un outil d'information et d'accompagnement.
-                    Le site ne propose pas de réservation, de vente
-                    ou de procédure d'adoption.
-                </p>
-
-            </details>
-
-            <details class="faq-question">
-
-                <summary>PETCARE peut-il remplacer un vétérinaire ?</summary>
-
-                <p>
-                    Non. Le site propose des informations générales
-                    et des outils d'organisation.
-                    Il ne réalise aucun diagnostic et ne remplace pas
-                    l'avis d'un professionnel de santé animale.
+                    Nous pourrions également définir plus précisément
+                    l'architecture du site et la répartition des fonctionnalités
+                    dès le début du projet.
                 </p>
 
             </details>
